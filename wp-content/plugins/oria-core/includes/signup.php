@@ -515,6 +515,16 @@ function live_email( string $new, string $old, ?\WP_Post $post = null ): void {
 	if ( ! get_post_meta( $post->ID, '_oria_signup', true ) ) {
 		return;
 	}
+	/*
+	 * A listing the publish guard is about to send back to Pending (no
+	 * category or suburb yet) is not live, so its owner is not told it is:
+	 * the "you're live" email used to go out, and the plan change with it,
+	 * a moment before the hold (found 6 Dec 2026). The flag is kept, so the
+	 * email goes on the publish that sticks.
+	 */
+	if ( function_exists( '\Oria\Core\PublishGuard\active' ) && \Oria\Core\PublishGuard\active() && \Oria\Core\PublishGuard\missing( (int) $post->ID ) ) {
+		return;
+	}
 	delete_post_meta( $post->ID, '_oria_signup' ); // once only.
 
 	$owner = get_userdata( (int) get_post_meta( $post->ID, 'claimed_by', true ) );

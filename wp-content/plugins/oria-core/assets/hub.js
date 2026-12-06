@@ -1,5 +1,13 @@
 /* Oria hub: type to filter the "Everything" map; Enter opens the first match; "/" focuses the box. */
 ( function () {
+	// One-click decisions ask first: they publish, or email somebody.
+	document.addEventListener( 'submit', function ( e ) {
+		var msg = e.target.getAttribute && e.target.getAttribute( 'data-confirm' );
+		if ( msg && ! window.confirm( msg ) ) {
+			e.preventDefault();
+		}
+	} );
+
 	var box = document.getElementById( 'oh-jump' );
 	if ( ! box ) {
 		return;

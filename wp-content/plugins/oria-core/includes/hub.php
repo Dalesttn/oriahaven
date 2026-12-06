@@ -35,6 +35,93 @@ function bootstrap(): void {
 	add_action( 'admin_enqueue_scripts', __NAMESPACE__ . '\assets' );
 	add_action( 'admin_bar_menu', __NAMESPACE__ . '\bar', 35 );
 	add_filter( 'login_redirect', __NAMESPACE__ . '\land_here', 20, 3 );
+	add_action( 'admin_post_oria_hub_act', __NAMESPACE__ . '\act' );
+}
+
+/* ---------------------------------------------------------------- actions */
+
+/** A one-click decision's form: POST, nonce per item, optional confirm. */
+function action_button( string $do, int $id, string $label, string $style = '', string $confirm = '' ): string {
+	return sprintf(
+		'<form method="post" action="%s" class="oh-act"%s><input type="hidden" name="action" value="oria_hub_act"><input type="hidden" name="do" value="%s"><input type="hidden" name="id" value="%d">%s<button type="submit" class="oh-btn oh-btn--sm%s">%s</button></form>',
+		esc_url( admin_url( 'admin-post.php' ) ),
+		'' !== $confirm ? ' data-confirm="' . esc_attr( $confirm ) . '"' : '',
+		esc_attr( $do ),
+		$id,
+		wp_nonce_field( 'oria_hub_' . $do . '_' . $id, '_wpnonce', false, false ),
+		'' !== $style ? ' oh-btn--' . esc_attr( $style ) : '',
+		esc_html( $label )
+	);
+}
+
+/**
+ * The decisions the cards offer. Each does exactly what its own screen
+ * does -- publishing is the ordinary publish (so a sign-up's owner gets the
+ * "you're live" email), a claim goes through ClaimRequests\approve().
+ */
+function act(): void {
+	$do = isset( $_POST['do'] ) ? sanitize_key( (string) $_POST['do'] ) : '';
+	$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
+	if ( ! current_user_can( CAP ) ) {
+		wp_die( esc_html__( 'Not allowed.', 'oria' ), 403 );
+	}
+	check_admin_referer( 'oria_hub_' . $do . '_' . $id );
+
+	$post = get_post( $id );
+	$done = 'error';
+
+	if ( 'publish' === $do && $post && PostTypes\LISTING === $post->post_type && needs( $id ) ) {
+		$done = 'held';
+	} elseif ( 'publish' === $do && $post && in_array( $post->post_type, array( PostTypes\LISTING, PostTypes\EVENT ), true ) && 'pending' === $post->post_status ) {
+		wp_update_post( array( 'ID' => $id, 'post_status' => 'publish' ) );
+		$done = 'publish' === get_post_status( $id ) ? 'published' : 'held';
+	} elseif ( in_array( $do, array( 'claim_approve', 'claim_decline' ), true ) && $post && 'oria_claim' === $post->post_type && 'pending' === (string) get_post_meta( $id, '_status', true ) ) {
+		if ( 'claim_decline' === $do ) {
+			update_post_meta( $id, '_status', 'declined' );
+			$done = 'declined';
+		} elseif ( function_exists( '\Oria\Core\ClaimRequests\approve' ) ) {
+			$r    = \Oria\Core\ClaimRequests\approve( $id );
+			$done = 'approved' === $r ? 'claimed' : $r;
+		}
+	}
+
+	delete_transient( 'oria_hub_attention' );
+	delete_transient( 'oria_hub_activity' );
+	wp_safe_redirect( url( array( 'did' => $done, 'what' => $id ) ) );
+	exit;
+}
+
+/** What a listing still lacks before the publish guard will let it go live. @return string[] */
+function needs( int $listing ): array {
+	return function_exists( '\Oria\Core\PublishGuard\missing' ) ? (array) \Oria\Core\PublishGuard\missing( $listing ) : array();
+}
+
+/** What the last one-click decision did, said back. @return array{0:string,1:string}|null text, tone */
+function notice(): ?array {
+	// phpcs:disable WordPress.Security.NonceVerification.Recommended -- display only.
+	$did  = isset( $_GET['did'] ) ? sanitize_key( (string) $_GET['did'] ) : '';
+	$what = isset( $_GET['what'] ) ? html_entity_decode( get_the_title( (int) $_GET['what'] ), ENT_QUOTES, 'UTF-8' ) : '';
+	// phpcs:enable
+	$map = array(
+		/* translators: %s: listing or event name */
+		'published' => array( __( '%s is published.', 'oria' ), 'ok' ),
+		/* translators: %s: listing or event name */
+		'held'      => array( __( '%s was not published: it still needs a category and a suburb. Open it, add them, and publish there.', 'oria' ), 'warn' ),
+		/* translators: %s: claim request name */
+		'claimed'   => array( __( 'Claim approved: %s. The owner has been emailed.', 'oria' ), 'ok' ),
+		/* translators: %s: claim request name */
+		'declined'  => array( __( 'Claim declined: %s. Nothing was sent.', 'oria' ), 'ok' ),
+		/* translators: %s: claim request name */
+		'taken'     => array( __( '%s: that listing already has a paying owner, so the claim was left alone.', 'oria' ), 'warn' ),
+		/* translators: %s: item name */
+		'stale'     => array( __( '%s was already dealt with.', 'oria' ), 'warn' ),
+		/* translators: %s: item name */
+		'error'     => array( __( 'That did not work for %s. Open it and try from its own screen.', 'oria' ), 'warn' ),
+	);
+	if ( ! isset( $map[ $did ] ) ) {
+		return null;
+	}
+	return array( sprintf( $map[ $did ][0], '' !== $what ? $what : __( 'That item', 'oria' ) ), $map[ $did ][1] );
 }
 
 function url( array $args = array() ): string {
@@ -92,14 +179,52 @@ function queues(): array {
 	$posts = static function ( array $args ): array {
 		return get_posts( array_merge( array( 'posts_per_page' => 5, 'orderby' => 'date', 'order' => 'ASC', 'suppress_filters' => true ), $args ) );
 	};
-	$rows = static function ( array $posts, ?callable $link = null ): array {
+	// $extra( $post ) may add 'meta' (a line under the title) and 'actions' (button HTML).
+	$rows = static function ( array $posts, ?callable $link = null, ?callable $extra = null ): array {
 		return array_map(
-			static fn( \WP_Post $p ): array => array(
-				'title' => html_entity_decode( get_the_title( $p ) ?: __( '(no name)', 'oria' ), ENT_QUOTES, 'UTF-8' ),
-				'url'   => $link ? (string) $link( $p ) : (string) get_edit_post_link( $p->ID, 'raw' ),
-				'age'   => human_time_diff( (int) get_post_time( 'U', true, $p ) ),
+			static fn( \WP_Post $p ): array => array_merge(
+				array(
+					'title'   => html_entity_decode( get_the_title( $p ) ?: __( '(no name)', 'oria' ), ENT_QUOTES, 'UTF-8' ),
+					'url'     => $link ? (string) $link( $p ) : (string) get_edit_post_link( $p->ID, 'raw' ),
+					'age'     => human_time_diff( (int) strtotime( $p->post_date ), (int) current_time( 'timestamp' ) ), // pending posts carry no GMT date
+					'meta'    => '',
+					'actions' => '',
+				),
+				$extra ? (array) $extra( $p ) : array()
 			),
 			$posts
+		);
+	};
+	$publish = static function ( \WP_Post $p ): array {
+		$title = html_entity_decode( get_the_title( $p ), ENT_QUOTES, 'UTF-8' );
+		$owner = PostTypes\LISTING === $p->post_type ? get_userdata( (int) get_post_meta( $p->ID, 'claimed_by', true ) ) : false;
+		$area  = wp_get_object_terms( $p->ID, 'area', array( 'fields' => 'names', 'number' => 1 ) );
+		$when  = PostTypes\EVENT === $p->post_type ? (string) get_post_meta( $p->ID, 'event_start', true ) : '';
+		$short = PostTypes\LISTING === $p->post_type ? needs( $p->ID ) : array();
+		if ( $short ) {
+			return array(
+				/* translators: %s: what is missing, e.g. "a category, a suburb" */
+				'meta'    => sprintf( __( 'Needs %s before it can go live', 'oria' ), implode( ', ', $short ) ) . ( $owner ? ' · ' . $owner->user_email : '' ),
+				'actions' => '<a class="oh-btn oh-btn--sm oh-btn--quiet" href="' . esc_url( (string) get_edit_post_link( $p->ID, 'raw' ) ) . '">' . esc_html__( 'Open to finish', 'oria' ) . '</a>',
+			);
+		}
+		return array(
+			'meta'    => implode( ' · ', array_filter( array(
+				is_array( $area ) && $area ? (string) $area[0] : '',
+				$when ? mysql2date( 'D j M, g:ia', $when ) : '',
+				$owner ? $owner->user_email : '',
+			) ) ),
+			'actions' => action_button(
+				'publish',
+				$p->ID,
+				__( 'Approve & publish', 'oria' ),
+				'',
+				$owner
+					/* translators: 1: listing name, 2: owner email */
+					? sprintf( __( 'Publish "%1$s"? %2$s gets the "your listing is live" email.', 'oria' ), $title, $owner->user_email )
+					/* translators: %s: name */
+					: sprintf( __( 'Publish "%s"?', 'oria' ), $title )
+			) . '<a class="oh-link" href="' . esc_url( (string) get_edit_post_link( $p->ID, 'raw' ) ) . '">' . esc_html__( 'Open', 'oria' ) . '</a>',
 		);
 	};
 	$count = static fn( string $type, string $status ): int => (int) ( wp_count_posts( $type )->$status ?? 0 );
@@ -109,7 +234,7 @@ function queues(): array {
 		'label' => __( 'Listings to approve', 'oria' ),
 		'count' => $count( PostTypes\LISTING, 'pending' ),
 		'url'   => admin_url( 'edit.php?post_status=pending&post_type=' . PostTypes\LISTING ),
-		'items' => $rows( $posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'pending' ) ) ),
+		'items' => $rows( $posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'pending' ) ), null, $publish ),
 		'empty' => __( 'No sign-ups waiting.', 'oria' ),
 		'icon'  => 'store',
 	);
@@ -121,7 +246,23 @@ function queues(): array {
 			'label' => __( 'Claim requests', 'oria' ),
 			'count' => count( $claims ),
 			'url'   => admin_url( 'edit.php?post_type=oria_claim' ),
-			'items' => $rows( array_slice( $claims, 0, 5 ), static fn(): string => admin_url( 'edit.php?post_type=oria_claim' ) ),
+			'items' => $rows(
+				array_slice( $claims, 0, 5 ),
+				static fn(): string => admin_url( 'edit.php?post_type=oria_claim' ),
+				static function ( \WP_Post $p ): array {
+					$email   = (string) get_post_meta( $p->ID, '_email', true );
+					$listing = (int) get_post_meta( $p->ID, '_listing_id', true );
+					$name    = html_entity_decode( get_the_title( $listing ), ENT_QUOTES, 'UTF-8' );
+					$site    = (string) get_post_meta( $listing, 'website', true );
+					$host    = $site ? preg_replace( '/^www\./', '', (string) wp_parse_url( $site, PHP_URL_HOST ) ) : '';
+					return array(
+						// The claimant's address beside the listing's own website: the check a person makes by eye.
+						'meta'    => $email . ( $host ? ' · ' . sprintf( /* translators: %s: domain */ __( 'listing site: %s', 'oria' ), $host ) : '' ),
+						'actions' => action_button( 'claim_approve', $p->ID, __( 'Approve', 'oria' ), '', sprintf( /* translators: 1: listing, 2: email */ __( 'Give "%1$s" to %2$s? They get a login and the approval email.', 'oria' ), $name, $email ) )
+							. action_button( 'claim_decline', $p->ID, __( 'Decline', 'oria' ), 'quiet', sprintf( /* translators: %s: email */ __( 'Decline the claim from %s? Nothing is sent to them.', 'oria' ), $email ) ),
+					);
+				}
+			),
 			'empty' => __( 'No claims waiting.', 'oria' ),
 			'icon'  => 'id-alt',
 		);
@@ -153,7 +294,7 @@ function queues(): array {
 		'label' => __( 'Events to review', 'oria' ),
 		'count' => $count( PostTypes\EVENT, 'pending' ),
 		'url'   => admin_url( 'edit.php?post_status=pending&post_type=' . PostTypes\EVENT ),
-		'items' => $rows( $posts( array( 'post_type' => PostTypes\EVENT, 'post_status' => 'pending' ) ) ),
+		'items' => $rows( $posts( array( 'post_type' => PostTypes\EVENT, 'post_status' => 'pending' ) ), null, $publish ),
 		'empty' => __( 'No events waiting.', 'oria' ),
 		'icon'  => 'calendar-alt',
 	);
@@ -206,7 +347,7 @@ function attention_total(): int {
 /** @return list<array{label:string,value:string,note:string,url:string}> */
 function kpis(): array {
 	global $wpdb;
-	$k = get_transient( 'oria_hub_kpis' );
+	$k = get_transient( 'oria_hub_kpis_v2' );
 	if ( is_array( $k ) ) {
 		return $k;
 	}
@@ -225,12 +366,14 @@ function kpis(): array {
 	$live     = (int) ( wp_count_posts( PostTypes\LISTING )->publish ?? 0 );
 	$claimed  = $meta_count( 'claim_status', 'claimed' );
 	$featured = $meta_count( 'claim_status', 'featured' );
+	// Paying = Featured with a Stripe subscription on file; the rest were featured by hand.
+	$paying   = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->posts} p JOIN {$wpdb->postmeta} c ON c.post_id = p.ID AND c.meta_key = 'claim_status' AND c.meta_value = 'featured' JOIN {$wpdb->postmeta} s ON s.post_id = p.ID AND s.meta_key = '_stripe_subscription_id' AND s.meta_value <> '' WHERE p.post_type = 'listing' AND p.post_status = 'publish'" ); // phpcs:ignore WordPress.DB
 	$events   = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM {$wpdb->postmeta} m JOIN {$wpdb->posts} p ON p.ID = m.post_id WHERE p.post_type = 'event' AND p.post_status = 'publish' AND m.meta_key = 'event_start' AND m.meta_value >= %s", current_time( 'Y-m-d' ) ) ); // phpcs:ignore WordPress.DB
 
 	$k = array(
 		array( 'label' => __( 'Live listings', 'oria' ), 'value' => number_format_i18n( $live ), 'note' => sprintf( /* translators: %d: listings added */ __( '+%d in 30 days', 'oria' ), $since( PostTypes\LISTING, 30, 'publish' ) ), 'url' => admin_url( 'edit.php?post_type=listing' ) ),
 		array( 'label' => __( 'Claimed by owners', 'oria' ), 'value' => number_format_i18n( $claimed + $featured ), 'note' => $live ? sprintf( /* translators: %s: percent */ __( '%s%% of listings', 'oria' ), number_format_i18n( 100 * ( $claimed + $featured ) / $live, 1 ) ) : '', 'url' => admin_url( 'edit.php?post_type=listing' ) ),
-		array( 'label' => __( 'Featured (paying)', 'oria' ), 'value' => number_format_i18n( $featured ), 'note' => sprintf( /* translators: %s: dollars a month */ __( '$%s a month', 'oria' ), number_format_i18n( $featured * 30 ) ), 'url' => admin_url( 'edit.php?post_type=listing' ) ),
+		array( 'label' => __( 'Featured', 'oria' ), 'value' => number_format_i18n( $featured ), 'note' => sprintf( /* translators: 1: paying count, 2: dollars a month */ __( '%1$d paying · $%2$s a month', 'oria' ), $paying, number_format_i18n( $paying * 30 ) ), 'url' => admin_url( 'edit.php?post_type=listing' ) ),
 		array( 'label' => __( 'Upcoming events', 'oria' ), 'value' => number_format_i18n( $events ), 'note' => __( 'published, from today', 'oria' ), 'url' => admin_url( 'edit.php?post_type=event' ) ),
 	);
 	if ( post_type_exists( 'oria_lead' ) ) {
@@ -240,8 +383,151 @@ function kpis(): array {
 		$s   = \Oria\Core\Subscribers\stats();
 		$k[] = array( 'label' => __( 'Email subscribers', 'oria' ), 'value' => number_format_i18n( (int) ( $s['subscribed'] ?? 0 ) ), 'note' => sprintf( /* translators: %d: new this week */ __( '+%d this week', 'oria' ), (int) ( $s['week'] ?? 0 ) ), 'url' => page_url( 'oria-subscribers' ) );
 	}
-	set_transient( 'oria_hub_kpis', $k, 15 * MINUTE_IN_SECONDS );
+	set_transient( 'oria_hub_kpis_v2', $k, 15 * MINUTE_IN_SECONDS );
 	return $k;
+}
+
+/* ----------------------------------------------------------------- trends */
+
+/** The visitor actions that send someone to a practice. */
+const ACTIONS = array( 'web', 'tel', 'mail', 'book', 'dir', 'enq', 'offer' );
+
+/**
+ * Listing and event page views, and taps through to a practice, per day for
+ * the last 30 days, with the 30 before for comparison. Summed from the
+ * per-listing counters Analytics keeps (90 days), cached an hour.
+ *
+ * @return array{days: string[], view: int[], action: int[], prev: array{view:int, action:int}}
+ */
+function trends(): array {
+	global $wpdb;
+	$t = get_transient( 'oria_hub_trends' );
+	if ( is_array( $t ) ) {
+		return $t;
+	}
+	$days = array();
+	for ( $i = 29; $i >= 0; $i-- ) {
+		$days[] = wp_date( 'Y-m-d', time() - $i * DAY_IN_SECONDS );
+	}
+	$from = wp_date( 'Y-m-d', time() - 59 * DAY_IN_SECONDS );
+	$sum  = array( 'view' => array_fill_keys( $days, 0 ), 'action' => array_fill_keys( $days, 0 ) );
+	$prev = array( 'view' => 0, 'action' => 0 );
+
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	foreach ( $wpdb->get_col( "SELECT meta_value FROM {$wpdb->postmeta} WHERE meta_key = '_oria_stats'" ) as $raw ) {
+		$stats = maybe_unserialize( $raw );
+		if ( ! is_array( $stats ) ) {
+			continue;
+		}
+		foreach ( $stats as $day => $row ) {
+			if ( $day < $from || ! is_array( $row ) ) {
+				continue;
+			}
+			$v = (int) ( $row['view'] ?? 0 );
+			$a = 0;
+			foreach ( ACTIONS as $type ) {
+				$a += (int) ( $row[ $type ] ?? 0 );
+			}
+			if ( isset( $sum['view'][ $day ] ) ) {
+				$sum['view'][ $day ]   += $v;
+				$sum['action'][ $day ] += $a;
+			} else {
+				$prev['view']   += $v;
+				$prev['action'] += $a;
+			}
+		}
+	}
+	$t = array( 'days' => $days, 'view' => array_values( $sum['view'] ), 'action' => array_values( $sum['action'] ), 'prev' => $prev );
+	set_transient( 'oria_hub_trends', $t, HOUR_IN_SECONDS );
+	return $t;
+}
+
+/** One measure as a bar chart: total, change on the 30 days before, a bar a day. */
+function chart( string $title, string $hint, array $days, array $values, int $prev, string $tone ): void {
+	$total = array_sum( $values );
+	$max   = max( 1, max( $values ) );
+	$n     = count( $values );
+	$delta = $prev > 0 ? round( 100 * ( $total - $prev ) / $prev ) : null;
+	?>
+	<figure class="oh-card oh-chart oh-chart--<?php echo esc_attr( $tone ); ?>">
+		<figcaption>
+			<span class="oh-chart__title"><?php echo esc_html( $title ); ?></span>
+			<span class="oh-chart__total"><?php echo esc_html( number_format_i18n( $total ) ); ?></span>
+			<span class="oh-chart__delta">
+				<?php
+				if ( null === $delta ) {
+					esc_html_e( 'last 30 days', 'oria' );
+				} else {
+					/* translators: 1: signed percent, 2: previous total */
+					echo esc_html( sprintf( __( '%1$s%% on the 30 days before (%2$s)', 'oria' ), ( $delta >= 0 ? '+' : '' ) . $delta, number_format_i18n( $prev ) ) );
+				}
+				?>
+			</span>
+		</figcaption>
+		<svg viewBox="0 0 <?php echo (int) ( $n * 10 ); ?> 60" preserveAspectRatio="none" role="img" aria-label="<?php echo esc_attr( sprintf( /* translators: 1: measure, 2: total */ __( '%1$s per day for 30 days, %2$s in total', 'oria' ), $title, number_format_i18n( $total ) ) ); ?>">
+			<?php foreach ( $values as $i => $v ) : ?>
+				<?php $h = $v > 0 ? max( 1.5, 56 * $v / $max ) : 0.6; ?>
+				<rect x="<?php echo esc_attr( (string) ( $i * 10 + 1.5 ) ); ?>" y="<?php echo esc_attr( (string) round( 60 - $h, 2 ) ); ?>" width="7" height="<?php echo esc_attr( (string) round( $h, 2 ) ); ?>" rx="1.5"><title><?php echo esc_html( wp_date( 'D j M', strtotime( $days[ $i ] ) ) . ': ' . number_format_i18n( $v ) ); ?></title></rect>
+			<?php endforeach; ?>
+		</svg>
+		<p class="oh-chart__axis"><span><?php echo esc_html( wp_date( 'j M', strtotime( $days[0] ) ) ); ?></span><span><?php echo esc_html( $hint ); ?></span><span><?php esc_html_e( 'today', 'oria' ); ?></span></p>
+	</figure>
+	<?php
+}
+
+/* --------------------------------------------------------------- activity */
+
+/**
+ * The latest things that happened to listings, from each listing's own
+ * audit trail (owner edits, staff changes, claims, merges). Cached 10 min.
+ *
+ * @return list<array{at:string, who:string, role:string, what:string, title:string, url:string}>
+ */
+function activity( int $limit = 12 ): array {
+	global $wpdb;
+	$a = get_transient( 'oria_hub_activity' );
+	if ( is_array( $a ) ) {
+		return $a;
+	}
+	$all = array();
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	foreach ( $wpdb->get_results( "SELECT post_id, meta_value FROM {$wpdb->postmeta} WHERE meta_key = '_oria_audit'" ) as $row ) {
+		$log = maybe_unserialize( $row->meta_value );
+		if ( ! is_array( $log ) ) {
+			continue;
+		}
+		// Newest first in each log: the first few are all that can make the cut.
+		foreach ( array_slice( $log, 0, $limit ) as $e ) {
+			if ( empty( $e['at'] ) ) {
+				continue;
+			}
+			$fields = array_filter( array_map( static fn( $c ): string => (string) ( $c['field'] ?? '' ), (array) ( $e['changes'] ?? array() ) ) );
+			$what   = trim( (string) ( $e['note'] ?? '' ) );
+			if ( '' === $what && $fields ) {
+				/* translators: %s: field names */
+				$what = sprintf( __( 'Changed %s', 'oria' ), implode( ', ', array_slice( $fields, 0, 4 ) ) . ( count( $fields ) > 4 ? '…' : '' ) );
+			}
+			if ( '' === $what ) {
+				continue;
+			}
+			$all[] = array(
+				'at'   => (string) $e['at'],
+				'who'  => (string) ( $e['name'] ?? '' ),
+				'role' => (string) ( $e['role'] ?? '' ),
+				'what' => strlen( $what ) > 130 ? rtrim( substr( $what, 0, 127 ) ) . '...' : $what,
+				'id'   => (int) $row->post_id,
+			);
+		}
+	}
+	usort( $all, static fn( array $x, array $y ): int => strcmp( $y['at'], $x['at'] ) );
+	$a = array();
+	foreach ( array_slice( $all, 0, $limit ) as $e ) {
+		$e['title'] = html_entity_decode( get_the_title( $e['id'] ), ENT_QUOTES, 'UTF-8' );
+		$e['url']   = (string) get_edit_post_link( $e['id'], 'raw' );
+		$a[]        = $e;
+	}
+	set_transient( 'oria_hub_activity', $a, 10 * MINUTE_IN_SECONDS );
+	return $a;
 }
 
 /* ------------------------------------------------------------- system map */
@@ -487,6 +773,11 @@ function render(): void {
 			</nav>
 		</header>
 
+		<?php $said = notice(); ?>
+		<?php if ( $said ) : ?>
+			<p class="oh-card oh-said oh-said--<?php echo esc_attr( $said[1] ); ?>" role="status"><span class="dashicons dashicons-<?php echo 'ok' === $said[1] ? 'yes-alt' : 'warning'; ?>" aria-hidden="true"></span><?php echo esc_html( $said[0] ); ?></p>
+		<?php endif; ?>
+
 		<?php if ( '' !== $term ) : ?>
 			<?php $hits = find( $term ); ?>
 			<section class="oh-card oh-results" aria-labelledby="oh-results-h">
@@ -531,10 +822,14 @@ function render(): void {
 							</header>
 							<ul class="oh-rows">
 								<?php foreach ( $q['items'] as $it ) : ?>
-									<li><a class="oh-rows__t" href="<?php echo esc_url( $it['url'] ); ?>"><?php echo esc_html( $it['title'] ); ?></a><span class="oh-muted"><?php echo esc_html( sprintf( /* translators: %s: age */ __( '%s ago', 'oria' ), $it['age'] ) ); ?></span></li>
+									<li class="<?php echo $it['actions'] || $it['meta'] ? 'oh-item' : ''; ?>">
+										<a class="oh-rows__t" href="<?php echo esc_url( $it['url'] ); ?>"><?php echo esc_html( $it['title'] ); ?></a><span class="oh-muted"><?php echo esc_html( sprintf( /* translators: %s: age */ __( '%s ago', 'oria' ), $it['age'] ) ); ?></span>
+										<?php if ( $it['meta'] ) : ?><span class="oh-item__meta"><?php echo esc_html( $it['meta'] ); ?></span><?php endif; ?>
+										<?php if ( $it['actions'] ) : ?><span class="oh-item__acts"><?php echo $it['actions']; // phpcs:ignore WordPress.Security.EscapeOutput -- built and escaped by action_button(). ?></span><?php endif; ?>
+									</li>
 								<?php endforeach; ?>
 							</ul>
-							<a class="oh-btn" href="<?php echo esc_url( $q['url'] ); ?>"><?php echo esc_html( $q['count'] > count( $q['items'] ) ? sprintf( /* translators: %d: count */ __( 'Review all %d', 'oria' ), $q['count'] ) : __( 'Review', 'oria' ) ); ?></a>
+							<a class="oh-btn oh-btn--ghost" href="<?php echo esc_url( $q['url'] ); ?>"><?php echo esc_html( $q['count'] > count( $q['items'] ) ? sprintf( /* translators: %d: count */ __( 'See all %d', 'oria' ), $q['count'] ) : __( 'Open this queue', 'oria' ) ); ?></a>
 						</article>
 					<?php endforeach; ?>
 				</div>
@@ -547,6 +842,34 @@ function render(): void {
 				</p>
 			<?php endif; ?>
 		</section>
+
+		<div class="oh-pulse">
+			<section aria-labelledby="oh-tr-h">
+				<h2 id="oh-tr-h" class="oh-h"><?php esc_html_e( 'Last 30 days', 'oria' ); ?></h2>
+				<?php $tr = trends(); ?>
+				<div class="oh-charts">
+					<?php chart( __( 'Listing & event views', 'oria' ), __( 'a bar a day', 'oria' ), $tr['days'], $tr['view'], (int) $tr['prev']['view'], 'views' ); ?>
+					<?php chart( __( 'Taps through to a practice', 'oria' ), __( 'website, phone, email, booking, directions, enquiry, offer', 'oria' ), $tr['days'], $tr['action'], (int) $tr['prev']['action'], 'actions' ); ?>
+				</div>
+			</section>
+			<section aria-labelledby="oh-ac-h">
+				<h2 id="oh-ac-h" class="oh-h"><?php esc_html_e( 'Recent activity', 'oria' ); ?></h2>
+				<?php $feed = activity(); ?>
+				<?php if ( $feed ) : ?>
+					<ol class="oh-card oh-feed">
+						<?php foreach ( $feed as $e ) : ?>
+							<li>
+								<span class="oh-role oh-role--<?php echo esc_attr( $e['role'] ); ?>"><?php echo esc_html( 'owner' === $e['role'] ? __( 'Owner', 'oria' ) : ( 'staff' === $e['role'] ? __( 'You', 'oria' ) : __( 'System', 'oria' ) ) ); ?></span>
+								<span class="oh-feed__body"><a href="<?php echo esc_url( $e['url'] ); ?>"><?php echo esc_html( $e['title'] ); ?></a> <span class="oh-feed__what"><?php echo esc_html( $e['what'] ); ?></span></span>
+								<time class="oh-muted" datetime="<?php echo esc_attr( mysql2date( 'c', $e['at'] ) ); ?>" title="<?php echo esc_attr( mysql2date( 'j M Y, g:ia', $e['at'] ) . ( $e['who'] ? ' · ' . $e['who'] : '' ) ); ?>"><?php echo esc_html( human_time_diff( strtotime( get_gmt_from_date( $e['at'] ) . ' UTC' ) ) ); ?></time>
+							</li>
+						<?php endforeach; ?>
+					</ol>
+				<?php else : ?>
+					<p class="oh-card oh-clearmsg oh-muted"><?php esc_html_e( 'Owner edits, claims and staff changes will show here as they happen.', 'oria' ); ?></p>
+				<?php endif; ?>
+			</section>
+		</div>
 
 		<section class="oh-map" aria-labelledby="oh-map-h">
 			<div class="oh-map__head">
