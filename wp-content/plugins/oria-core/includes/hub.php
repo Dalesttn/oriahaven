@@ -237,7 +237,7 @@ function queues(): array {
 	$q['listings'] = array(
 		'label' => __( 'Listings to approve', 'oria' ),
 		'count' => $count( PostTypes\LISTING, 'pending' ),
-		'url'   => admin_url( 'edit.php?post_status=pending&post_type=' . PostTypes\LISTING ),
+		'url'   => admin_url( 'admin.php?page=oria-listings&view=pending' ),
 		'items' => $rows( $posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'pending' ) ), null, $publish ),
 		'empty' => __( 'No sign-ups waiting.', 'oria' ),
 		'icon'  => 'store',
@@ -375,9 +375,9 @@ function kpis(): array {
 	$events   = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM {$wpdb->postmeta} m JOIN {$wpdb->posts} p ON p.ID = m.post_id WHERE p.post_type = 'event' AND p.post_status = 'publish' AND m.meta_key = 'event_start' AND m.meta_value >= %s", current_time( 'Y-m-d' ) ) ); // phpcs:ignore WordPress.DB
 
 	$k = array(
-		array( 'label' => __( 'Live listings', 'oria' ), 'value' => number_format_i18n( $live ), 'note' => sprintf( /* translators: %d: listings added */ __( '+%d in 30 days', 'oria' ), $since( PostTypes\LISTING, 30, 'publish' ) ), 'url' => admin_url( 'edit.php?post_type=listing' ) ),
-		array( 'label' => __( 'Claimed by owners', 'oria' ), 'value' => number_format_i18n( $claimed + $featured ), 'note' => $live ? sprintf( /* translators: %s: percent */ __( '%s%% of listings', 'oria' ), number_format_i18n( 100 * ( $claimed + $featured ) / $live, 1 ) ) : '', 'url' => admin_url( 'edit.php?post_type=listing' ) ),
-		array( 'label' => __( 'Featured', 'oria' ), 'value' => number_format_i18n( $featured ), 'note' => sprintf( /* translators: 1: paying count, 2: dollars a month */ __( '%1$d paying · $%2$s a month', 'oria' ), $paying, number_format_i18n( $paying * 30 ) ), 'url' => admin_url( 'edit.php?post_type=listing' ) ),
+		array( 'label' => __( 'Live listings', 'oria' ), 'value' => number_format_i18n( $live ), 'note' => sprintf( /* translators: %d: listings added */ __( '+%d in 30 days', 'oria' ), $since( PostTypes\LISTING, 30, 'publish' ) ), 'url' => admin_url( 'admin.php?page=oria-listings&view=live' ) ),
+		array( 'label' => __( 'Claimed by owners', 'oria' ), 'value' => number_format_i18n( $claimed + $featured ), 'note' => $live ? sprintf( /* translators: %s: percent */ __( '%s%% of listings', 'oria' ), number_format_i18n( 100 * ( $claimed + $featured ) / $live, 1 ) ) : '', 'url' => admin_url( 'admin.php?page=oria-listings&view=claimed' ) ),
+		array( 'label' => __( 'Featured', 'oria' ), 'value' => number_format_i18n( $featured ), 'note' => sprintf( /* translators: 1: paying count, 2: dollars a month */ __( '%1$d paying · $%2$s a month', 'oria' ), $paying, number_format_i18n( $paying * 30 ) ), 'url' => admin_url( 'admin.php?page=oria-listings&view=featured' ) ),
 		array( 'label' => __( 'Upcoming events', 'oria' ), 'value' => number_format_i18n( $events ), 'note' => __( 'published, from today', 'oria' ), 'url' => admin_url( 'edit.php?post_type=event' ) ),
 	);
 	if ( post_type_exists( 'oria_lead' ) ) {

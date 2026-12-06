@@ -30,6 +30,7 @@ const PER  = 25;
 function bootstrap(): void {
 	add_action( 'admin_menu', __NAMESPACE__ . '\menu', 6 );
 	add_action( 'admin_enqueue_scripts', __NAMESPACE__ . '\assets' );
+	add_action( 'load-edit.php', __NAMESPACE__ . '\take_over' );
 	// A listing saved, trashed or re-planned changes the tab counts.
 	foreach ( array( 'save_post_' . PostTypes\LISTING, 'deleted_post', 'trashed_post' ) as $hook ) {
 		add_action( $hook, __NAMESPACE__ . '\forget_counts' );
@@ -46,6 +47,28 @@ function assets( string $hook ): void {
 	}
 	wp_enqueue_style( 'oria-hub', ORIA_CORE_URL . 'assets/hub.css', array( 'dashicons' ), (string) filemtime( ORIA_CORE_DIR . 'assets/hub.css' ) );
 	wp_enqueue_script( 'oria-hub', ORIA_CORE_URL . 'assets/hub.js', array(), (string) filemtime( ORIA_CORE_DIR . 'assets/hub.js' ), true );
+}
+
+/**
+ * The ordinary "Listings" menu opens this screen.
+ *
+ * Dale opened Listings, saw the stock table and reasonably concluded
+ * nothing had changed (6 Dec 2026): a better screen behind a second menu
+ * is a screen nobody finds. Only the bare landing is redirected -- any
+ * link that carries a filter, a search, a bulk action or "classic=1"
+ * still reaches WordPress's own list, which is where bulk edits live.
+ */
+function take_over(): void {
+	// phpcs:disable WordPress.Security.NonceVerification.Recommended -- deciding where a menu link lands.
+	if ( PostTypes\LISTING !== ( $_GET['post_type'] ?? '' ) || ! current_user_can( Hub\CAP ) ) {
+		return;
+	}
+	if ( array_diff( array_keys( $_GET ), array( 'post_type' ) ) ) {
+		return;
+	}
+	// phpcs:enable
+	wp_safe_redirect( admin_url( 'admin.php?page=' . SLUG ) );
+	exit;
 }
 
 function forget_counts(): void {
@@ -248,7 +271,7 @@ function render(): void {
 				<h1 class="oh-ls__title"><?php esc_html_e( 'Listings', 'oria' ); ?></h1>
 			</div>
 			<div class="oh-ls__top-acts">
-				<a class="oh-btn oh-btn--quiet" href="<?php echo esc_url( admin_url( 'edit.php?post_type=listing' ) ); ?>"><?php esc_html_e( 'Classic list', 'oria' ); ?></a>
+				<a class="oh-btn oh-btn--quiet" href="<?php echo esc_url( admin_url( 'edit.php?post_type=listing&classic=1' ) ); ?>" title="<?php esc_attr_e( 'The WordPress table, for bulk edits and the trash', 'oria' ); ?>"><?php esc_html_e( 'Classic list', 'oria' ); ?></a>
 				<a class="oh-btn" href="<?php echo esc_url( admin_url( 'post-new.php?post_type=listing' ) ); ?>"><span class="dashicons dashicons-plus-alt2" aria-hidden="true"></span><?php esc_html_e( 'Add a listing', 'oria' ); ?></a>
 			</div>
 		</header>
