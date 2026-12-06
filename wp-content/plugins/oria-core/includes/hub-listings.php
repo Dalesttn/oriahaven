@@ -77,7 +77,7 @@ function views(): array {
 			'args'  => array(
 				'post_status' => 'publish',
 				// phpcs:ignore WordPress.DB.SlowDBQuery
-				'meta_query'  => array( 'relation' => 'AND', array( 'key' => '_thumbnail_id', 'compare' => 'NOT EXISTS' ), array( 'key' => '_oria_gphotos', 'compare' => 'NOT EXISTS' ) ),
+				'meta_query'  => array( 'relation' => 'AND', array( 'key' => '_thumbnail_id', 'compare' => 'NOT EXISTS' ), array( 'key' => '_oria_gphotos', 'compare' => 'NOT EXISTS' ), array( 'relation' => 'OR', array( 'key' => 'gallery', 'compare' => 'NOT EXISTS' ), array( 'key' => 'gallery', 'value' => array( '', 'a:0:{}' ), 'compare' => 'IN' ) ) ),
 			),
 		),
 	);
@@ -184,7 +184,8 @@ function row( \WP_Post $p ): array {
 	$area   = $areas ? array( html_entity_decode( $areas[0]->name, ENT_QUOTES, 'UTF-8' ) ) : array();
 	$cats   = wp_get_object_terms( $id, 'practice', array( 'fields' => 'names' ) );
 	$score  = function_exists( '\Oria\Core\ListingEditor\score' ) ? \Oria\Core\ListingEditor\score( $id ) : array( 'pct' => 0, 'missing' => array() );
-	$photo  = has_post_thumbnail( $id ) ? 'own' : ( get_post_meta( $id, '_oria_gphotos', true ) ? 'google' : 'none' );
+	// A gallery is the owner's own photos too: the listing page shows it before anything else.
+	$photo  = ( has_post_thumbnail( $id ) || get_post_meta( $id, 'gallery', true ) ) ? 'own' : ( get_post_meta( $id, '_oria_gphotos', true ) ? 'google' : 'none' );
 	$views  = 0;
 	$taps   = 0;
 	$stats  = get_post_meta( $id, '_oria_stats', true );
