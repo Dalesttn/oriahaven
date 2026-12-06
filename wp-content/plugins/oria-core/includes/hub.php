@@ -41,13 +41,14 @@ function bootstrap(): void {
 /* ---------------------------------------------------------------- actions */
 
 /** A one-click decision's form: POST, nonce per item, optional confirm. */
-function action_button( string $do, int $id, string $label, string $style = '', string $confirm = '' ): string {
+function action_button( string $do, int $id, string $label, string $style = '', string $confirm = '', string $back = '' ): string {
 	return sprintf(
-		'<form method="post" action="%s" class="oh-act"%s><input type="hidden" name="action" value="oria_hub_act"><input type="hidden" name="do" value="%s"><input type="hidden" name="id" value="%d">%s<button type="submit" class="oh-btn oh-btn--sm%s">%s</button></form>',
+		'<form method="post" action="%s" class="oh-act"%s><input type="hidden" name="action" value="oria_hub_act"><input type="hidden" name="do" value="%s"><input type="hidden" name="id" value="%d">%s%s<button type="submit" class="oh-btn oh-btn--sm%s">%s</button></form>',
 		esc_url( admin_url( 'admin-post.php' ) ),
 		'' !== $confirm ? ' data-confirm="' . esc_attr( $confirm ) . '"' : '',
 		esc_attr( $do ),
 		$id,
+		'' !== $back ? '<input type="hidden" name="back" value="' . esc_attr( $back ) . '">' : '',
 		wp_nonce_field( 'oria_hub_' . $do . '_' . $id, '_wpnonce', false, false ),
 		'' !== $style ? ' oh-btn--' . esc_attr( $style ) : '',
 		esc_html( $label )
@@ -87,7 +88,10 @@ function act(): void {
 
 	delete_transient( 'oria_hub_attention' );
 	delete_transient( 'oria_hub_activity' );
-	wp_safe_redirect( url( array( 'did' => $done, 'what' => $id ) ) );
+	// Back to the screen the button was on: the hub, or the listings screen.
+	$back = isset( $_POST['back'] ) ? sanitize_key( (string) $_POST['back'] ) : '';
+	$to   = 'oria-listings' === $back && wp_get_referer() ? remove_query_arg( array( 'did', 'what' ), (string) wp_get_referer() ) : url();
+	wp_safe_redirect( add_query_arg( array( 'did' => $done, 'what' => $id ), $to ) );
 	exit;
 }
 
@@ -557,7 +561,7 @@ function map(): array {
 		__( 'Listings', 'oria' )          => array(
 			'icon'  => 'store',
 			'tiles' => array(
-				array( __( 'All listings', 'oria' ), __( 'Edit, publish, feature', 'oria' ), 'type:listing' ),
+				array( __( 'All listings', 'oria' ), __( 'Search, filter, see plan and completeness', 'oria' ), 'page:oria-listings' ),
 				array( __( 'Add a listing', 'oria' ), __( 'Start a new one by hand', 'oria' ), 'new:listing' ),
 				array( __( 'Claim requests', 'oria' ), __( 'Owners asking for their listing', 'oria' ), 'type:oria_claim' ),
 				array( __( 'Listing changes', 'oria' ), __( 'Owner edits waiting for a check', 'oria' ), 'page:oria-listing-changes' ),
@@ -744,6 +748,7 @@ function render(): void {
 	?>
 	<div class="wrap oh-hub">
 		<h1 class="screen-reader-text"><?php esc_html_e( 'Oria Haven hub', 'oria' ); ?></h1>
+		<hr class="wp-header-end">
 
 		<header class="oh-top">
 			<div class="oh-top__hello">
