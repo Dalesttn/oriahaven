@@ -4427,7 +4427,10 @@ html.has-sheet { overflow: hidden; }
 .profile__lede { margin-top: .85rem; max-width: 54ch; }
 .profile__chips { margin-top: 1rem; }
 .profile__cta { margin-top: 1.35rem; gap: .75rem; flex-wrap: wrap; }
+/* "via Fresha": where the booking button goes, said before the tap. */
+.profile__via { align-self: center; font-size: .8125rem; color: var(--text-soft); }
 @media (max-width: 560px) {
+  .profile__via { align-self: auto; text-align: center; margin-top: -.35rem; }
   /* Full width and stacked: two half-width buttons on a phone read as one
      control with a seam down the middle. */
   .profile__cta { flex-direction: column; align-items: stretch; }

@@ -47,6 +47,14 @@ while ( have_posts() ) :
 	$oria_slugname   = (string) get_post_field( 'post_name', $oria_id );
 	$oria_website    = \Oria\Theme\outbound( (string) get_field( 'website', $oria_id ), $oria_slugname );
 	$oria_booking    = \Oria\Theme\outbound( (string) get_field( 'booking_url', $oria_id ), $oria_slugname );
+	// Booking brief, Phase 1: behind the public_cta flag the button says
+	// "Book online", names the provider and skips UTM tags on provider links.
+	$oria_bk         = function_exists( '\Oria\Core\Bookings\cta' ) ? \Oria\Core\Bookings\cta( $oria_id, $oria_slugname ) : null;
+	if ( $oria_bk ) {
+		$oria_booking = $oria_bk['url'];
+	}
+	$oria_bk_label   = $oria_bk ? $oria_bk['label'] : '';
+	$oria_bk_via     = $oria_bk ? '<span class="btn__via">' . esc_html( $oria_bk['via'] ) . '</span><span class="screen-reader-text"> ' . esc_html__( '(opens in a new tab)', 'oria' ) . '</span>' : '';
 	$oria_rating     = (float) get_field( 'rating', $oria_id );
 	$oria_rcount     = (int) get_field( 'review_count', $oria_id );
 	// rows() rather than an (array) cast: ACF returns false for an empty
@@ -559,7 +567,8 @@ while ( have_posts() ) :
 							?>
 							<div class="row profile__cta">
 								<?php if ( $oria_booking ) : ?>
-									<a class="btn btn--dark" href="<?php echo esc_url( $oria_booking ); ?>" rel="nofollow noopener" target="_blank" data-oria-track="book" data-oria-id="<?php echo (int) $oria_id; ?>"><?php esc_html_e( 'Book a session', 'oria' ); ?><?php echo arrow(); // phpcs:ignore ?></a>
+									<a class="btn btn--dark" href="<?php echo esc_url( $oria_booking ); ?>" rel="nofollow noopener" target="_blank" data-oria-track="book" data-oria-id="<?php echo (int) $oria_id; ?>"><?php echo esc_html( $oria_bk_label ?: __( 'Book a session', 'oria' ) ); ?><?php echo arrow(); // phpcs:ignore ?></a>
+									<?php echo $oria_bk_via ? '<span class="profile__via">' . $oria_bk_via . '</span>' : ''; // phpcs:ignore WordPress.Security.EscapeOutput -- escaped above. ?>
 								<?php elseif ( $oria_website ) : ?>
 									<a class="btn btn--dark" href="<?php echo esc_url( $oria_website ); ?>" rel="nofollow noopener" target="_blank" data-oria-track="web" data-oria-id="<?php echo (int) $oria_id; ?>"><?php esc_html_e( 'Visit their website', 'oria' ); ?><?php echo arrow(); // phpcs:ignore ?></a>
 								<?php endif; ?>
@@ -1480,7 +1489,7 @@ while ( have_posts() ) :
 						<?php endif; ?>
 					</div>
 					<?php if ( $oria_booking ) : ?>
-						<a class="btn btn--light btn--block" href="<?php echo esc_url( $oria_booking ); ?>" rel="nofollow noopener" target="_blank" data-oria-track="book" data-oria-id="<?php echo (int) $oria_id; ?>"><?php esc_html_e( 'Book on their site', 'oria' ); ?><?php echo arrow(); // phpcs:ignore ?></a>
+						<a class="btn btn--light btn--block" href="<?php echo esc_url( $oria_booking ); ?>" rel="nofollow noopener" target="_blank" data-oria-track="book" data-oria-id="<?php echo (int) $oria_id; ?>"><?php echo esc_html( $oria_bk ? ( '' !== $oria_bk['provider'] ? $oria_bk['label'] . ' · ' . $oria_bk['via'] : $oria_bk['label'] ) : __( 'Book on their site', 'oria' ) ); ?><?php echo arrow(); // phpcs:ignore ?></a>
 					<?php endif; ?>
 
 					<?php

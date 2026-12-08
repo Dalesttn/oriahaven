@@ -1,10 +1,22 @@
 /* Oria hub: type to filter the "Everything" map; Enter opens the first match; "/" focuses the box. */
 ( function () {
 	// One-click decisions ask first: they publish, or email somebody.
+	// The button pressed may carry its own question (one form, several buttons).
 	document.addEventListener( 'submit', function ( e ) {
-		var msg = e.target.getAttribute && e.target.getAttribute( 'data-confirm' );
+		var by  = e.submitter && e.submitter.getAttribute( 'data-confirm' );
+		var msg = by || ( e.target.getAttribute && e.target.getAttribute( 'data-confirm' ) );
 		if ( msg && ! window.confirm( msg ) ) {
 			e.preventDefault();
+		}
+	} );
+
+	// "Select all" boxes tick every row box in the same table.
+	document.addEventListener( 'change', function ( e ) {
+		if ( e.target.hasAttribute && e.target.hasAttribute( 'data-oh-all' ) ) {
+			var table = e.target.closest( 'table' );
+			Array.prototype.forEach.call( table.querySelectorAll( 'tbody input[type=checkbox]' ), function ( cb ) {
+				cb.checked = e.target.checked;
+			} );
 		}
 	} );
 

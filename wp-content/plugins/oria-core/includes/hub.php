@@ -293,6 +293,20 @@ function queues(): array {
 		);
 	}
 
+	// 3b. Booking links the audit found, waiting for a person.
+	if ( function_exists( '\Oria\Core\Bookings\counts' ) && '' !== page_url( 'oria-bookings' ) ) {
+		// phpcs:ignore WordPress.DB.SlowDBQuery
+		$bk_ids = get_posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'publish', 'posts_per_page' => 5, 'fields' => 'ids', 'meta_key' => \Oria\Core\Bookings\META_REVIEW, 'meta_value' => 'pending' ) );
+		$q['bookings'] = array(
+			'label' => __( 'Booking links to review', 'oria' ),
+			'count' => (int) ( \Oria\Core\Bookings\counts()['review_pending'] ?? 0 ),
+			'url'   => admin_url( 'admin.php?page=oria-bookings&view=review' ),
+			'items' => $bk_ids ? $rows( get_posts( array( 'post_type' => PostTypes\LISTING, 'post__in' => $bk_ids, 'posts_per_page' => 5 ) ), static fn( \WP_Post $p ): string => admin_url( 'admin.php?page=oria-bookings&listing=' . $p->ID ) ) : array(),
+			'empty' => __( 'No found links waiting.', 'oria' ),
+			'icon'  => 'calendar-alt',
+		);
+	}
+
 	// 4. Events sent in or ingested and held.
 	$q['events'] = array(
 		'label' => __( 'Events to review', 'oria' ),
@@ -340,7 +354,8 @@ function attention_total(): int {
 	}
 	$n = get_transient( 'oria_hub_attention' );
 	if ( false === $n ) {
-		$n = array_sum( array_column( queues(), 'count' ) );
+		// Booking links are a backlog worked through at leisure, not a badge-worthy wait.
+		$n = array_sum( array_column( array_diff_key( queues(), array( 'bookings' => 1 ) ), 'count' ) );
 		set_transient( 'oria_hub_attention', (int) $n, 5 * MINUTE_IN_SECONDS );
 	}
 	return (int) $n;
@@ -563,6 +578,7 @@ function map(): array {
 			'tiles' => array(
 				array( __( 'All listings', 'oria' ), __( 'Search, filter, see plan and completeness', 'oria' ), 'page:oria-listings' ),
 				array( __( 'Add a listing', 'oria' ), __( 'Start a new one by hand', 'oria' ), 'new:listing' ),
+				array( __( 'Bookings', 'oria' ), __( 'How each listing takes bookings; review found links', 'oria' ), 'page:oria-bookings' ),
 				array( __( 'Claim requests', 'oria' ), __( 'Owners asking for their listing', 'oria' ), 'type:oria_claim' ),
 				array( __( 'Listing changes', 'oria' ), __( 'Owner edits waiting for a check', 'oria' ), 'page:oria-listing-changes' ),
 				array( __( 'Corrections', 'oria' ), __( 'Visitors reporting wrong details', 'oria' ), 'type:oria_correction' ),
@@ -694,6 +710,10 @@ function switches(): array {
 	if ( function_exists( '\Oria\Core\Places\enabled' ) ) {
 		$on  = \Oria\Core\Places\enabled();
 		$s[] = array( __( 'Google ratings & hours', 'oria' ), $on ? __( 'On · photos and reviews frozen', 'oria' ) : __( 'Off', 'oria' ), $on ? 'on' : 'off', page_url( 'oria-settings' ) );
+	}
+	if ( function_exists( '\Oria\Core\Bookings\flag' ) ) {
+		$on  = \Oria\Core\Bookings\flag( 'public_cta' );
+		$s[] = array( __( 'Public booking buttons', 'oria' ), $on ? __( 'On · provider named', 'oria' ) : __( 'Off · pages unchanged', 'oria' ), $on ? 'on' : 'off', page_url( 'oria-bookings' ) );
 	}
 	$s[] = array( __( 'Search engines', 'oria' ), get_option( 'blog_public' ) ? __( 'Allowed', 'oria' ) : __( 'Blocked', 'oria' ), get_option( 'blog_public' ) ? 'on' : 'warn', admin_url( 'options-reading.php' ) );
 	return $s;

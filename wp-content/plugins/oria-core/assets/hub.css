@@ -230,3 +230,40 @@
 	.oh-table .oh-num { text-align: left; }
 	.oh-table td.oh-num::before { content: attr(data-l) " "; color: var(--soft); font-size: 12px; }
 }
+
+/* ===== Bookings screen ===== */
+.oh-bk__lede { margin: 6px 0 0; max-width: 62ch; }
+.oh-bk__flag { display: flex; align-items: center; gap: 8px; }
+.oh-sw { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
+.oh-sw::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #9aa5a2; }
+.oh-sw--on::before { background: #2F7D62; }
+.oh-bk__sum { display: grid; grid-template-columns: 2fr 1fr 1.4fr; gap: 18px; align-items: center; padding: 16px 20px; margin-bottom: 12px; }
+.oh-bk__big { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.oh-meter--wide { display: block; width: 100%; margin-top: 8px; }
+.oh-bk__cb { width: 28px; }
+.oh-bk__ev { max-width: 34ch; font-size: 12.5px; line-height: 1.45; }
+.oh-bk__link { max-width: 24ch; }
+.oh-bk-st--provider { background: #dfece6; color: #20604C; }
+.oh-bk-st--contact { background: #e6edf3; color: #2b4f6b; }
+.oh-bk-st--none { background: var(--paper); color: var(--soft); }
+.oh-bk-st--unknown { background: var(--gold-soft); color: #5c4208; }
+.oh-bk-conf--high { color: #20604C; }
+.oh-bk-conf--low { color: #96500b; }
+.oh-bk__bulk { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 14px; margin-top: 10px; }
+.oh-hub .oh-bk__bulk select { height: 34px; border: 1px solid var(--line); border-radius: 8px; }
+.oh-bk__cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; }
+.oh-bk__panel { padding: 18px 22px; }
+.oh-bk__panel h2 { margin: 0 0 10px; font-size: 15px; }
+.oh-bk__panel h2:not(:first-child) { margin-top: 22px; }
+.oh-bk__panel h3 { margin: 18px 0 6px; font-size: 13px; }
+.oh-bk__dl { display: grid; grid-template-columns: 9em 1fr; gap: 8px 14px; margin: 0; }
+.oh-bk__dl dt { color: var(--soft); font-size: 12px; padding-top: 2px; }
+.oh-bk__dl dd { margin: 0; overflow-wrap: anywhere; }
+.oh-bk__hist { margin: 0; padding-left: 18px; color: var(--soft); }
+.oh-bk__form { margin-bottom: 8px; }
+.oh-bk__form label { display: block; font-weight: 600; margin-bottom: 4px; }
+.oh-hub .oh-bk__url, .oh-hub .oh-bk__notes { width: 100%; max-width: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+@media (max-width: 900px) {
+	.oh-bk__sum, .oh-bk__cols { grid-template-columns: 1fr; }
+	.oh-table td.oh-bk__cb { grid-column: 1 / -1; }
+}
