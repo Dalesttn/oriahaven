@@ -623,8 +623,8 @@
             "live": true,
             "frame": {
                 "h1": "Pregnancy yoga in Perth",
-                "title": "Pregnancy yoga in Perth: prenatal classes and studios | Oria Haven",
-                "description": "Perth studios and teachers running prenatal and pregnancy yoga classes, listed where the studio publishes them. Counted live from the directory.",
+                "title": "Pregnancy & Prenatal Yoga Classes in Perth | Oria Haven",
+                "description": "Prenatal and antenatal yoga in Perth, compared: which studios run a course and which a drop-in class, and their trimester rules, from each studio's own site.",
                 "opener": "A pregnancy class is built around the trimester rather than a fixed sequence, and the room is not heated. Classes are usually smaller than a general timetable slot, and props do a lot of the work.",
                 "worth_knowing": [
                     "Most studios ask you to be past the first trimester before joining, and several ask for a note from your midwife or doctor. That is a booking condition rather than anything else — check it when you book rather than on the day.",
@@ -634,6 +634,10 @@
                     {
                         "q": "What is pregnancy yoga?",
                         "a": "A class built around pregnancy rather than a general class with modifications offered. The room is not heated, props are used heavily, and what is taught shifts across the trimesters."
+                    },
+                    {
+                        "q": "Is prenatal yoga the same as antenatal or pregnancy yoga?",
+                        "a": "Yes. Perth studios use prenatal, antenatal, pregnancy and maternity yoga for the same kind of class: one built around pregnancy, at room temperature. What differs between studios is the format, a set course or a drop-in slot, not the name."
                     },
                     {
                         "q": "How many Perth studios run pregnancy yoga?",

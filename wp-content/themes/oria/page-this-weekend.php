@@ -143,7 +143,7 @@ if ( ( function_exists( 'mb_strlen' ) ? mb_strlen( $oria_seo_title . ' | Oria Ha
 $oria_seo_desc = $oria_count
 	? sprintf(
 		/* translators: 1: count, 2: date range, 3: free sentence */
-		__( '%1$d wellness events on in Perth this weekend (%2$s): yoga, sound baths, breathwork and workshops by day, with times, suburbs and prices.%3$s', 'oria' ),
+		_n( '%1$d wellness event on in Perth this weekend (%2$s): yoga, sound baths, breathwork and workshops by day, with times, suburbs and prices.%3$s', '%1$d wellness events on in Perth this weekend (%2$s): yoga, sound baths, breathwork and workshops by day, with times, suburbs and prices.%3$s', (int) $oria_count, 'oria' ),
 		$oria_count,
 		$oria_range,
 		$oria_free ? ' ' . sprintf( /* translators: %d: free events */ _n( '%d is free.', '%d are free.', count( $oria_free ), 'oria' ), count( $oria_free ) ) : ''
@@ -333,7 +333,7 @@ get_template_part(
 			<?php
 			printf(
 				/* translators: 1: count, 2: date range, 3: per-day split, 4: free sentence */
-				esc_html__( '%1$d wellness events are on in Perth this weekend (%2$s): %3$s.%4$s', 'oria' ),
+				esc_html( _n( '%1$d wellness event is on in Perth this weekend (%2$s): %3$s.%4$s', '%1$d wellness events are on in Perth this weekend (%2$s): %3$s.%4$s', (int) $oria_count, 'oria' ) ),
 				(int) $oria_count,
 				esc_html( $oria_range ),
 				esc_html( implode( ', ', $oria_split ) ),
@@ -416,7 +416,7 @@ if ( $oria_count ) {
 	$oria_faqs[] = array(
 		'q' => __( 'What’s on in Perth this weekend?', 'oria' ),
 		/* translators: 1: count, 2: date range, 3: event names */
-		'a' => sprintf( __( '%1$d wellness events are listed for this weekend (%2$s), including %3$s. Each is listed by day on this page with its time, suburb and price.', 'oria' ), $oria_count, $oria_range, $oria_names( $oria_all, 4 ) ),
+		'a' => sprintf( _n( '%1$d wellness event is listed for this weekend (%2$s): %3$s. It is listed by day on this page with its time, suburb and price.', '%1$d wellness events are listed for this weekend (%2$s), including %3$s. Each is listed by day on this page with its time, suburb and price.', (int) $oria_count, 'oria' ), $oria_count, $oria_range, $oria_names( $oria_all, 4 ) ),
 	);
 	$oria_faqs[] = array(
 		'q' => __( 'What’s free in Perth this weekend?', 'oria' ),

@@ -1354,6 +1354,91 @@
           "line": "Passes from $39, compared"
         }
       ]
+    },
+    "cat:energy": {
+      "title": "Energy Healing & Reiki in Perth: {count} Practitioners | Oria Haven",
+      "h1": "Energy healing, reiki and spiritual practice in Perth",
+      "phrase": "Energy healing & reiki",
+      "description": "Compare {count} energy healers in Perth: reiki, kinesiology, pranic and aura work. A reiki hour typically costs $111, checked on each practitioner's site.",
+      "see_also": [
+        {
+          "category": "energy",
+          "facet": "reiki",
+          "label": "Reiki in Perth",
+          "line": "Sessions, distance reiki and Level 1 courses"
+        },
+        {
+          "category": "energy",
+          "facet": "energy-healing",
+          "label": "Energy healing",
+          "line": "Practitioners who name their work energy healing"
+        },
+        {
+          "category": "energy",
+          "facet": "aura-clearing",
+          "label": "Aura clearing",
+          "line": "Aura and chakra work"
+        },
+        {
+          "category": "energy",
+          "facet": "freo",
+          "label": "Fremantle & the south",
+          "line": "Practitioners south of the river"
+        }
+      ]
+    },
+    "head": {
+      "phrase": "Head Spas",
+      "all_categories": true,
+      "description": "Compare {count} head spas in Perth: Japanese- and Korean-style scalp treatments from $130, with 90 minutes typically $235, checked on each spa's own site.",
+      "intro": [
+        "{count} places in Perth list a head spa. You lie back at a basin while a therapist cleanses and massages the scalp, usually with steam or a stream of warm water, then the hair is dried and styled. Menus describe the style as Japanese or Korean, and most add a neck-and-shoulder massage; the longer treatments often include a facial.",
+        "They come in three kinds. Dedicated head spas — The Head Spa Perth in South Perth, Oshani in North Perth and Japanese Head Spa by Amore in the northern suburbs — run nothing else. Skin clinics and day spas, such as Skin Wellness Clinic in Northbridge, Lush Skin and Body in Mount Hawthorn and SOOTHE in Nedlands, offer a head spa alongside massage and facials. And a hair salon or two sell scalp treatments that sit close to a head spa without using the name.",
+        "Where a price is published, a short scalp treatment of 40 to 45 minutes starts at about $130 to $140, ninety minutes runs from $200 to $370, with the dearer end adding a facial, and the two-hour signature sessions at The Head Spa Perth cost $295 to $345. None of these places published a first-visit offer when we checked. Each sets its own prices and they change, so check before you book.",
+        "Allow extra time: the hair is washed and dried, and one spa quotes thirty minutes of drying on top of the treatment. Most rooms take one person at a time, though Lush Skin and Body prices a head spa for two. Oria Haven is a directory, not a health service. If you have a scalp or skin condition, speak with your GP or a dermatologist before you book."
+      ],
+      "faq": [
+        {
+          "q": "How much does a head spa cost in Perth?",
+          "a": "Where it's published, a short scalp treatment of 40 to 45 minutes costs about $130 to $140, ninety minutes $200 to $370 (the dearer ones add a facial) and two hours $295 to $345. The median for ninety minutes, across the four spas that publish one, is $235."
+        },
+        {
+          "q": "How long does a head spa take?",
+          "a": "Treatments run from 40 minutes to two hours, and ninety minutes is the most common length on Perth menus. Allow extra time for drying — one spa quotes thirty minutes on top of the treatment."
+        },
+        {
+          "q": "What happens at a head spa?",
+          "a": "You lie back at a basin while the scalp is cleansed and massaged, usually with steam or running warm water, then the hair is dried and styled. Most treatments add a neck-and-shoulder massage, and longer ones a facial. Each listing shows what that spa includes."
+        },
+        {
+          "q": "Can two people book a head spa together in Perth?",
+          "a": "One place on this page, Lush Skin and Body in Mount Hawthorn, publishes a head spa for two: $500 for 70 minutes. Most others treat one person at a time."
+        },
+        {
+          "q": "Are any Perth head spas open on Sundays?",
+          "a": "Of the places that publish their hours, only SOOTHE Massage & DaySpa says it opens every day, Sundays included. The others state they are closed on Sundays or don't say."
+        }
+      ],
+      "see_also": [
+        {
+          "category": "spa",
+          "facet": "day",
+          "label": "Day spas in Perth",
+          "line": "Massage, facials and packages for a longer visit"
+        },
+        {
+          "category": "bodywork",
+          "facet": "couples-massage",
+          "label": "Couples massage",
+          "line": "Two tables, one room, priced for two"
+        },
+        {
+          "category": "bodywork",
+          "facet": "relaxation-massage",
+          "label": "Relaxation massage",
+          "line": "A full-body massage instead"
+        }
+      ]
     }
   }
 }

@@ -1596,6 +1596,65 @@
         "Where a salon doesn't say something, it is counted as not stated -- never as no.",
         "Prices change. Check the salon’s own site before you book."
       ]
+    },
+    "head": {
+      "city": "perth",
+      "checked": "2026-12-09",
+      "basis": "prices published by 7 Perth head spas, skin clinics and day spas on their own websites",
+      "snapshot": "90 minutes from $200",
+      "venues": 7,
+      "items": [
+        {
+          "label": "Typical 90 minutes",
+          "value": "$235",
+          "note": "Median of the 4 places publishing a 90-minute treatment. Range $200–$370; the two dearest add a facial.",
+          "group": "lead"
+        },
+        {
+          "label": "Shortest and cheapest",
+          "value": "$130",
+          "note": "Skin Wellness Clinic, Northbridge: a 40-minute scalp treatment. Japanese Head Spa by Amore: 45 minutes for $140.",
+          "links": {
+            "Skin Wellness Clinic": "skin-wellness-clinic-northbridge",
+            "Japanese Head Spa by Amore": "japanese-head-spa-by-amore-landsdale"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Open Sundays",
+          "value": "1",
+          "note": "SOOTHE Massage & DaySpa, Nedlands, opens every day. Four others say they close on Sundays.",
+          "links": {
+            "SOOTHE Massage & DaySpa": "soothe-massage-dayspa-nedlands"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "For two",
+          "value": "$500",
+          "note": "Lush Skin and Body, Mount Hawthorn: 70 minutes for two people. The only priced couples head spa.",
+          "links": {
+            "Lush Skin and Body": "lush-skin-and-body"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Two-hour sessions",
+          "value": "$295–$345",
+          "note": "The Head Spa Perth, South Perth, runs its signature treatments at two hours.",
+          "links": {
+            "The Head Spa Perth": "the-head-spa-perth-south-perth"
+          },
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Head spa and scalp treatments only; prices are for one person unless stated.",
+        "Typical means the median of the venues publishing a price for that length.",
+        "Packages that include take-home products are left out.",
+        "Where a venue doesn't say something, it is counted as not stated -- never as no.",
+        "Prices and inclusions change. Check the venue's own site before you book."
+      ]
     }
   }
 }
