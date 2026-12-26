@@ -274,10 +274,39 @@ button.xp-hero__shot:hover img { transform: scale(1.025); }
 .xp-hero__all svg { width: 18px; height: 18px; flex: none; }
 .xp-hero__all:hover { background: var(--deep-2); }
 
+/* Photo credit: an "i" on the photo that opens the names. The tap area is
+   44px; only the disc inside it shows. */
 .xp-hero__credit {
-  margin: .6rem 0 0;
-  font-size: var(--fs-xs);
-  color: var(--text-soft);
+  position: absolute; z-index: 3;
+  right: .5rem; bottom: .5rem;
+  max-width: calc(100% - 1rem);
+}
+.xp-hero__credit summary {
+  display: grid; place-items: center;
+  width: 44px; height: 44px;
+  margin-left: auto;
+  list-style: none;
+  cursor: pointer;
+}
+.xp-hero__credit summary::-webkit-details-marker { display: none; }
+.xp-hero__credit summary span {
+  display: grid; place-items: center;
+  width: 24px; height: 24px;
+  border: 1px solid color-mix(in srgb, var(--surface) 55%, transparent);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--deep-2) 72%, transparent);
+  color: var(--surface);
+  font-size: .8rem; font-weight: 700; line-height: 1;
+}
+.xp-hero__credit summary:focus-visible { outline: 2px solid var(--focus-on-deep); outline-offset: -4px; border-radius: 50%; }
+.xp-hero__credit p {
+  position: absolute; right: 44px; bottom: 4px;
+  width: max-content; max-width: min(22rem, calc(100vw - 5rem));
+  margin: 0; padding: .5rem .85rem;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--fs-xs); line-height: 1.45;
 }
 .xp-hero__credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
@@ -1769,7 +1798,8 @@ html.xp-sheet-open { overflow: hidden; }
   .xp-decide__acts .btn { padding: .6rem .5rem; gap: .35rem; font-size: .875rem; }
   .xp-decide__main { grid-column: 1 / -1; }
   .xp-decide__trust { padding-top: .6rem; }
-  .xp-hero__credit { padding-inline: var(--gutter); }
+  /* The words sit under the photo here, so measure from the photo's own height. */
+  .xp-hero__credit { bottom: auto; top: calc(min(62.5vw, 34vh) - 48px); right: .25rem; }
 
   .xp-dna__row { grid-template-columns: minmax(0, 1fr); }
   .xp-dna__scale { grid-template-columns: 5.5rem minmax(4rem, 1fr) 5.5rem; gap: .5rem; }

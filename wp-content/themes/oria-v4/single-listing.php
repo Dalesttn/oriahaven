@@ -571,6 +571,28 @@ while ( have_posts() ) :
 				<?php $oria_lb = array_map( static fn( string $oria_gu ): string => $oria_gsz( $oria_gu, 1600 ), $oria_gallery ); ?>
 				<script type="application/json" data-lightbox-set><?php echo wp_json_encode( array_values( $oria_lb ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></script>
 			<?php endif; ?>
+
+			<?php
+			// Google's terms require crediting photo contributors: the names
+			// fold behind a small "i" on the photo, but they always ship.
+			if ( $oria_places_attr ) :
+				?>
+				<details class="xp-hero__credit">
+					<summary aria-label="<?php esc_attr_e( 'Photo credit', 'oria' ); ?>"><span aria-hidden="true">i</span></summary>
+					<p>
+						<?php esc_html_e( 'Photos via Google', 'oria' ); ?> &mdash;
+						<?php
+						$oria_links = array();
+						foreach ( $oria_places_attr as $oria_a ) {
+							$oria_links[] = ! empty( $oria_a['uri'] )
+								? '<a href="' . esc_url( $oria_a['uri'] ) . '" rel="nofollow noopener" target="_blank">' . esc_html( (string) $oria_a['name'] ) . '</a>'
+								: esc_html( (string) ( $oria_a['name'] ?? '' ) );
+						}
+						echo implode( ', ', $oria_links ); // phpcs:ignore WordPress.Security.EscapeOutput
+						?>
+					</p>
+				</details>
+			<?php endif; ?>
 		</div>
 
 		<?php
@@ -677,21 +699,6 @@ while ( have_posts() ) :
 			</p>
 			<?php endif; ?>
 		</div>
-
-		<?php if ( $oria_places_attr ) : // Google's terms require crediting photo contributors. ?>
-			<p class="xp-hero__credit">
-				<?php esc_html_e( 'Photos via Google', 'oria' ); ?> &mdash;
-				<?php
-				$oria_links = array();
-				foreach ( $oria_places_attr as $oria_a ) {
-					$oria_links[] = ! empty( $oria_a['uri'] )
-						? '<a href="' . esc_url( $oria_a['uri'] ) . '" rel="nofollow noopener" target="_blank">' . esc_html( (string) $oria_a['name'] ) . '</a>'
-						: esc_html( (string) ( $oria_a['name'] ?? '' ) );
-				}
-				echo implode( ', ', $oria_links ); // phpcs:ignore WordPress.Security.EscapeOutput
-				?>
-			</p>
-		<?php endif; ?>
 	</section>
 
 	<?php
