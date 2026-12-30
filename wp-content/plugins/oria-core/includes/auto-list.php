@@ -66,7 +66,7 @@ const DAILY_CAP   = 40;  // drafts a day: a ceiling on spend, not a target.
 const MAX_PAGES   = 6;
 const MAX_PHOTOS  = 8;
 const HOOK        = 'oria_auto_list_work';
-const CHECK_HOOK  = 'oria_auto_list_check';
+const SWEEP_HOOK  = 'oria_auto_list_sweep';
 
 /** Addresses at these domains prove nothing about a business. Added to Signup\FREEMAIL. */
 const SHARED_MAIL = array( 'bigpond.com', 'bigpond.net.au', 'iinet.net.au', 'westnet.com.au', 'optusnet.com.au', 'tpg.com.au', 'dodo.com.au', 'internode.on.net', 'ozemail.com.au', 'amnet.net.au' );
@@ -94,7 +94,9 @@ function bootstrap(): void {
 	add_action( 'admin_post_oria_ready_admin', __NAMESPACE__ . '\admin_act' );
 
 	add_action( HOOK, __NAMESPACE__ . '\work' );
-	add_action( CHECK_HOOK, __NAMESPACE__ . '\check' );
+	add_action( SWEEP_HOOK, __NAMESPACE__ . '\sweep' );
+	add_filter( 'cron_schedules', __NAMESPACE__ . '\every_ten' ); // phpcs:ignore WordPress.WP.CronInterval
+	add_action( 'init', __NAMESPACE__ . '\keep_sweeping' );
 
 	add_filter( 'oria_publish_missing', __NAMESPACE__ . '\publish_missing', 10, 2 );
 	add_action( 'add_meta_boxes_' . PostTypes\LISTING, __NAMESPACE__ . '\metabox' );
@@ -321,11 +323,11 @@ function begin( int $listing, array $in ): void {
 			'permission' => current_time( 'mysql' ),
 			'new'        => true, // this sign-up made the account.
 			'tries'      => 0,
+			'since'      => time(),
 		)
 	);
 	update_post_meta( $listing, STATE, 'queued' );
 	wp_schedule_single_event( time(), HOOK, array( $listing ) );
-	wp_schedule_single_event( time() + 15 * MINUTE_IN_SECONDS, CHECK_HOOK, array( $listing ) );
 	spawn_cron();
 }
 
@@ -343,19 +345,44 @@ function state( int $listing ): string {
 	return (string) get_post_meta( $listing, STATE, true );
 }
 
-/** The job died part-way (a host timeout, a restart): once more, then by hand. */
-function check( $listing ): void {
-	$listing = (int) $listing;
-	if ( ! in_array( state( $listing ), array( 'queued', 'reading' ), true ) ) {
-		return;
+function every_ten( array $s ): array {
+	$s['oria_ten'] = array( 'interval' => 10 * MINUTE_IN_SECONDS, 'display' => 'Every ten minutes' );
+	return $s;
+}
+
+function keep_sweeping(): void {
+	$next = wp_next_scheduled( SWEEP_HOOK );
+	if ( on() && ! $next ) {
+		wp_schedule_event( time() + 10 * MINUTE_IN_SECONDS, 'oria_ten', SWEEP_HOOK );
+	} elseif ( ! on() && $next ) {
+		wp_clear_scheduled_hook( SWEEP_HOOK );
 	}
-	if ( (int) ( info( $listing )['tries'] ?? 0 ) < 2 ) {
-		update_post_meta( $listing, STATE, 'queued' );
-		wp_schedule_single_event( time() + 15 * MINUTE_IN_SECONDS, CHECK_HOOK, array( $listing ) );
-		work( $listing );
-		return;
+}
+
+/**
+ * Pick up anything the scheduled job missed: WordPress can lose an event
+ * when two sign-ups are confirmed in the same second, and a host can stop a
+ * job part-way. One more try, then the ordinary fill-it-in-yourself email.
+ */
+function sweep(): void {
+	$ids = get_posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'pending', 'posts_per_page' => 5, 'fields' => 'ids', 'orderby' => 'ID', 'order' => 'ASC', 'suppress_filters' => true, 'cache_results' => false, 'meta_query' => array( array( 'key' => STATE, 'value' => array( 'queued', 'reading' ), 'compare' => 'IN' ) ) ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
+	foreach ( $ids as $id ) {
+		$i   = info( (int) $id );
+		$age = time() - (int) ( $i['since'] ?? 0 );
+		if ( 'reading' === state( (int) $id ) ) {
+			if ( $age < 15 * MINUTE_IN_SECONDS ) {
+				continue; // still going.
+			}
+			if ( (int) ( $i['tries'] ?? 0 ) >= 2 ) {
+				fall_back( (int) $id, 'the job did not finish' );
+				continue;
+			}
+			update_post_meta( (int) $id, STATE, 'queued' );
+		} elseif ( $age < 2 * MINUTE_IN_SECONDS ) {
+			continue; // its own event is on the way.
+		}
+		work_one( (int) $id );
 	}
-	fall_back( $listing, 'the job did not finish' );
 }
 
 /**
@@ -381,7 +408,7 @@ function work_one( int $listing ): void {
 	}
 	update_post_meta( $listing, STATE, 'reading' );
 	$i = info( $listing );
-	set_info( $listing, array( 'tries' => (int) ( $i['tries'] ?? 0 ) + 1 ) );
+	set_info( $listing, array( 'tries' => (int) ( $i['tries'] ?? 0 ) + 1, 'since' => time() ) );
 	ignore_user_abort( true );
 	if ( function_exists( 'set_time_limit' ) ) {
 		set_time_limit( 400 );
@@ -390,8 +417,7 @@ function work_one( int $listing ): void {
 	$d = draft( (string) $i['site'], plain_title( $listing ) );
 	if ( ! empty( $d['retry'] ) && (int) info( $listing )['tries'] < 2 ) {
 		update_post_meta( $listing, STATE, 'queued' );
-		wp_schedule_single_event( time() + 5 * MINUTE_IN_SECONDS, HOOK, array( $listing ) );
-		return;
+		return; // the sweep tries it again.
 	}
 	if ( ! empty( $d['error'] ) ) {
 		clear_files( $d );
