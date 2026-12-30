@@ -32,7 +32,7 @@
    "details": [
     {
      "label": "Courts",
-     "value": "2"
+     "value": "2 courts"
     },
     {
      "label": "Equipment",
@@ -222,7 +222,7 @@
    "details": [
     {
      "label": "Courts",
-     "value": "3 panoramic"
+     "value": "3 panoramic courts"
     },
     {
      "label": "Equipment",
@@ -323,7 +323,7 @@
    "details": [
     {
      "label": "Courts",
-     "value": "4 outdoor"
+     "value": "4 outdoor courts"
     }
    ],
    "flags": [
@@ -2412,6 +2412,9 @@
      "url": "https://m1fc.com.au/faq/",
      "excerpt": "Our kids programs start from 4 years old"
     }
+   ],
+   "also": [
+    "boxing"
    ]
   },
   {
@@ -2504,6 +2507,9 @@
      "url": "https://championsgym.com.au/contact-us/",
      "excerpt": "Teens Boxing (Ages 13-17)"
     }
+   ],
+   "also": [
+    "boxing"
    ]
   },
   {
@@ -2597,6 +2603,9 @@
      "url": "https://www.guardiansgym.com/timetable",
      "excerpt": "Kids Jiu Jitsu (4–7yrs)"
     }
+   ],
+   "also": [
+    "boxing"
    ]
   },
   {
@@ -2785,7 +2794,8 @@
      "url": "https://www.aikidoperth.com.au/",
      "excerpt": "Adult classes suitable for 11-60 yrs"
     }
-   ]
+   ],
+   "scene": "scene-studio"
   }
  ]
 }

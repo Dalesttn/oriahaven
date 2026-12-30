@@ -6,7 +6,7 @@ Every fact has a verbatim excerpt from the practice's own website, read on 30 De
 
 Everything imports as a **draft**, and the categories start **pending launch** (noindex, out of the sitemap and navigation).
 
-`dance`, `martial-arts` and `counselling` already exist as *service* terms, which have no public page. The new practice categories are the pages. Existing listings with those services have not been moved.
+Padel, rock climbing and horse riding are new categories. Dance, martial arts, boxing and counselling already have public pages (`/fitness/dance/`, `/fitness/martial-arts/`, `/fitness/boxing/`, `/mind/counselling/`), so those practices are filed onto the existing pages instead of competing with them.
 
 Each record's `flags` say what to check before publishing: missing prices, two addresses for Danza Pasion, and dated pages at Claremont.
 
@@ -16,5 +16,5 @@ wp oria sources fetch   --batch=2026-12-30-new-categories
 wp oria sources verify  --batch=2026-12-30-new-categories
 wp oria sources import  --batch=2026-12-30-new-categories
 wp oria sources publish --batch=2026-12-30-new-categories
-wp oria sources launch  padel   # and rock-climbing, horse-riding, counselling, dance-classes, martial-arts
+wp oria sources launch  padel   # and rock-climbing, horse-riding
 ```

@@ -951,6 +951,13 @@ class Command {
 			wp_set_object_terms( $id, array( $area ), Taxonomies\AREA );
 		}
 
+		// Stand-in picture until the listing has its own: a close-up of the
+		// activity, never a photo that could pass for the venue.
+		$scene = (string) ( $c['scene'] ?? ( category( (string) $c['category'] )['scene'] ?? '' ) );
+		if ( '' !== $scene ) {
+			update_post_meta( $id, 'placeholder_scene', sanitize_key( $scene ) );
+		}
+
 		$acf = static function ( string $name, $value ) use ( $id ): void {
 			if ( function_exists( 'update_field' ) ) {
 				update_field( $name, $value, $id );

@@ -139,7 +139,8 @@ $oria_badges = array(
 					if ( $oria_suburb instanceof WP_Term ) {
 						$oria_where[] = '<a href="' . esc_url( (string) get_term_link( $oria_suburb ) ) . '">' . esc_html( \Oria\Theme\tname( $oria_suburb ) ) . '</a>';
 					}
-					if ( $oria_region instanceof WP_Term ) {
+					// A listing filed straight under a region has no suburb: say it once.
+					if ( $oria_region instanceof WP_Term && ( ! $oria_suburb instanceof WP_Term || $oria_region->term_id !== $oria_suburb->term_id ) ) {
 						$oria_where[] = '<a href="' . esc_url( (string) get_term_link( $oria_region ) ) . '">' . esc_html( \Oria\Theme\tname( $oria_region ) ) . '</a>';
 					}
 					echo implode( ' &middot; ', $oria_where ); // phpcs:ignore WordPress.Security.EscapeOutput

@@ -249,6 +249,51 @@
    "source": "https://www.pexels.com/photo/6252173/",
    "licence": "Pexels licence",
    "added": "2026-10-07"
+  },
+  "padel": {
+   "source": "https://www.pexels.com/photo/32474981/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "rock-climbing": {
+   "source": "https://www.pexels.com/photo/27639488/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "horse-riding": {
+   "source": "https://www.pexels.com/photo/7882508/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-padel": {
+   "source": "https://www.pexels.com/photo/40775997/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-rock-climbing": {
+   "source": "https://www.pexels.com/photo/7591321/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-horse-riding": {
+   "source": "https://www.pexels.com/photo/40155448/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-dance": {
+   "source": "https://www.pexels.com/photo/6714222/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-martial-arts": {
+   "source": "https://www.pexels.com/photo/4460006/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-counselling": {
+   "source": "https://www.pexels.com/photo/16666312/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
   }
  }
 }

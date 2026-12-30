@@ -1,0 +1,534 @@
+{
+    "batch": "2026-12-30-new-categories",
+    "requests": [
+        {
+            "url": "https://adrenalinevault.com.au/",
+            "at": "2026-12-30T08:30:15+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "5655 chars of text"
+        },
+        {
+            "url": "https://adrenalinevault.com.au/locations/",
+            "at": "2026-12-30T08:30:17+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2028 chars of text"
+        },
+        {
+            "url": "https://adrenalinevault.com.au/pricing/",
+            "at": "2026-12-30T08:30:19+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "3371 chars of text"
+        },
+        {
+            "url": "https://adrenalinevault.com.au/contact-us/",
+            "at": "2026-12-30T08:30:21+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1531 chars of text"
+        },
+        {
+            "url": "https://theboulderhub.com.au/contact-us/",
+            "at": "2026-12-30T08:30:27+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1598 chars of text"
+        },
+        {
+            "url": "https://theboulderhub.com.au/your-visit/price-list/",
+            "at": "2026-12-30T08:30:31+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "3651 chars of text"
+        },
+        {
+            "url": "https://www.oasisclimbing.com.au/contact-us",
+            "at": "2026-12-30T08:30:31+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1343 chars of text"
+        },
+        {
+            "url": "https://www.oasisclimbing.com.au/prices",
+            "at": "2026-12-30T08:30:33+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2616 chars of text"
+        },
+        {
+            "url": "https://www.portsideboulders.com.au/",
+            "at": "2026-12-30T08:30:33+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "877 chars of text"
+        },
+        {
+            "url": "https://www.portsideboulders.com.au/first-visit",
+            "at": "2026-12-30T08:30:36+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2158 chars of text"
+        },
+        {
+            "url": "https://www.portsideboulders.com.au/locations",
+            "at": "2026-12-30T08:30:38+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "840 chars of text"
+        },
+        {
+            "url": "https://www.urbanjungleirc.com/",
+            "at": "2026-12-30T08:30:38+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "8416 chars of text"
+        },
+        {
+            "url": "https://www.urbanjungleirc.com/pricing",
+            "at": "2026-12-30T08:30:40+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2712 chars of text"
+        },
+        {
+            "url": "https://www.marketstreetcounselling.com.au/",
+            "at": "2026-12-30T08:30:15+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "3957 chars of text"
+        },
+        {
+            "url": "https://www.marketstreetcounselling.com.au/contact",
+            "at": "2026-12-30T08:30:18+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1566 chars of text"
+        },
+        {
+            "url": "https://www.marketstreetcounselling.com.au/portal",
+            "at": "2026-12-30T08:30:24+00:00",
+            "state": "fetched",
+            "status": 200,
+            "final": "https://www.marketstreetcounselling.com.au/client-portal",
+            "note": "1972 chars of text"
+        },
+        {
+            "url": "https://perthcounsellingandpsychotherapy.com.au/",
+            "at": "2026-12-30T08:30:28+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "6029 chars of text"
+        },
+        {
+            "url": "https://perthcounsellingandpsychotherapy.com.au/contact-us/",
+            "at": "2026-12-30T08:30:30+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1560 chars of text"
+        },
+        {
+            "url": "https://cottesloecounselling.com.au/",
+            "at": "2026-12-30T08:30:31+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "7665 chars of text"
+        },
+        {
+            "url": "https://cottesloecounselling.com.au/contact",
+            "at": "2026-12-30T08:30:33+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "4469 chars of text"
+        },
+        {
+            "url": "https://www.joondalupcounselling.com.au/joondalup-counselling-contact",
+            "at": "2026-12-30T08:30:34+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1703 chars of text"
+        },
+        {
+            "url": "https://www.joondalupcounselling.com.au/counselling-fees-rebates",
+            "at": "2026-12-30T08:30:36+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "6539 chars of text"
+        },
+        {
+            "url": "https://fremantlecounselling.com.au/",
+            "at": "2026-12-30T08:30:36+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "10221 chars of text"
+        },
+        {
+            "url": "https://fremantlecounselling.com.au/contact-us",
+            "at": "2026-12-30T08:30:39+00:00",
+            "state": "error",
+            "status": 404,
+            "note": "HTTP 404"
+        },
+        {
+            "url": "https://www.danzaloca.com/contact",
+            "at": "2026-12-30T08:30:21+00:00",
+            "state": "fetched",
+            "status": 200,
+            "final": "https://www.danzaloca.com/contact/",
+            "note": "2679 chars of text"
+        },
+        {
+            "url": "https://www.danzaloca.com/salsa/classes",
+            "at": "2026-12-30T08:30:26+00:00",
+            "state": "fetched",
+            "status": 200,
+            "final": "https://www.danzaloca.com/salsa/classes/",
+            "note": "8208 chars of text"
+        },
+        {
+            "url": "https://www.danzaloca.com/salsa/faq/",
+            "at": "2026-12-30T08:30:29+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "7433 chars of text"
+        },
+        {
+            "url": "https://www.danzapasion.com.au/",
+            "at": "2026-12-30T08:30:31+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2988 chars of text"
+        },
+        {
+            "url": "https://www.danzapasion.com.au/contact-us/enrolment/",
+            "at": "2026-12-30T08:30:34+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1373 chars of text"
+        },
+        {
+            "url": "https://www.danzapasion.com.au/contact-us/",
+            "at": "2026-12-30T08:30:37+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "976 chars of text"
+        },
+        {
+            "url": "https://perthtangoclubinc.wildapricot.org/",
+            "at": "2026-12-30T08:30:39+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2369 chars of text"
+        },
+        {
+            "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+            "at": "2026-12-30T08:30:50+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "3429 chars of text"
+        },
+        {
+            "url": "https://waballet.com.au/adult-ballet-classes",
+            "at": "2026-12-30T08:30:52+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "24276 chars of text"
+        },
+        {
+            "url": "https://www.streetcornerdance.com/contact",
+            "at": "2026-12-30T08:30:52+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1806 chars of text"
+        },
+        {
+            "url": "https://www.streetcornerdance.com/hip-hop-classes",
+            "at": "2026-12-30T08:30:57+00:00",
+            "state": "fetched",
+            "status": 200,
+            "final": "https://www.streetcornerdance.com/adult-hip-hop-classes",
+            "note": "3704 chars of text"
+        },
+        {
+            "url": "https://www.streetcornerdance.com/dance-class-timetable-perth",
+            "at": "2026-12-30T08:30:59+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1588 chars of text"
+        },
+        {
+            "url": "https://wannerooridingcentre.com.au/contact-us",
+            "at": "2026-12-30T08:30:15+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1137 chars of text"
+        },
+        {
+            "url": "https://wannerooridingcentre.com.au/riding-lessons",
+            "at": "2026-12-30T08:30:17+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "10537 chars of text"
+        },
+        {
+            "url": "https://wannerooridingcentre.com.au/online-bookings",
+            "at": "2026-12-30T08:30:19+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1458 chars of text"
+        },
+        {
+            "url": "https://wannerooridingcentre.com.au/mini-trail-rides",
+            "at": "2026-12-30T08:30:21+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1106 chars of text"
+        },
+        {
+            "url": "https://www.brockmansridingschool.com.au/about-us/",
+            "at": "2026-12-30T08:30:23+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "4256 chars of text"
+        },
+        {
+            "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+            "at": "2026-12-30T08:30:25+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2715 chars of text"
+        },
+        {
+            "url": "https://www.brockmansridingschool.com.au/contact-us/",
+            "at": "2026-12-30T08:30:28+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1132 chars of text"
+        },
+        {
+            "url": "https://www.ziapark.com.au/",
+            "at": "2026-12-30T08:30:29+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2868 chars of text"
+        },
+        {
+            "url": "https://www.ziapark.com.au/contact",
+            "at": "2026-12-30T08:30:31+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "961 chars of text"
+        },
+        {
+            "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+            "at": "2026-12-30T08:30:33+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "5346 chars of text"
+        },
+        {
+            "url": "https://jarrahdaleequestrian.com.au/contact-jarrahdale-equestrian/",
+            "at": "2026-12-30T08:30:35+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1532 chars of text"
+        },
+        {
+            "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+            "at": "2026-12-30T08:30:40+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2558 chars of text"
+        },
+        {
+            "url": "https://claremonttherapeuticridingcentre.org.au/inspirational-riders/",
+            "at": "2026-12-30T08:30:44+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2912 chars of text"
+        },
+        {
+            "url": "https://m1fc.com.au/contact/",
+            "at": "2026-12-30T08:30:18+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1429 chars of text"
+        },
+        {
+            "url": "https://m1fc.com.au/",
+            "at": "2026-12-30T08:30:21+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "4240 chars of text"
+        },
+        {
+            "url": "https://m1fc.com.au/bjj-beginners-course/",
+            "at": "2026-12-30T08:30:24+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2321 chars of text"
+        },
+        {
+            "url": "https://m1fc.com.au/faq/",
+            "at": "2026-12-30T08:30:27+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "4066 chars of text"
+        },
+        {
+            "url": "https://championsgym.com.au/contact-us/",
+            "at": "2026-12-30T08:30:29+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1131 chars of text"
+        },
+        {
+            "url": "https://championsgym.com.au/faq/",
+            "at": "2026-12-30T08:30:32+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "11957 chars of text"
+        },
+        {
+            "url": "https://championsgym.com.au/location/myaree/",
+            "at": "2026-12-30T08:30:34+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2115 chars of text"
+        },
+        {
+            "url": "https://www.guardiansgym.com/location",
+            "at": "2026-12-30T08:30:34+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "295 chars of text"
+        },
+        {
+            "url": "https://www.guardiansgym.com/timetable",
+            "at": "2026-12-30T08:30:36+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "794 chars of text"
+        },
+        {
+            "url": "https://www.guardiansgym.com/",
+            "at": "2026-12-30T08:30:38+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "775 chars of text"
+        },
+        {
+            "url": "https://www.kmperth.com.au/",
+            "at": "2026-12-30T08:30:39+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "3194 chars of text"
+        },
+        {
+            "url": "https://www.kmperth.com.au/classes.html",
+            "at": "2026-12-30T08:30:42+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "815 chars of text"
+        },
+        {
+            "url": "https://www.kmperth.com.au/fees.html",
+            "at": "2026-12-30T08:30:44+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1252 chars of text"
+        },
+        {
+            "url": "https://www.kmperth.com.au/faq.html",
+            "at": "2026-12-30T08:30:46+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2366 chars of text"
+        },
+        {
+            "url": "https://www.aikidoperth.com.au/",
+            "at": "2026-12-30T08:30:48+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "1531 chars of text"
+        },
+        {
+            "url": "https://padelwest.com.au/",
+            "at": "2026-12-30T08:30:19+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "7499 chars of text"
+        },
+        {
+            "url": "https://padelwest.com.au/wp/contact-us/",
+            "at": "2026-12-30T08:30:27+00:00",
+            "state": "fetched",
+            "status": 200,
+            "final": "https://padelwest.com.au/contact-us/",
+            "note": "1072 chars of text"
+        },
+        {
+            "url": "https://playpadel.com.au/",
+            "at": "2026-12-30T08:30:37+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "8539 chars of text"
+        },
+        {
+            "url": "https://playpadel.com.au/about-us/",
+            "at": "2026-12-30T08:30:45+00:00",
+            "state": "stopped",
+            "status": 503,
+            "note": "HTTP 503 twice -- stopping this domain"
+        },
+        {
+            "url": "https://playpadel.com.au/contact-us/",
+            "at": "2026-12-30T08:30:45+00:00",
+            "state": "skipped",
+            "note": "ten-page limit for this domain reached"
+        },
+        {
+            "url": "https://westcoastpadel.com.au/",
+            "at": "2026-12-30T08:30:46+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2150 chars of text"
+        },
+        {
+            "url": "https://www.padel360clubs.com.au/",
+            "at": "2026-12-30T08:30:46+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2020 chars of text"
+        },
+        {
+            "url": "https://www.padel360clubs.com.au/faqs",
+            "at": "2026-12-30T08:30:49+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2906 chars of text"
+        },
+        {
+            "url": "https://linkskennedybay.com.au/padel/",
+            "at": "2026-12-30T08:30:49+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "5867 chars of text"
+        },
+        {
+            "url": "https://linkskennedybay.com.au/contact/",
+            "at": "2026-12-30T08:30:59+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "2594 chars of text"
+        },
+        {
+            "url": "https://linkskennedybay.com.au/padel-faqs/",
+            "at": "2026-12-30T08:31:10+00:00",
+            "state": "fetched",
+            "status": 200,
+            "note": "3992 chars of text"
+        }
+    ]
+}

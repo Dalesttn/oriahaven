@@ -357,7 +357,8 @@
 					"Equipment",
 					"cost"
 				]
-			}
+			},
+			"scene": "scene-padel"
 		},
 		{
 			"key": "climbing",
@@ -386,7 +387,8 @@
 					"Gear hire",
 					"cost"
 				]
-			}
+			},
+			"scene": "scene-rock-climbing"
 		},
 		{
 			"key": "horse-riding",
@@ -416,14 +418,16 @@
 					"Ages",
 					"cost"
 				]
-			}
+			},
+			"scene": "scene-horse-riding"
 		},
 		{
 			"key": "counselling",
 			"slug": "counselling",
 			"name": "Counselling",
-			"taxonomy": "practice",
-			"parent": "mind",
+			"taxonomy": "service",
+			"reuse_term_id": 374,
+			"home": "mind",
 			"kind": "practice",
 			"feelings": [
 				"reset"
@@ -434,7 +438,6 @@
 				"Who it is for",
 				"Online sessions"
 			],
-			"description": "Counselling in Perth for individuals, couples and families: practices by suburb, session fees where published, and online appointments.",
 			"glance": {
 				"eyebrow": "The practice at a glance",
 				"heading": "Before you make contact.",
@@ -444,14 +447,16 @@
 					"Online sessions",
 					"cost"
 				]
-			}
+			},
+			"scene": "scene-counselling"
 		},
 		{
 			"key": "dance",
-			"slug": "dance-classes",
-			"name": "Dance Classes",
-			"taxonomy": "practice",
-			"parent": "fitness",
+			"slug": "dance",
+			"name": "Dance",
+			"taxonomy": "service",
+			"reuse_term_id": 365,
+			"home": "fitness",
 			"kind": "place",
 			"feelings": [
 				"move",
@@ -464,7 +469,6 @@
 				"Ages",
 				"Booking"
 			],
-			"description": "Adult dance classes in Perth: salsa, bachata, ballroom, tango, ballet and hip hop, with beginner options, prices and whether you need a partner.",
 			"glance": {
 				"eyebrow": "Your class at a glance",
 				"heading": "Know the class before you go.",
@@ -474,14 +478,16 @@
 					"Ages",
 					"cost"
 				]
-			}
+			},
+			"scene": "scene-dance"
 		},
 		{
 			"key": "martial-arts",
 			"slug": "martial-arts",
-			"name": "Martial Arts & Boxing",
-			"taxonomy": "practice",
-			"parent": "fitness",
+			"name": "Martial arts",
+			"taxonomy": "service",
+			"reuse_term_id": 366,
+			"home": "fitness",
 			"kind": "place",
 			"feelings": [
 				"move",
@@ -494,7 +500,32 @@
 				"Ages",
 				"First visit"
 			],
-			"description": "Martial arts and boxing classes in Perth: Muay Thai, Brazilian jiu-jitsu, aikido, Krav Maga and more, with trial classes, ages and prices.",
+			"glance": {
+				"eyebrow": "Your class at a glance",
+				"heading": "Know the gym before you train.",
+				"when": "Class times",
+				"summary": [
+					"Styles",
+					"Ages",
+					"cost"
+				]
+			},
+			"scene": "scene-martial-arts"
+		},
+		{
+			"key": "boxing",
+			"slug": "boxing",
+			"name": "Boxing",
+			"taxonomy": "service",
+			"reuse_term_id": 362,
+			"home": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move"
+			],
+			"intro": "",
+			"tags": [],
+			"details": [],
 			"glance": {
 				"eyebrow": "Your class at a glance",
 				"heading": "Know the gym before you train.",
