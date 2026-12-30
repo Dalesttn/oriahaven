@@ -25,7 +25,10 @@
     "community": "Wellness with other people in the room.",
     "beauty": "The looking-after-yourself hour.",
     "seniors": "Classes that respect your knees.",
-    "longevity": "Numbers, protocols and cold mornings."
+    "longevity": "Numbers, protocols and cold mornings.",
+    "cooking-classes": "Cook it, then sit down and eat it.",
+    "archery": "Stand still, breathe out, let go.",
+    "swimming-lessons": "Start at the shallow end."
   },
   "_style_labels_note": "What the toolbar's style filter is called on each category page -- 'Yoga style', 'Massage type' -- instead of the generic 'Style & specialty'. Read by Categories\\style_label_for(); a child category without its own falls back to its parent's, and anything missing gets 'Type'.",
   "style_labels": {

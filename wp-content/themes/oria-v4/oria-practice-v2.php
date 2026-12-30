@@ -813,6 +813,13 @@ $oria_intro_line = sprintf(
 );
 // "Traditional saunas in Perth" already carries the place: say it once.
 $oria_intro_line = (string) preg_replace( '/ in ' . preg_quote( strtolower( $oria_place_in ), '/' ) . ' across /', ' across ', $oria_intro_line );
+// A category guide may write its own line ("lead" in facet-guides.json).
+if ( $oria_term && ! $oria_facet && ! $oria_area && function_exists( '\Oria\Core\FacetGuides\category_entry' ) ) {
+	$oria_lead = (string) ( \Oria\Core\FacetGuides\category_entry( $oria_term )['lead'] ?? '' );
+	if ( '' !== $oria_lead ) {
+		$oria_intro_line = $oria_lead;
+	}
+}
 $oria_facts = array();
 if ( $oria_n > 0 ) {
 	$oria_facts[] = array( number_format_i18n( $oria_n ), _n( 'place to explore', 'places to explore', $oria_n, 'oria' ) );

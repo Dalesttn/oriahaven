@@ -544,6 +544,9 @@ function listing_schema( int $id ): ?array {
 			$suburb = wp_specialchars_decode( $term->name );
 		}
 	}
+	if ( '' === $suburb ) {
+		$suburb = \Oria\Core\Seo\address_suburb( $id );
+	}
 
 	$out = array(
 		'@context' => 'https://schema.org',

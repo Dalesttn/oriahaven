@@ -819,14 +819,8 @@ function listing_context( int $id ): string {
 	// Alphabetical order used to decide this, which put "Sound & float in
 	// East Fremantle" in the meta description of a yoga centre. No
 	// function_exists guard: categories.php ships in this same plugin.
-	$practice = \Oria\Core\Categories\primary_for( $id );
-	$suburb   = '';
-	foreach ( wp_get_post_terms( $id, 'area' ) as $term ) {
-		if ( $term->parent ) {
-			$suburb = wp_specialchars_decode( $term->name );
-			break;
-		}
-	}
+	$practice = activity_term( $id ) ?? \Oria\Core\Categories\primary_for( $id );
+	$suburb   = listing_suburb( $id );
 	if ( ! $practice instanceof \WP_Term ) {
 		return '' !== $suburb ? $suburb : '';
 	}
@@ -836,7 +830,7 @@ function listing_context( int $id ): string {
 
 /** The listing's primary category, plain, or '' — the title ladder's middle rung. */
 function category_name( int $id ): string {
-	$practice = \Oria\Core\Categories\primary_for( $id );
+	$practice = activity_term( $id ) ?? \Oria\Core\Categories\primary_for( $id );
 	return $practice instanceof \WP_Term ? wp_specialchars_decode( $practice->name ) : '';
 }
 
@@ -933,7 +927,46 @@ function title_noun( int $id, string $name ): string {
 	return '';
 }
 
+/**
+ * The activity category of a venue from the sources importer (padel, archery,
+ * swimming lessons), or null for every other listing. primary_for() answers
+ * with the parent, so an archery club's title read "Fitness & Movement in
+ * Wembley" -- words nobody looking for archery types.
+ */
+function activity_term( int $id ): ?\WP_Term {
+	static $places = null;
+	if ( null === $places ) {
+		$places = array();
+		$file   = json_decode( (string) file_get_contents( ORIA_CORE_DIR . 'data/source-categories.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		foreach ( (array) ( $file['categories'] ?? array() ) as $row ) {
+			if ( 'place' === ( $row['kind'] ?? '' ) && 'practice' === ( $row['taxonomy'] ?? '' ) ) {
+				$places[] = (string) $row['slug'];
+			}
+		}
+	}
+	$slug = \Oria\Core\Primary\of( $id );
+	$term = in_array( $slug, $places, true ) ? get_term_by( 'slug', $slug, Taxonomies\PRACTICE ) : null;
+	return $term instanceof \WP_Term ? $term : null;
+}
+
+/**
+ * The suburb in an activity venue's own address, for suburbs that have no
+ * area term yet: "390 Wentworth Parade, Success WA 6164" is in Success, where
+ * the area terms only know Fremantle & South.
+ */
+function address_suburb( int $id ): string {
+	if ( ! activity_term( $id ) ) {
+		return '';
+	}
+	$address = (string) get_post_meta( $id, 'address', true );
+	return preg_match( "/(?:^|,)\\s*([A-Z][A-Za-z'\u{2019} -]+?)\\s+WA\\b[\\s\\d]*$/u", $address, $m ) ? trim( $m[1] ) : '';
+}
+
 function listing_suburb( int $id ): string {
+	$own = address_suburb( $id );
+	if ( '' !== $own ) {
+		return $own;
+	}
 	foreach ( wp_get_post_terms( $id, 'area' ) as $term ) {
 		if ( $term->parent ) {
 			return wp_specialchars_decode( $term->name );

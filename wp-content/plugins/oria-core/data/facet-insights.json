@@ -1710,7 +1710,7 @@
           "value": "Included",
           "note": "Many recipes at Urban Provider, Leederville; classes $160.",
           "links": {
-            "Urban Provider": "urban-provider-leederville"
+            "Urban Provider": "urban-provider-cooking-school-leederville"
           },
           "group": "detail"
         }
@@ -1880,7 +1880,7 @@
           "links": {
             "Oasis Climbing": "oasis-climbing-malaga",
             "The Boulder Hub": "the-boulder-hub-wangara",
-            "Urban Jungle": "urban-jungle-jandakot",
+            "Urban Jungle": "urban-jungle-indoor-rock-climbing-jandakot",
             "Adrenaline Vault": "adrenaline-vault-belmont"
           },
           "group": "lead"
@@ -1925,7 +1925,7 @@
           "value": "$80–$165",
           "note": "Wanneroo Riding Centre $80–$85; Brockman’s Riding School $150 cash or $165 by transfer.",
           "links": {
-            "Wanneroo Riding Centre": "wanneroo-riding-centre",
+            "Wanneroo Riding Centre": "wanneroo-riding-centre-mariginiup",
             "Brockman’s Riding School": "brockmans-riding-school-oakford"
           },
           "group": "lead"
@@ -1935,7 +1935,7 @@
           "value": "$194",
           "note": "Weekdays at Jarrahdale Equestrian Centre; $242.50 at weekends.",
           "links": {
-            "Jarrahdale Equestrian Centre": "jarrahdale-equestrian"
+            "Jarrahdale Equestrian Centre": "jarrahdale-equestrian-centre-jarrahdale"
           },
           "group": "lead"
         },
@@ -1959,7 +1959,7 @@
           "value": "Trained coaches",
           "note": "Claremont Therapeutic Riding Centre, a registered charity.",
           "links": {
-            "Claremont Therapeutic Riding Centre": "claremont-therapeutic-riding-centre"
+            "Claremont Therapeutic Riding Centre": "claremont-therapeutic-riding-centre-mount-claremont"
           },
           "group": "detail"
         }

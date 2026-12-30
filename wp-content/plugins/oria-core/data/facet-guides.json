@@ -1497,7 +1497,8 @@
           "label": "Wellness experiences in Perth",
           "line": "More one-off things to book"
         }
-      ]
+      ],
+      "lead": "Pasta nights, spice-led dinners and long barbecue lunches. See who lets you cook, what you’ll make and what it costs."
     },
     "cat:archery": {
       "title": "Archery in Perth: {count} Clubs & Ranges to Try | Oria Haven",
@@ -1556,7 +1557,8 @@
           "label": "Horse riding in Perth",
           "line": "Lessons and trail rides"
         }
-      ]
+      ],
+      "lead": "Clubs and ranges where a beginner can pick up a bow. Compare come-and-try prices, ages and session times."
     },
     "cat:swimming-lessons": {
       "title": "Swimming Lessons in Perth for Adults & Kids | Oria Haven",
@@ -1610,7 +1612,8 @@
           "label": "Ocean swimming groups in Perth",
           "line": "For when you can swim and want company"
         }
-      ]
+      ],
+      "lead": "Lessons for adults, children and babies. Compare class sizes, pools and the price of a lesson."
     },
     "cat:padel": {
       "title": "Padel Courts in Perth: {count} Clubs, Prices & Hire | Oria Haven",
@@ -1660,7 +1663,8 @@
           "label": "Pickleball in Perth",
           "line": "The other small-court game, often indoors"
         }
-      ]
+      ],
+      "lead": "Courts to hire by the hour, racquets included or a few dollars more. Compare clubs, prices and beginner sessions."
     },
     "cat:rock-climbing": {
       "title": "Rock Climbing in Perth: {count} Gyms & Prices | Oria Haven",
@@ -1715,7 +1719,8 @@
           "label": "Padel in Perth",
           "line": "Courts to hire and socials to join"
         }
-      ]
+      ],
+      "lead": "Bouldering and roped walls across the city. Compare entry prices, gear hire and the best first visit."
     },
     "cat:horse-riding": {
       "title": "Horse Riding in Perth: {count} Schools & Lessons | Oria Haven",
@@ -1765,7 +1770,8 @@
           "label": "Archery in Perth",
           "line": "Clubs with come-and-try sessions"
         }
-      ]
+      ],
+      "lead": "Private lessons, small groups and trail rides. Compare prices, starting ages and weight limits."
     }
   }
 }
