@@ -473,7 +473,7 @@
     {
      "field": "name",
      "url": "https://urbanprovider.com.au/contact/",
-     "excerpt": "Urban Provider"
+     "excerpt": "Urban Provider Cooking School"
     },
     {
      "field": "activity",
@@ -1048,7 +1048,7 @@
    "cost": "paid",
    "price_note": "Group lessons $25 for 30 minutes, minimum four; private lessons $65 for 30 minutes",
    "price_from": 25,
-   "schedule": "Beginner classes: Monday to Thursday evenings, Tuesday and Thursday 10am",
+   "schedule": "Terms run most of the year; Term 1 is 5 January to 31 March 2027",
    "beginner": "yes",
    "come_alone": "unknown",
    "tags": [],
@@ -1100,7 +1100,7 @@
     {
      "field": "schedule",
      "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
-     "excerpt": "Tuesday 10:00 am and 6:15 pm"
+     "excerpt": "Tuesday 5 January - Wednesday 31 March 2027"
     },
     {
      "field": "beginner",
@@ -1243,7 +1243,7 @@
    "key": "state-swim-joondalup",
    "category": "swimming",
    "status": "candidate",
-   "name": "State Swim Joondalup",
+   "name": "State Swim",
    "kind": "place",
    "website": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
    "source_urls": [
@@ -1330,7 +1330,7 @@
    "key": "waterwise-swim-school-canning-vale",
    "category": "swimming",
    "status": "candidate",
-   "name": "Waterwise Swim School Canning Vale",
+   "name": "Waterwise Swim School",
    "kind": "place",
    "website": "https://waterwiseperth.com/venue/canning-vale/",
    "source_urls": [
@@ -1395,7 +1395,7 @@
     {
      "field": "beginner",
      "url": "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
-     "excerpt": "Prerequisite Skill Level : None"
+     "excerpt": "Our Adult Learn-to-Swim program takes a systematic approach to ensure your safety in the water"
     },
     {
      "field": "join",
@@ -1405,12 +1405,12 @@
     {
      "field": "detail:Adult lessons",
      "url": "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
-     "excerpt": "Adult Learn-to-Swim Program Applicable Age Groups : 14+"
+     "excerpt": "Our Adult Learn-to-Swim program"
     },
     {
      "field": "detail:Class size",
      "url": "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
-     "excerpt": "Class Size : Up to 4 students"
+     "excerpt": "Up to 4 students"
     },
     {
      "field": "detail:Pool",

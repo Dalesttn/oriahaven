@@ -316,7 +316,8 @@ class Command {
 			if ( ! self::allowed( $current, $allow ) ) {
 				return array( 'state' => 'refused', 'note' => 'redirected off the allowlist to ' . $host );
 			}
-			if ( ! self::public_host( $host ) ) {
+			// The host as written: $host drops "www.", which some sites don't answer without.
+			if ( ! self::public_host( strtolower( (string) wp_parse_url( $current, PHP_URL_HOST ) ) ) ) {
 				return array( 'state' => 'refused', 'note' => 'resolves to a private or reserved address' );
 			}
 			if ( $hop > 0 && ! self::robots_allows( $current, $allow ) ) {
