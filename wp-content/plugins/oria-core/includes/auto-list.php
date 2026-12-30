@@ -27,6 +27,11 @@
  * Reading obeys the booking audit's manners and SSRF checks: robots.txt, two
  * seconds between requests, public addresses only.
  *
+ * WHO WRITES THE DRAFT. By default a person does: the sign-up waits, the
+ * admin is emailed, and `wp oria auto-list read` then `fill` puts a drafted
+ * JSON through the same checks. Option oria_auto_list_api = '1' has the site
+ * ask Claude itself instead (needs ORIA_ANTHROPIC_KEY).
+ *
  * Off unless option oria_auto_list is '1'.
  *
  * @package OriaCore
@@ -109,6 +114,11 @@ function bootstrap(): void {
 /** The feature switch. */
 function on(): bool {
 	return '1' === (string) get_option( 'oria_auto_list', '0' );
+}
+
+/** Whether the site drafts by itself, rather than waiting for a person. */
+function by_api(): bool {
+	return '1' === (string) get_option( 'oria_auto_list_api', '0' ) && defined( 'ORIA_ANTHROPIC_KEY' ) && '' !== (string) ORIA_ANTHROPIC_KEY;
 }
 
 /** Whether an owner's approval publishes, rather than going to a person for a last look. */
@@ -304,7 +314,6 @@ function as_claim( array $in ): string {
 /** Whether this sign-up can be drafted from its website. */
 function takes( array $in ): bool {
 	return on()
-		&& defined( 'ORIA_ANTHROPIC_KEY' ) && '' !== (string) ORIA_ANTHROPIC_KEY
 		&& ! empty( $in['permission'] )
 		&& '' !== (string) ( $in['website'] ?? '' )
 		&& same_domain( (string) $in['account_email'], (string) $in['website'] )
@@ -327,6 +336,20 @@ function begin( int $listing, array $in ): void {
 		)
 	);
 	update_post_meta( $listing, STATE, 'queued' );
+	if ( ! by_api() ) {
+		tell_admin(
+			sprintf( 'New sign-up to draft: %s', (string) $in['practice_name'] ),
+			sprintf(
+				"%s confirmed %s and is waiting for their listing.\n\nWebsite: %s\nThey have agreed to us using its text and photos.\n\nAsk Claude: \"Draft listing %d from their website\". Filling in the draft emails them a private link to approve it.\n\n%s",
+				(string) $in['practice_name'],
+				(string) $in['account_email'],
+				(string) $in['website'],
+				$listing,
+				admin_url( 'post.php?post=' . $listing . '&action=edit' )
+			)
+		);
+		return;
+	}
 	wp_schedule_single_event( time(), HOOK, array( $listing ) );
 	spawn_cron();
 }
@@ -352,9 +375,9 @@ function every_ten( array $s ): array {
 
 function keep_sweeping(): void {
 	$next = wp_next_scheduled( SWEEP_HOOK );
-	if ( on() && ! $next ) {
+	if ( on() && by_api() && ! $next ) {
 		wp_schedule_event( time() + 10 * MINUTE_IN_SECONDS, 'oria_ten', SWEEP_HOOK );
-	} elseif ( ! on() && $next ) {
+	} elseif ( $next && ! ( on() && by_api() ) ) {
 		wp_clear_scheduled_hook( SWEEP_HOOK );
 	}
 }
@@ -452,6 +475,20 @@ function fall_back( int $listing, string $why ): void {
  * @return array<string, mixed> 'fields', 'photos', 'pages', 'usage', 'notes'; or 'error' (and 'retry').
  */
 function draft( string $site, string $name ): array {
+	$g = gather( $site );
+	if ( ! empty( $g['error'] ) ) {
+		return $g;
+	}
+	$got = ask( $name, $g['text'], $g['links'], $g['files'] );
+	if ( ! empty( $got['error'] ) ) {
+		clear_files( $g );
+		return array( 'pages' => $g['pages'], 'files' => array(), 'usage' => $got['usage'] ?? array(), 'error' => $got['error'], 'retry' => ! empty( $got['retry'] ) );
+	}
+	return array( 'usage' => $got['usage'] ?? array() ) + finish( $got['data'], $g );
+}
+
+/** Read the site: pages, their text and links, the photos, any booking tool. */
+function gather( string $site ): array {
 	$home = Web\fetch( $site );
 	if ( 'ok' !== $home['state'] ) {
 		return array( 'error' => 'website not read: ' . $home['note'], 'pages' => array( $site ) );
@@ -477,25 +514,26 @@ function draft( string $site, string $name ): array {
 	if ( mb_strlen( trim( (string) preg_replace( '#=== PAGE.*?===#', '', $text ) ) ) < 400 ) {
 		return array( 'error' => 'too little text on the website to draft from', 'pages' => $urls );
 	}
-	$links = links( $pages );
-	$files = photos( $pages );
-	$out   = array( 'pages' => $urls, 'files' => $files );
+	return array(
+		'site'    => $site,
+		'pages'   => $urls,
+		'text'    => $text,
+		'links'   => links( $pages ),
+		'files'   => photos( $pages ),
+		'booking' => B\detect( $pages ),
+	);
+}
 
-	$got = ask( $name, $text, $links, $files );
-	$out['usage'] = $got['usage'] ?? array();
-	if ( ! empty( $got['error'] ) ) {
-		clear_files( $out );
-		return array_merge( $out, array( 'files' => array(), 'error' => $got['error'], 'retry' => ! empty( $got['retry'] ) ) );
-	}
-	$raw = $got['data'];
+/** A draft, whoever wrote it, checked against what was read. */
+function finish( array $raw, array $g ): array {
+	$files = $g['files'];
+	$out   = array( 'pages' => $g['pages'], 'files' => array(), 'usage' => array() );
 	if ( empty( $raw['is_wellness_business'] ) ) {
-		clear_files( $out );
-		return array_merge( $out, array( 'files' => array(), 'error' => 'the website does not look like a wellness business' ) );
+		clear_files( $g );
+		return array_merge( $out, array( 'error' => 'the website does not look like a wellness business' ) );
 	}
-
-	$booking = B\detect( $pages );
-	list( $fields, $notes ) = verify( $raw, $text, $links, $booking );
-	$fields['website']      = $site;
+	list( $fields, $notes ) = verify( $raw, $g['text'], $g['links'], $g['booking'] );
+	$fields['website']      = $g['site'];
 
 	$keep = array();
 	foreach ( (array) ( $raw['photos'] ?? array() ) as $ph ) {
@@ -1484,7 +1522,7 @@ function metabox( \WP_Post $post ): void {
 function render_metabox( \WP_Post $post ): void {
 	$i      = info( $post->ID );
 	$labels = array(
-		'queued'   => __( 'Waiting to be drafted', 'oria' ),
+		'queued'   => by_api() ? __( 'Waiting to be drafted', 'oria' ) : sprintf( /* translators: %d: listing id */ __( 'Waiting for a draft. Ask Claude: "Draft listing %d from their website"', 'oria' ), $post->ID ),
 		'reading'  => __( 'Being drafted now', 'oria' ),
 		'ready'    => __( 'Waiting for the owner to check it', 'oria' ),
 		'changes'  => __( 'The owner is making changes', 'oria' ),
@@ -1533,10 +1571,71 @@ function admin_act(): void {
 
 /**
  * wp oria auto-list draft <url> --name="Practice"   read and draft, write nothing
- * wp oria auto-list run <listing id>                draft a queued listing now
+ * wp oria auto-list run <listing id>                draft a queued listing now, through the API
+ *
+ * By hand:
+ * wp oria auto-list waiting                         sign-ups waiting for a draft
+ * wp oria auto-list read <listing id> <folder>      save the site's text, links and photos to a folder
+ * wp oria auto-list fill <listing id> <folder>      check <folder>/draft.json, fill the listing, email the owner
+ * wp oria auto-list give-up <listing id> <reason>   send the ordinary "fill it in yourself" email instead
  */
 function cli( array $args, array $assoc ): void {
-	if ( 'run' === ( $args[0] ?? '' ) ) {
+	$do     = (string) ( $args[0] ?? '' );
+	$id     = (int) ( $args[1] ?? 0 );
+	$folder = untrailingslashit( (string) ( $args[2] ?? '' ) );
+	if ( 'waiting' === $do ) {
+		foreach ( get_posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'pending', 'posts_per_page' => 50, 'suppress_filters' => true, 'meta_key' => STATE, 'meta_value' => 'queued' ) ) as $p ) { // phpcs:ignore WordPress.DB.SlowDBQuery
+			\WP_CLI::log( $p->ID . ' | ' . plain_title( $p->ID ) . ' | ' . ( info( $p->ID )['site'] ?? '' ) . ' | ' . $p->post_date );
+		}
+		return;
+	}
+	if ( in_array( $do, array( 'read', 'fill', 'give-up' ), true ) && ( 'queued' !== state( $id ) || 'pending' !== get_post_status( $id ) ) ) {
+		\WP_CLI::error( 'That listing is not waiting for a draft.' );
+	}
+	if ( 'give-up' === $do ) {
+		fall_back( $id, (string) ( $args[2] ?? 'not drafted' ) );
+		\WP_CLI::success( 'They have been emailed to fill it in themselves.' );
+		return;
+	}
+	if ( 'read' === $do ) {
+		if ( ! is_dir( $folder ) ) {
+			\WP_CLI::error( 'Give a folder that exists.' );
+		}
+		$g = gather( (string) info( $id )['site'] );
+		if ( ! empty( $g['error'] ) ) {
+			\WP_CLI::error( $g['error'] );
+		}
+		foreach ( $g['files'] as $n => $f ) {
+			$to = $folder . '/photo-' . ( $n + 1 ) . '.' . substr( $f['mime'], 6 );
+			copy( $f['file'], $to );
+			wp_delete_file( $f['file'] );
+			$g['files'][ $n ]['file'] = $to;
+		}
+		file_put_contents( $folder . '/read.json', wp_json_encode( $g, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		\WP_CLI::log( $g['text'] . "\n\nLINKS" );
+		foreach ( $g['links'] as $href => $words ) {
+			\WP_CLI::log( $words . ' -> ' . $href );
+		}
+		\WP_CLI::log( "\n" . count( $g['files'] ) . ' photos saved. Categories: ' . implode( ', ', array_keys( categories() ) ) );
+		return;
+	}
+	if ( 'fill' === $do ) {
+		$g   = json_decode( (string) file_get_contents( $folder . '/read.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		$raw = json_decode( (string) file_get_contents( $folder . '/draft.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		if ( ! is_array( $g ) || ! is_array( $raw ) || (string) info( $id )['site'] !== $g['site'] ) {
+			\WP_CLI::error( 'read.json or draft.json is missing, unreadable or for another website.' );
+		}
+		$d = finish( $raw, $g );
+		if ( ! empty( $d['error'] ) ) {
+			\WP_CLI::error( $d['error'] );
+		}
+		fill( $id, $d );
+		update_post_meta( $id, STATE, 'ready' );
+		ready_email( $id );
+		\WP_CLI::success( 'Filled in, and the owner has been emailed. ' . implode( ' ', $d['notes'] ) );
+		return;
+	}
+	if ( 'run' === $do ) {
 		$id = (int) ( $args[1] ?? 0 );
 		update_post_meta( $id, STATE, 'queued' );
 		work( $id );
