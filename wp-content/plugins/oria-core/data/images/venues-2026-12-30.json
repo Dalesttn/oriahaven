@@ -1,0 +1,396 @@
+{
+  "_about": "Each venue's own photos, from its own website, at Dale's request (30 Dec 2026). Stock images, posters, headshots and close-ups of children were left out. Files are carried to the server separately and loaded by tools/venue-photos.php. Remove on an owner's request.",
+  "batch": "2026-12-30-new-categories",
+  "listings": [
+    {
+      "key": "padel-west-melville",
+      "name": "Padel West",
+      "photos": [
+        {
+          "file": "padel-west-melville-1.jpg",
+          "alt": "Padel court at Padel West in Melville",
+          "src": "https://padelwest.com.au/wp/wp-content/uploads/2022/04/court_01_v1.jpg",
+          "page": "https://padelwest.com.au/"
+        },
+        {
+          "file": "padel-west-melville-2.jpg",
+          "alt": "Courts beside the lawn at Padel West",
+          "src": "https://padelwest.com.au/wp/wp-content/uploads/2022/04/court_02_v1.jpg",
+          "page": "https://padelwest.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "west-coast-padel-dalkeith",
+      "name": "West Coast Padel",
+      "photos": [
+        {
+          "file": "west-coast-padel-dalkeith-1.jpg",
+          "alt": "Outdoor padel courts at West Coast Padel in Dalkeith",
+          "src": "https://westcoastpadel.com.au/assets/hero-courts-CIDwf2vj.jpg",
+          "page": "https://westcoastpadel.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "padel-kennedy-bay",
+      "name": "Padel Kennedy Bay",
+      "photos": [
+        {
+          "file": "padel-kennedy-bay-1.jpg",
+          "alt": "Padel courts at Links Kennedy Bay from above",
+          "src": "https://linkskennedybay.com.au/wp-content/uploads/2026/11/PADEL_BANNERov.jpg",
+          "page": "https://linkskennedybay.com.au/padel/"
+        },
+        {
+          "file": "padel-kennedy-bay-2.jpg",
+          "alt": "Players on court at Padel Kennedy Bay",
+          "src": "https://linkskennedybay.com.au/wp-content/uploads/2025/11/20251119_162537.jpg",
+          "page": "https://linkskennedybay.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "adrenaline-vault-belmont",
+      "name": "Adrenaline Vault",
+      "photos": [
+        {
+          "file": "adrenaline-vault-belmont-1.jpg",
+          "alt": "The bouldering area at Adrenaline Vault",
+          "src": "https://adrenalinevault.com.au/wp-content/uploads/2024/05/Homepage-_-Our-Locations-_-Belmont.jpg",
+          "page": "https://adrenalinevault.com.au/"
+        },
+        {
+          "file": "adrenaline-vault-belmont-2.jpg",
+          "alt": "Climbing walls at Adrenaline Vault",
+          "src": "https://adrenalinevault.com.au/wp-content/uploads/2024/05/Home-Page-_-Lead-Rope.jpg",
+          "page": "https://adrenalinevault.com.au/"
+        },
+        {
+          "file": "adrenaline-vault-belmont-3.jpg",
+          "alt": "A climber on a rope at Adrenaline Vault",
+          "src": "https://adrenalinevault.com.au/wp-content/uploads/2024/05/lead-course.jpg",
+          "page": "https://adrenalinevault.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "the-boulder-hub-wangara",
+      "name": "The Boulder Hub",
+      "photos": [
+        {
+          "file": "the-boulder-hub-wangara-1.jpg",
+          "alt": "A climber on the wall at The Boulder Hub",
+          "src": "https://theboulderhub.com.au/wp-content/uploads/2020/10/Hub-18-e1603948046805.jpg",
+          "page": "https://theboulderhub.com.au/"
+        },
+        {
+          "file": "the-boulder-hub-wangara-2.jpg",
+          "alt": "A group in front of the wall at The Boulder Hub",
+          "src": "https://theboulderhub.com.au/wp-content/uploads/2019/11/hub-151.jpg",
+          "page": "https://theboulderhub.com.au/"
+        },
+        {
+          "file": "the-boulder-hub-wangara-3.jpg",
+          "alt": "Bouldering at The Boulder Hub",
+          "src": "https://theboulderhub.com.au/wp-content/uploads/2019/11/hub-540.jpg",
+          "page": "https://theboulderhub.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "oasis-climbing-malaga",
+      "name": "Oasis Climbing",
+      "photos": [
+        {
+          "file": "oasis-climbing-malaga-1.jpg",
+          "alt": "Climbers on the walls at Oasis Climbing",
+          "src": "https://static.wixstatic.com/media/4f3c69_84e2ae0ade774feb9b444c45fe308d25~mv2.jpg/v1/fit/w_1600,h_1200,q_85/a.jpg",
+          "page": "https://www.oasisclimbing.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "portside-boulders-oconnor",
+      "name": "Portside Boulders",
+      "photos": [
+        {
+          "file": "portside-boulders-oconnor-1.jpg",
+          "alt": "Inside the Portside Boulders gym",
+          "src": "https://static.wixstatic.com/media/349999_59abd28b8b694febbdb8d64e4e84a5e8f000.jpg/v1/fit/w_1600,h_1200,q_85/a.jpg",
+          "page": "https://www.portsideboulders.com.au/"
+        },
+        {
+          "file": "portside-boulders-oconnor-2.jpg",
+          "alt": "A climber on an overhang at Portside Boulders",
+          "src": "https://static.wixstatic.com/media/349999_0eff8041fd0b495a9fa444bc1906ca5f~mv2.jpg/v1/fit/w_1600,h_1200,q_85/a.jpg",
+          "page": "https://www.portsideboulders.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "urban-jungle-jandakot",
+      "name": "Urban Jungle Indoor Rock Climbing",
+      "photos": [
+        {
+          "file": "urban-jungle-jandakot-1.jpg",
+          "alt": "The climbing walls at Urban Jungle",
+          "src": "https://images.squarespace-cdn.com/content/v1/5c5a8757348cd92253532c8c/1732083943806-GYPPLI6GUMRILPE182XE/044_UJ-SLSR3_DWP_1705.jpg?format=1500w",
+          "page": "https://www.urbanjungleirc.com/"
+        },
+        {
+          "file": "urban-jungle-jandakot-2.jpg",
+          "alt": "Roped climbing walls at Urban Jungle",
+          "src": "https://images.squarespace-cdn.com/content/v1/5c5a8757348cd92253532c8c/1702442442695-WHEMB0YDHTFPAUYV7GM1/Rumble22_FirstRelease_Youth_0050.JPG?format=1500w",
+          "page": "https://www.urbanjungleirc.com/"
+        },
+        {
+          "file": "urban-jungle-jandakot-3.jpg",
+          "alt": "A climber bouldering at Urban Jungle",
+          "src": "https://images.squarespace-cdn.com/content/v1/5c5a8757348cd92253532c8c/a5024615-5dd0-4fc7-87dc-b03f3f7e5020/Rumble22_FirstRelease_Intermediate_0030.jpg?format=1500w",
+          "page": "https://www.urbanjungleirc.com/"
+        }
+      ]
+    },
+    {
+      "key": "wanneroo-riding-centre",
+      "name": "Wanneroo Riding Centre",
+      "photos": [
+        {
+          "file": "wanneroo-riding-centre-1.jpg",
+          "alt": "A row of horses at Wanneroo Riding Centre",
+          "src": "https://img1.wsimg.com/isteam/ip/06860d71-2298-4107-a5b8-909fe0c77d2f/7c8720f0-6f81-4a6e-a735-3e053688926d.jpg",
+          "page": "https://wannerooridingcentre.com.au/"
+        },
+        {
+          "file": "wanneroo-riding-centre-2.jpg",
+          "alt": "Three riders at Wanneroo Riding Centre",
+          "src": "https://img1.wsimg.com/isteam/ip/06860d71-2298-4107-a5b8-909fe0c77d2f/IMG_2401.jpeg",
+          "page": "https://wannerooridingcentre.com.au/riding-lessons"
+        }
+      ]
+    },
+    {
+      "key": "brockmans-riding-school-oakford",
+      "name": "Brockman's Riding School",
+      "photos": [
+        {
+          "file": "brockmans-riding-school-oakford-1.jpg",
+          "alt": "Riders in the arena at Brockman's Riding School",
+          "src": "https://www.brockmansridingschool.com.au/wp-content/uploads/2016/03/Lessons.jpg",
+          "page": "https://www.brockmansridingschool.com.au/service/lessons/"
+        },
+        {
+          "file": "brockmans-riding-school-oakford-2.jpg",
+          "alt": "A lesson in the arena at Brockman's Riding School",
+          "src": "https://www.brockmansridingschool.com.au/wp-content/uploads/2016/03/Lessons-3.jpg",
+          "page": "https://www.brockmansridingschool.com.au/service/lessons/"
+        }
+      ]
+    },
+    {
+      "key": "zia-park-equestrian-centre-gidgegannup",
+      "name": "Zia Park Equestrian Centre",
+      "photos": [
+        {
+          "file": "zia-park-equestrian-centre-gidgegannup-1.jpg",
+          "alt": "Horses in a paddock at Zia Park",
+          "src": "https://images.squarespace-cdn.com/content/v1/57de3733893fc0fde4ed9ab5/1480827681048-HU8TN1XFPLXOTINHRFHX/Agist+mares+paddock.jpg?format=1500w",
+          "page": "https://www.ziapark.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "jarrahdale-equestrian",
+      "name": "Jarrahdale Equestrian Centre",
+      "photos": [
+        {
+          "file": "jarrahdale-equestrian-1.jpg",
+          "alt": "A trail ride at Jarrahdale Equestrian Centre",
+          "src": "https://jarrahdaleequestrian.com.au/wp-content/uploads/2023/05/G2--scaled.jpg",
+          "page": "https://jarrahdaleequestrian.com.au/"
+        },
+        {
+          "file": "jarrahdale-equestrian-2.jpg",
+          "alt": "Riders in the hills at Jarrahdale Equestrian Centre",
+          "src": "https://jarrahdaleequestrian.com.au/wp-content/uploads/revslider/o/14/74aced53729dc6a599beb3e34980b048.webp",
+          "page": "https://jarrahdaleequestrian.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "claremont-therapeutic-riding-centre",
+      "name": "Claremont Therapeutic Riding Centre",
+      "photos": [
+        {
+          "file": "claremont-therapeutic-riding-centre-1.jpg",
+          "alt": "Volunteers and a rider at Claremont Therapeutic Riding Centre",
+          "src": "https://claremonttherapeuticridingcentre.org.au/wp-content/uploads/2024/05/IMG_9290_small-scaled.jpg",
+          "page": "https://claremonttherapeuticridingcentre.org.au/"
+        }
+      ]
+    },
+    {
+      "key": "market-street-counselling-fremantle",
+      "name": "Market Street Counselling",
+      "photos": [
+        {
+          "file": "market-street-counselling-fremantle-1.jpg",
+          "alt": "The counselling room at Market Street Counselling",
+          "src": "https://images.squarespace-cdn.com/content/v1/6858f66934bc2204ff77b77e/577dbeaa-bd83-4910-8977-619a5ba25ef0/Autumn+mornings.jpeg?format=1500w",
+          "page": "https://www.marketstreetcounselling.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "cottesloe-counselling-centre",
+      "name": "Cottesloe Counselling Centre",
+      "photos": [
+        {
+          "file": "cottesloe-counselling-centre-1.jpg",
+          "alt": "The garden at Cottesloe Counselling Centre",
+          "src": "https://cottesloecounselling.com.au/wp-content/uploads/2022/02/CottesloeCouncelling_2021_17-e1754638553282.jpg",
+          "page": "https://cottesloecounselling.com.au/"
+        },
+        {
+          "file": "cottesloe-counselling-centre-2.jpg",
+          "alt": "The entrance wall at Cottesloe Counselling Centre",
+          "src": "https://cottesloecounselling.com.au/wp-content/uploads/2022/02/CottesloeCouncelling_2021_21.jpg",
+          "page": "https://cottesloecounselling.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "danza-loca-perth",
+      "name": "Danza Loca",
+      "photos": [
+        {
+          "file": "danza-loca-perth-1.jpg",
+          "alt": "A partner dance class at Danza Loca",
+          "src": "https://www.danzaloca.com/wp-content/uploads/2011/06/IMG_0316.jpg",
+          "page": "https://www.danzaloca.com/salsa/classes"
+        },
+        {
+          "file": "danza-loca-perth-2.jpg",
+          "alt": "A large Danza Loca dance class",
+          "src": "https://www.danzaloca.com/wp-content/uploads/2011/06/DSC_7804.jpg",
+          "page": "https://www.danzaloca.com/"
+        }
+      ]
+    },
+    {
+      "key": "danza-pasion",
+      "name": "Danza Pasión",
+      "photos": [
+        {
+          "file": "danza-pasion-1.jpg",
+          "alt": "Dancers at a Danza Pasión ball",
+          "src": "https://www.danzapasion.com.au/wp-content/uploads/2015/03/galaball05.jpg",
+          "page": "https://www.danzapasion.com.au/gallery/"
+        },
+        {
+          "file": "danza-pasion-2.jpg",
+          "alt": "A couple performing at a Danza Pasión ball",
+          "src": "https://www.danzapasion.com.au/wp-content/uploads/2015/03/galaball36.jpg",
+          "page": "https://www.danzapasion.com.au/gallery/"
+        }
+      ]
+    },
+    {
+      "key": "west-australian-ballet-maylands",
+      "name": "West Australian Ballet",
+      "photos": [
+        {
+          "file": "west-australian-ballet-maylands-1.jpg",
+          "alt": "An adult ballet class at West Australian Ballet",
+          "src": "https://waballet.com.au/assets/gallery/ABC-resize4.jpg?fit=cover&format=webp&quality=82&height=1542&width=2560&s=aEyhz3ollBwjWfKB2ON38_CVn2X01ZHy1FixauAex2E",
+          "page": "https://waballet.com.au/adult-ballet-classes"
+        },
+        {
+          "file": "west-australian-ballet-maylands-2.jpg",
+          "alt": "Adult ballet students at the barre",
+          "src": "https://waballet.com.au/assets/gallery/ABC-resize2.jpg?fit=cover&format=webp&quality=82&height=1542&width=2560&s=cbOJogRvvOXebiQXYzLG_v7CUAABSPfD7V7s8d4xdTM",
+          "page": "https://waballet.com.au/adult-ballet-classes"
+        }
+      ]
+    },
+    {
+      "key": "street-corner-dance-west-perth",
+      "name": "Street Corner Dance",
+      "photos": [
+        {
+          "file": "street-corner-dance-west-perth-1.jpg",
+          "alt": "A hip hop class at Street Corner Dance",
+          "src": "https://images.squarespace-cdn.com/content/v1/6670310636927d2529236593/0f5f3cce-c10c-4fc0-966c-2ed78c999ac6/20250904_oSaam-46.jpg?format=1500w",
+          "page": "https://www.streetcornerdance.com/"
+        },
+        {
+          "file": "street-corner-dance-west-perth-2.jpg",
+          "alt": "Dancers in the Street Corner Dance studio",
+          "src": "https://images.squarespace-cdn.com/content/v1/6670310636927d2529236593/ba92ca7c-1bad-4bb8-900a-60098bef8390/IMG_6625.jpg?format=1500w",
+          "page": "https://www.streetcornerdance.com/"
+        }
+      ]
+    },
+    {
+      "key": "m1fc-osborne-park",
+      "name": "M1FC",
+      "photos": [
+        {
+          "file": "m1fc-osborne-park-1.jpg",
+          "alt": "A jiu-jitsu class at M1FC",
+          "src": "https://m1fc.com.au/wp-content/uploads/2025/11/880AB98E-2796-4615-BE41-DA04B3FD39BC.jpeg",
+          "page": "https://m1fc.com.au/bjj-beginners-course/"
+        },
+        {
+          "file": "m1fc-osborne-park-2.jpg",
+          "alt": "The entrance to M1FC in Osborne Park",
+          "src": "https://m1fc.com.au/wp-content/uploads/2025/11/PXL_20210428_070416988.MP-EDIT-1.jpg",
+          "page": "https://m1fc.com.au/faq/"
+        }
+      ]
+    },
+    {
+      "key": "champions-gym-myaree",
+      "name": "Champions Gym",
+      "photos": [
+        {
+          "file": "champions-gym-myaree-1.jpg",
+          "alt": "Boxing training at Champions Gym",
+          "src": "https://championsgym.com.au/wp-content/uploads/2024/05/IMG_0113-1.jpg",
+          "page": "https://championsgym.com.au/"
+        },
+        {
+          "file": "champions-gym-myaree-2.jpg",
+          "alt": "A class at Champions Gym",
+          "src": "https://championsgym.com.au/wp-content/uploads/2022/11/ChampionsGym_150521-202-1.jpg",
+          "page": "https://championsgym.com.au/location/myaree/"
+        },
+        {
+          "file": "champions-gym-myaree-3.jpg",
+          "alt": "Sparring at Champions Gym",
+          "src": "https://championsgym.com.au/wp-content/uploads/2022/11/ChampionsGym_150521-188-1.jpg",
+          "page": "https://championsgym.com.au/location/myaree/"
+        }
+      ]
+    },
+    {
+      "key": "guardians-gym-east-perth",
+      "name": "Guardians Gym",
+      "photos": [
+        {
+          "file": "guardians-gym-east-perth-1.jpg",
+          "alt": "Muay Thai training at Guardians Gym",
+          "src": "https://images.squarespace-cdn.com/content/v1/60694967c62f0c4b68d4e5d5/4e5b7048-1a75-4b1a-a8e1-18af5ad29b0f/IMG_6532.JPG?format=1500w",
+          "page": "https://www.guardiansgym.com/"
+        },
+        {
+          "file": "guardians-gym-east-perth-2.jpg",
+          "alt": "Jiu-jitsu training at Guardians Gym",
+          "src": "https://images.squarespace-cdn.com/content/v1/60694967c62f0c4b68d4e5d5/ac28a60e-6f42-4b4a-b0f7-85fa41d2a506/IMG_6033.JPG?format=1500w",
+          "page": "https://www.guardiansgym.com/"
+        }
+      ]
+    }
+  ]
+}
