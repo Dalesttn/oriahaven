@@ -342,6 +342,10 @@ while ( have_posts() ) :
 		);
 	}
 
+	if ( function_exists( '\Oria\Core\Studio\here_slot' ) ) {
+		\Oria\Core\Studio\here_slot();
+	}
+
 	if ( $oria_related ) :
 		?>
 	<section class="section band-sand">

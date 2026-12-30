@@ -1,0 +1,39 @@
+/* Oria Digital cards (includes/studio-cards.php). */
+.ostu { margin-block: clamp(28px, 5vw, 56px); min-height: 360px; container-type: inline-size; }
+.ostu--in { margin-block: 24px 0; }
+.ostu__card {
+	--bg: #0B2F30; --fg: #F5F4F0; --tx: #CFDDD9; --b: #F5F4F0; --bt: #082220;
+	position: relative; display: block; overflow: hidden; min-height: 360px; border-radius: 18px;
+	background: var(--bg); color: var(--fg); text-decoration: none;
+}
+.ostu__card--website { --bg: #D3C3AF; --fg: #082220; --tx: #23403C; --b: #0E3B38; --bt: #F5F4F0; }
+.ostu__card--booking { --bg: #F75A3A; --fg: #210803; --tx: #210803; --b: #210803; --bt: #FFF6F2; }
+.ostu__card--google { --bg: #0B2A25; }
+.ostu__card:hover { color: var(--fg); }
+.ostu__card:focus-visible { outline: 3px solid #0E3B38; outline-offset: 4px; }
+.ostu__img {
+	position: absolute; top: 0; right: 0; width: auto; max-width: none; height: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+	-webkit-mask-image: linear-gradient(90deg, transparent, #000 34%); mask-image: linear-gradient(90deg, transparent, #000 34%);
+}
+.ostu__body {
+	position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+	box-sizing: border-box; width: 51%; min-height: 360px; padding: 32px 0 32px 44px;
+}
+.ostu__by { font-size: 13px; font-weight: 600; color: var(--tx); }
+.ostu__head { margin: 12px 0 14px; font-family: var(--font-edit); font-size: clamp(2rem, 4cqi, 2.85rem); line-height: 1.06; letter-spacing: -.015em; text-wrap: balance; }
+.ostu__text { max-width: 40ch; font-size: 1rem; line-height: 1.5; color: var(--tx); }
+.ostu__go { margin-top: 22px; padding: 14px 22px; border-radius: 10px; background: var(--b); color: var(--bt); font-size: 15.5px; font-weight: 700; transition: transform .18s; }
+.ostu__card:hover .ostu__go { transform: translateX(5px); }
+@container (max-width: 760px) {
+	.ostu__card { min-height: 0; max-width: 520px; margin-inline: auto; }
+	.ostu__img {
+		position: static; display: block; width: 100%; height: 215px; object-position: right center;
+		-webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent);
+	}
+	.ostu__body { width: 100%; min-height: 0; padding: 6px 22px 24px; }
+	.ostu__head { margin: 8px 0 10px; font-size: 1.95rem; }
+	.ostu__text { font-size: 15px; }
+	.ostu__go { width: 100%; box-sizing: border-box; margin-top: 18px; text-align: center; }
+}
+@media (max-width: 760px) { .ostu { min-height: 470px; } }
+@media (prefers-reduced-motion: reduce) { .ostu__go { transition: none; } }

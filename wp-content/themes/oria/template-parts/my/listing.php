@@ -361,6 +361,9 @@ $oria_thumb = $oria_logo && wp_attachment_is_image( $oria_logo )
 	 * page (listing_for() above), nothing about their listing travels in the
 	 * link, and asking has no bearing on the directory.
 	 */
+	if ( function_exists( '\Oria\Core\Studio\showing' ) && \Oria\Core\Studio\showing() ) :
+		\Oria\Core\Studio\slot( 'dashboard' );
+	else :
 	?>
 	<aside class="mylhelp" aria-labelledby="mylhelp-h">
 		<div>
@@ -372,5 +375,6 @@ $oria_thumb = $oria_logo && wp_attachment_is_image( $oria_logo )
 			<?php esc_html_e( 'Explore website help', 'oria' ); ?>
 		</a>
 	</aside>
+	<?php endif; ?>
 
 </section>

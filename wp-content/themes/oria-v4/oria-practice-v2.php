@@ -1952,6 +1952,11 @@ $oria_panel_close = static fn( string $k ): string => isset( $oria_tabs[ $k ] ) 
 	<div class="xc-browse-end" aria-hidden="true"></div>
 </section>
 <?php echo $oria_panel_close( 'places' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+<?php
+if ( function_exists( '\Oria\Core\Studio\here_slot' ) ) {
+	\Oria\Core\Studio\here_slot();
+}
+?>
 <?php ob_start(); // Everything after the results is gathered into chunks and printed in the redesign's order below. ?>
 
 <?php

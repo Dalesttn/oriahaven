@@ -697,6 +697,11 @@ $oria_dd_spa = $oria_dd_ok ? get_term_by( 'slug', 'spa', 'practice' ) : false;
 <?php endif; ?>
 
 <!-- 5b. Your Perth weekend, the Thursday email -->
+<?php
+if ( function_exists( '\Oria\Core\Studio\here_slot' ) ) {
+	\Oria\Core\Studio\here_slot();
+}
+?>
 <section class="wrap xh-sec" aria-label="<?php esc_attr_e( 'Your Perth weekend email', 'oria' ); ?>">
 	<?php get_template_part( 'template-parts/weekend-signup', null, array( 'source' => 'home' ) ); ?>
 </section>
