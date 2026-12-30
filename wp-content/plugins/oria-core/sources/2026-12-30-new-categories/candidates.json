@@ -1,0 +1,2802 @@
+{
+ "batch": "2026-12-30-new-categories",
+ "_note": "Six new categories, five practices each. Facts read from each practice's own website on 30 December 2026; every excerpt is verbatim. Blurbs are our own words.",
+ "candidates": [
+  {
+   "key": "padel-west-melville",
+   "category": "padel",
+   "status": "candidate",
+   "name": "Padel West",
+   "kind": "place",
+   "website": "https://padelwest.com.au/",
+   "source_urls": [
+    "https://padelwest.com.au/",
+    "https://padelwest.com.au/wp/contact-us/"
+   ],
+   "suburb": "Melville",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "Melville Palmyra Tennis Club, Cnr Canning Hwy and Stock Rd, Melville WA 6156",
+   "meeting_varies": false,
+   "blurb": "Two padel courts at the Melville Palmyra Tennis Club, open from early morning to late evening every day. Hire racquets come with the court booking and balls are sold from a vending machine on site. Social sessions and coaching groups are sorted by level.",
+   "join": {
+    "method": "booking",
+    "url": "https://padelwest.com.au/"
+   },
+   "cost": "paid",
+   "price_note": "Court hire $48 an hour off-peak, $60 an hour peak ($12 or $15 each with four players); membership $80 a month",
+   "schedule": "Every day, 6am to 10pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Courts",
+     "value": "2"
+    },
+    {
+     "label": "Equipment",
+     "value": "Racquets included with the booking; balls sold on site"
+    },
+    {
+     "label": "Coaching and socials",
+     "value": "Level-based social sessions and coaching groups"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "hello@padelwest.com.au",
+    "phone": "0430 403 140"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "Padel West"
+    },
+    {
+     "field": "activity",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "We have courts available for hire everyday from 6am-10pm"
+    },
+    {
+     "field": "location",
+     "url": "https://padelwest.com.au/wp/contact-us/",
+     "excerpt": "Cnr Canning Hwy and Stock Rd, Melville 6156"
+    },
+    {
+     "field": "cost",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "$12/person/hour ($48/hour)"
+    },
+    {
+     "field": "price",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "$15/person/hour ($60/hour)"
+    },
+    {
+     "field": "schedule",
+     "url": "https://padelwest.com.au/wp/contact-us/",
+     "excerpt": "Mon to Sun: 6am to 10pm"
+    },
+    {
+     "field": "join",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "BOOK A COURT NOW"
+    },
+    {
+     "field": "detail:Courts",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "select a time on Padel 1 or Padel 2"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "Hire racquets are provided in the booking fee"
+    },
+    {
+     "field": "detail:Coaching and socials",
+     "url": "https://padelwest.com.au/",
+     "excerpt": "Social Sessions and Coaching Groups"
+    }
+   ]
+  },
+  {
+   "key": "padel-perth-reabold-floreat",
+   "category": "padel",
+   "status": "candidate",
+   "name": "Padel Perth Reabold",
+   "kind": "place",
+   "website": "https://playpadel.com.au/",
+   "source_urls": [
+    "https://playpadel.com.au/",
+    "https://playpadel.com.au/about-us/",
+    "https://playpadel.com.au/contact-us/"
+   ],
+   "suburb": "Floreat",
+   "region": "west",
+   "meeting_point": "",
+   "address": "Reabold Tennis Club, 24 Oceanic Drive, Floreat WA 6014",
+   "meeting_varies": false,
+   "blurb": "The club that brought padel to WA in February 2020, with three outdoor courts at Reabold Tennis Club in Floreat. Anyone can book without joining, and there are social sessions plus individual and group coaching.",
+   "join": {
+    "method": "booking",
+    "url": "https://playpadel.com.au/"
+   },
+   "cost": "paid",
+   "price_note": "Court hire $48 an hour off-peak, $60 an hour peak; socials from $25 a person",
+   "schedule": "Courts open every day, 7am to 10pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Courts",
+     "value": "3 outdoor"
+    },
+    {
+     "label": "Equipment",
+     "value": "Racquet hire $5"
+    },
+    {
+     "label": "Coaching and socials",
+     "value": "Socials, plus individual and group coaching"
+    }
+   ],
+   "flags": [
+    "Fees list weekday courts from 6am, contact page says 7am"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "0403 095 551"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://playpadel.com.au/",
+     "excerpt": "Padel Perth Reabold"
+    },
+    {
+     "field": "activity",
+     "url": "https://playpadel.com.au/about-us/",
+     "excerpt": "the first padel club in WA, with 3 outdoor courts"
+    },
+    {
+     "field": "location",
+     "url": "https://playpadel.com.au/contact-us/",
+     "excerpt": "24 Oceanic Drive, Floreat WA 6014"
+    },
+    {
+     "field": "cost",
+     "url": "https://playpadel.com.au/",
+     "excerpt": "$48/HOUR"
+    },
+    {
+     "field": "price",
+     "url": "https://playpadel.com.au/",
+     "excerpt": "$60/HOUR"
+    },
+    {
+     "field": "schedule",
+     "url": "https://playpadel.com.au/contact-us/",
+     "excerpt": "Monday to Sunday 7 am – 10 pm"
+    },
+    {
+     "field": "join",
+     "url": "https://playpadel.com.au/contact-us/",
+     "excerpt": "Booking online is mandatory"
+    },
+    {
+     "field": "detail:Courts",
+     "url": "https://playpadel.com.au/about-us/",
+     "excerpt": "3 outdoor courts"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://playpadel.com.au/",
+     "excerpt": "Racquet hire $5 from vending"
+    },
+    {
+     "field": "detail:Coaching and socials",
+     "url": "https://playpadel.com.au/",
+     "excerpt": "Socials from $25PP"
+    }
+   ]
+  },
+  {
+   "key": "west-coast-padel-dalkeith",
+   "category": "padel",
+   "status": "candidate",
+   "name": "West Coast Padel",
+   "kind": "place",
+   "website": "https://westcoastpadel.com.au/",
+   "source_urls": [
+    "https://westcoastpadel.com.au/"
+   ],
+   "suburb": "Dalkeith",
+   "region": "west",
+   "meeting_point": "",
+   "address": "Dalkeith Nedlands Bowling Club, 55 Jutland Parade, Dalkeith WA",
+   "meeting_varies": false,
+   "blurb": "Three panoramic courts beside the river at the Dalkeith Nedlands Bowling Club. Newcomers can start with an hour on court with a coach, in a group of two to four, with rackets and balls supplied. Courts are booked through the Playtomic app.",
+   "join": {
+    "method": "booking",
+    "url": "https://westcoastpadel.com.au/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Every day, 6am to 10:30pm",
+   "beginner": "yes",
+   "come_alone": "yes",
+   "tags": [],
+   "details": [
+    {
+     "label": "Courts",
+     "value": "3 panoramic"
+    },
+    {
+     "label": "Equipment",
+     "value": "Racket hire with your booking; balls from a vending machine"
+    },
+    {
+     "label": "Coaching and socials",
+     "value": "60-minute intro with a coach, classes and socials"
+    }
+   ],
+   "flags": [
+    "Court prices are only shown in Playtomic"
+   ],
+   "contact": {
+    "email": "manager@westcoastpadel.com.au",
+    "phone": "0406 703 002"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "West Coast Padel"
+    },
+    {
+     "field": "activity",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "Three panoramic courts at Dalkeith"
+    },
+    {
+     "field": "location",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "55 Jutland Parade, Dalkeith WA"
+    },
+    {
+     "field": "schedule",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "Open 6am to 10:30pm, every day"
+    },
+    {
+     "field": "join",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "Book on Playtomic"
+    },
+    {
+     "field": "beginner",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "No experience needed."
+    },
+    {
+     "field": "come_alone",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "Classes & socials. No partner needed."
+    },
+    {
+     "field": "detail:Courts",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "Three panoramic courts"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "Racket hire available, add it when booking"
+    },
+    {
+     "field": "detail:Coaching and socials",
+     "url": "https://westcoastpadel.com.au/",
+     "excerpt": "An hour on court with one of our coaches"
+    }
+   ]
+  },
+  {
+   "key": "padel-360-yangebup",
+   "category": "padel",
+   "status": "candidate",
+   "name": "Padel 360",
+   "kind": "place",
+   "website": "https://www.padel360clubs.com.au/",
+   "source_urls": [
+    "https://www.padel360clubs.com.au/",
+    "https://www.padel360clubs.com.au/faqs"
+   ],
+   "suburb": "Yangebup",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "40 Birchley Road, Yangebup WA 6164",
+   "meeting_varies": false,
+   "blurb": "A four-court outdoor padel club in Yangebup, near Cockburn, with seating and a restaurant on site. It suggests off-peak hours for a first hit, and lists beginner-friendly classes and social games.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.padel360clubs.com.au/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Every day, 7am to 10pm",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Courts",
+     "value": "4 outdoor"
+    }
+   ],
+   "flags": [
+    "Casual court price is not published"
+   ],
+   "contact": {
+    "email": "hello@padel360.com.au",
+    "phone": "0433 212 912"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.padel360clubs.com.au/",
+     "excerpt": "Padel 360 Perth"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.padel360clubs.com.au/faqs",
+     "excerpt": "Padel is a fun, fast-paced racket sport"
+    },
+    {
+     "field": "location",
+     "url": "https://www.padel360clubs.com.au/",
+     "excerpt": "40 Birchley Road, Yangebup, WA, 6164"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.padel360clubs.com.au/",
+     "excerpt": "Monday to Sunday: 7am - 10pm"
+    },
+    {
+     "field": "join",
+     "url": "https://www.padel360clubs.com.au/",
+     "excerpt": "Book your court now"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.padel360clubs.com.au/faqs",
+     "excerpt": "beginner-friendly classes and social games"
+    },
+    {
+     "field": "detail:Courts",
+     "url": "https://www.padel360clubs.com.au/",
+     "excerpt": "4 COURTS OUTDOOR"
+    }
+   ]
+  },
+  {
+   "key": "padel-kennedy-bay",
+   "category": "padel",
+   "status": "candidate",
+   "name": "Padel Kennedy Bay",
+   "kind": "place",
+   "website": "https://linkskennedybay.com.au/padel/",
+   "source_urls": [
+    "https://linkskennedybay.com.au/padel/",
+    "https://linkskennedybay.com.au/contact/",
+    "https://linkskennedybay.com.au/padel-faqs/"
+   ],
+   "suburb": "Port Kennedy",
+   "region": "peel",
+   "meeting_point": "",
+   "address": "1 Course Lane, Port Kennedy WA 6172",
+   "meeting_varies": false,
+   "blurb": "Padel courts at the Links Kennedy Bay golf course in Port Kennedy, south of Rockingham. No membership is needed; courts are booked in the Playbypoint app. First-timers are pointed to the open sessions, and a coach takes bookings during the week.",
+   "join": {
+    "method": "booking",
+    "url": "https://linkskennedybay.com.au/padel/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Equipment",
+     "value": "Racquets to rent and balls to buy; not included in the booking"
+    },
+    {
+     "label": "Coaching and socials",
+     "value": "Coaching sessions, social nights and morning socials"
+    }
+   ],
+   "flags": [
+    "Court price is only shown in Playbypoint"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "(08) 9548 7399"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://linkskennedybay.com.au/padel/",
+     "excerpt": "Padel Kennedy Bay"
+    },
+    {
+     "field": "activity",
+     "url": "https://linkskennedybay.com.au/padel/",
+     "excerpt": "just book a court and play when it suits you"
+    },
+    {
+     "field": "location",
+     "url": "https://linkskennedybay.com.au/contact/",
+     "excerpt": "1 Course Lane, Port Kennedy Western Australia 6172"
+    },
+    {
+     "field": "join",
+     "url": "https://linkskennedybay.com.au/padel/",
+     "excerpt": "BOOK A COURT"
+    },
+    {
+     "field": "beginner",
+     "url": "https://linkskennedybay.com.au/padel-faqs/",
+     "excerpt": "If you have never played before the open sessions would be the way to go"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://linkskennedybay.com.au/padel-faqs/",
+     "excerpt": "we have balls to purchase and racquets to rent"
+    },
+    {
+     "field": "detail:Coaching and socials",
+     "url": "https://linkskennedybay.com.au/padel-faqs/",
+     "excerpt": "social nights, rating nights, morning socials, and padel and pizza"
+    }
+   ]
+  },
+  {
+   "key": "adrenaline-vault-belmont",
+   "category": "climbing",
+   "status": "candidate",
+   "name": "Adrenaline Vault",
+   "kind": "place",
+   "website": "https://adrenalinevault.com.au/",
+   "source_urls": [
+    "https://adrenalinevault.com.au/",
+    "https://adrenalinevault.com.au/locations/",
+    "https://adrenalinevault.com.au/pricing/",
+    "https://adrenalinevault.com.au/contact-us/"
+   ],
+   "suburb": "Belmont",
+   "region": "central",
+   "meeting_point": "",
+   "address": "72 Robinson Avenue, Belmont WA 6104",
+   "meeting_varies": false,
+   "blurb": "An indoor climbing gym in Belmont with bouldering, top rope, lead climbing and auto-belays, and a second, bouldering-only gym in Cockburn Central. No booking is needed for a casual climb, and a beginner's bouldering course is on offer.",
+   "join": {
+    "method": "booking",
+    "url": "https://adrenalinevault.com.au/"
+   },
+   "cost": "paid",
+   "price_note": "Casual day pass $26 adult, $24 concession; two-week starter pack $35 with gear hire",
+   "price_from": 26,
+   "schedule": "Belmont: weekdays 10am to 10pm (Wednesday from 6am), weekends 8am to 7pm",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Climbing styles",
+     "value": "Bouldering, top rope, lead and auto-belay"
+    },
+    {
+     "label": "Second gym",
+     "value": "Cockburn Central (bouldering only)"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "enquiries@adrenalinevault.com.au",
+    "phone": "(08) 6107 8359"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://adrenalinevault.com.au/",
+     "excerpt": "Adrenaline Vault"
+    },
+    {
+     "field": "activity",
+     "url": "https://adrenalinevault.com.au/locations/",
+     "excerpt": "Explore bouldering, top rope, lead climbing and five auto-belays"
+    },
+    {
+     "field": "location",
+     "url": "https://adrenalinevault.com.au/locations/",
+     "excerpt": "72 Robinson Avenue, Belmont WA 6104"
+    },
+    {
+     "field": "cost",
+     "url": "https://adrenalinevault.com.au/",
+     "excerpt": "Casual Day pass $26"
+    },
+    {
+     "field": "price",
+     "url": "https://adrenalinevault.com.au/pricing/",
+     "excerpt": "Casual Day Pass (Climb) $26 $24"
+    },
+    {
+     "field": "schedule",
+     "url": "https://adrenalinevault.com.au/contact-us/",
+     "excerpt": "Wed: 6am – 10pm"
+    },
+    {
+     "field": "join",
+     "url": "https://adrenalinevault.com.au/",
+     "excerpt": "NO BOOKING REQUIRED"
+    },
+    {
+     "field": "beginner",
+     "url": "https://adrenalinevault.com.au/",
+     "excerpt": "Beginner’s Bouldering"
+    },
+    {
+     "field": "detail:Climbing styles",
+     "url": "https://adrenalinevault.com.au/",
+     "excerpt": "Bouldering, top rope, lead climbing and auto-belays"
+    },
+    {
+     "field": "detail:Second gym",
+     "url": "https://adrenalinevault.com.au/locations/",
+     "excerpt": "443 Yangebup Rd, Cockburn Central WA 6164"
+    }
+   ]
+  },
+  {
+   "key": "the-boulder-hub-wangara",
+   "category": "climbing",
+   "status": "candidate",
+   "name": "The Boulder Hub",
+   "kind": "place",
+   "website": "https://theboulderhub.com.au/",
+   "source_urls": [
+    "https://theboulderhub.com.au/contact-us/",
+    "https://theboulderhub.com.au/your-visit/price-list/"
+   ],
+   "suburb": "Wangara",
+   "region": "north",
+   "meeting_point": "",
+   "address": "Units 1-2, 84 Berriman Dr, Wangara WA 6065",
+   "meeting_varies": false,
+   "blurb": "A bouldering gym in Wangara that has been running since November 2013. First-time visitors can buy a starter pack covering three visits and shoe hire. There are day passes, punch cards and prepaid memberships with no lock-in contract.",
+   "join": {
+    "method": "booking",
+    "url": "https://theboulderhub.com.au/your-visit/price-list/"
+   },
+   "cost": "paid",
+   "price_note": "Day pass $23 adult, $20 student, $16.50 for 11 and under; first-visit starter pack $50 for three visits with shoe hire",
+   "price_from": 23,
+   "schedule": "Weekdays 3pm to 10pm, weekends 10am to 6pm",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Climbing styles",
+     "value": "Bouldering"
+    },
+    {
+     "label": "Gear hire",
+     "value": "Shoes $5, chalk bucket $2.50"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "info@theboulderhub.com.au",
+    "phone": "(08) 9309 9876"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://theboulderhub.com.au/contact-us/",
+     "excerpt": "The Boulder Hub"
+    },
+    {
+     "field": "activity",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "First Time Bouldering"
+    },
+    {
+     "field": "location",
+     "url": "https://theboulderhub.com.au/contact-us/",
+     "excerpt": "Units 1-2, 84 Berriman Dr Wangara, 6065 WA"
+    },
+    {
+     "field": "cost",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "$23.00"
+    },
+    {
+     "field": "price",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "Starter Pack (includes 3 passes & shoe hire)"
+    },
+    {
+     "field": "schedule",
+     "url": "https://theboulderhub.com.au/contact-us/",
+     "excerpt": "Mon - Friday: 3pm - 10:00pm"
+    },
+    {
+     "field": "join",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "Day Passes and Hire Equipment"
+    },
+    {
+     "field": "beginner",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "If you’re brand new to our facility be sure to check out our starter pack"
+    },
+    {
+     "field": "detail:Climbing styles",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "Bouldering Membership"
+    },
+    {
+     "field": "detail:Gear hire",
+     "url": "https://theboulderhub.com.au/your-visit/price-list/",
+     "excerpt": "Shoe Hire"
+    }
+   ]
+  },
+  {
+   "key": "oasis-climbing-malaga",
+   "category": "climbing",
+   "status": "candidate",
+   "name": "Oasis Climbing",
+   "kind": "place",
+   "website": "https://www.oasisclimbing.com.au/",
+   "source_urls": [
+    "https://www.oasisclimbing.com.au/contact-us",
+    "https://www.oasisclimbing.com.au/prices"
+   ],
+   "suburb": "Malaga",
+   "region": "north",
+   "meeting_point": "",
+   "address": "2/26 Harris Rd, Malaga WA 6090",
+   "meeting_varies": false,
+   "blurb": "An indoor climbing gym in Malaga, formerly City Summit, with top rope, bouldering and lead climbing. It runs courses for children, teens and adults, and shoes, harness and chalk can be hired together for a day.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.oasisclimbing.com.au/bookings"
+   },
+   "cost": "paid",
+   "price_note": "Day entry $20 adult, $18 for students and under 18s; full gear hire $10",
+   "price_from": 20,
+   "schedule": "Weekdays 10am to 10pm, weekends 11am to 7pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Climbing styles",
+     "value": "Top rope, bouldering and lead"
+    },
+    {
+     "label": "Gear hire",
+     "value": "Shoes, harness and chalk bag $10"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "staff@oasisclimbing.com.au",
+    "phone": "(08) 6147 9777"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.oasisclimbing.com.au/contact-us",
+     "excerpt": "Oasis Climbing"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.oasisclimbing.com.au/prices",
+     "excerpt": "Rock Climbing Lead Climbing Bouldering"
+    },
+    {
+     "field": "location",
+     "url": "https://www.oasisclimbing.com.au/contact-us",
+     "excerpt": "2/26 Harris Rd Malaga Perth WA 6090"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.oasisclimbing.com.au/prices",
+     "excerpt": "Adult entry for over 18 years $20"
+    },
+    {
+     "field": "price",
+     "url": "https://www.oasisclimbing.com.au/prices",
+     "excerpt": "Students and kids under 18 years $18"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.oasisclimbing.com.au/contact-us",
+     "excerpt": "Mon - Fri 10:00 am – 10:00 pm"
+    },
+    {
+     "field": "join",
+     "url": "https://www.oasisclimbing.com.au/contact-us",
+     "excerpt": "Bookings"
+    },
+    {
+     "field": "detail:Climbing styles",
+     "url": "https://www.oasisclimbing.com.au/prices",
+     "excerpt": "Lead Climbing Bouldering"
+    },
+    {
+     "field": "detail:Gear hire",
+     "url": "https://www.oasisclimbing.com.au/prices",
+     "excerpt": "Hire of Shoes, Harness and Chalk Bag $10"
+    }
+   ]
+  },
+  {
+   "key": "portside-boulders-oconnor",
+   "category": "climbing",
+   "status": "candidate",
+   "name": "Portside Boulders",
+   "kind": "place",
+   "website": "https://www.portsideboulders.com.au/",
+   "source_urls": [
+    "https://www.portsideboulders.com.au/",
+    "https://www.portsideboulders.com.au/first-visit",
+    "https://www.portsideboulders.com.au/locations"
+   ],
+   "suburb": "O'Connor",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "12 Murphy St, O’Connor WA 6163",
+   "meeting_varies": false,
+   "blurb": "A locally owned bouldering gym that opened in O'Connor in 2017 and now has more gyms across the metro area, including Osborne Park and Joondalup. Climbs are up to 4.5 metres high with no ropes, so there is no need to bring a partner.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.portsideboulders.com.au/first-visit"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "O'Connor: weekdays 10am to 10pm (Tuesday and Thursday from 6am), weekends 8am to 7pm",
+   "beginner": "yes",
+   "come_alone": "yes",
+   "tags": [],
+   "details": [
+    {
+     "label": "Climbing styles",
+     "value": "Bouldering"
+    },
+    {
+     "label": "Other gyms",
+     "value": "Osborne Park and Joondalup, on one membership"
+    }
+   ],
+   "flags": [
+    "Prices load from a booking tool and could not be read"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.portsideboulders.com.au/",
+     "excerpt": "Portside Boulders"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.portsideboulders.com.au/first-visit",
+     "excerpt": "Bouldering is a style of rock climbing on walls up to 4.5 meters high"
+    },
+    {
+     "field": "location",
+     "url": "https://www.portsideboulders.com.au/locations",
+     "excerpt": "12 Murphy St"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.portsideboulders.com.au/locations",
+     "excerpt": "Tue 6am – 10pm"
+    },
+    {
+     "field": "join",
+     "url": "https://www.portsideboulders.com.au/first-visit",
+     "excerpt": "New to bouldering?"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.portsideboulders.com.au/first-visit",
+     "excerpt": "Bouldering is beginner-friendly"
+    },
+    {
+     "field": "come_alone",
+     "url": "https://www.portsideboulders.com.au/first-visit",
+     "excerpt": "need a partner or loads of gear"
+    },
+    {
+     "field": "detail:Climbing styles",
+     "url": "https://www.portsideboulders.com.au/first-visit",
+     "excerpt": "where you climb without ropes or harnesses"
+    },
+    {
+     "field": "detail:Other gyms",
+     "url": "https://www.portsideboulders.com.au/locations",
+     "excerpt": "From Freo to Joondalup"
+    }
+   ]
+  },
+  {
+   "key": "urban-jungle-jandakot",
+   "category": "climbing",
+   "status": "candidate",
+   "name": "Urban Jungle Indoor Rock Climbing",
+   "kind": "place",
+   "website": "https://www.urbanjungleirc.com/",
+   "source_urls": [
+    "https://www.urbanjungleirc.com/",
+    "https://www.urbanjungleirc.com/pricing"
+   ],
+   "suburb": "Jandakot",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "83 Solomon Road, Jandakot WA 6164",
+   "meeting_varies": false,
+   "blurb": "An indoor climbing centre in Jandakot covering top rope, bouldering, lead and speed climbing. Groups under 12 people don't need to book. Entry lasts all day and can be bought with shoes, harness and chalk included.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.urbanjungleirc.com/pricing"
+   },
+   "cost": "paid",
+   "price_note": "All-day entry $24 adult, $20 concession, $18 under 12s; $34 adult with shoes, harness and chalk",
+   "price_from": 24,
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Climbing styles",
+     "value": "Top rope, bouldering, lead and speed"
+    },
+    {
+     "label": "Gear hire",
+     "value": "Shoes $5, harness $5, chalk $3"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "admin@urbanjungleirc.com",
+    "phone": "(08) 6397 0411"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.urbanjungleirc.com/",
+     "excerpt": "Urban Jungle Indoor Rock Climbing"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.urbanjungleirc.com/",
+     "excerpt": "Come and give Top Rope, Bouldering, Lead or Speed climbing a go"
+    },
+    {
+     "field": "location",
+     "url": "https://www.urbanjungleirc.com/",
+     "excerpt": "83 Solomon R"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.urbanjungleirc.com/pricing",
+     "excerpt": "Adult All day entry fee. $24"
+    },
+    {
+     "field": "price",
+     "url": "https://www.urbanjungleirc.com/pricing",
+     "excerpt": "Includes shoes, harness, and chalk hire. $34"
+    },
+    {
+     "field": "join",
+     "url": "https://www.urbanjungleirc.com/pricing",
+     "excerpt": "No bookings are required for groups less than 12"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.urbanjungleirc.com/",
+     "excerpt": "Whether you're a beginner or an experienced climber"
+    },
+    {
+     "field": "detail:Climbing styles",
+     "url": "https://www.urbanjungleirc.com/",
+     "excerpt": "Top Rope, Bouldering, Lead or Speed climbing"
+    },
+    {
+     "field": "detail:Gear hire",
+     "url": "https://www.urbanjungleirc.com/pricing",
+     "excerpt": "Climbing shoes Hire Required for hygiene reasons. $5"
+    }
+   ]
+  },
+  {
+   "key": "wanneroo-riding-centre",
+   "category": "horse-riding",
+   "status": "candidate",
+   "name": "Wanneroo Riding Centre",
+   "kind": "place",
+   "website": "https://wannerooridingcentre.com.au/",
+   "source_urls": [
+    "https://wannerooridingcentre.com.au/contact-us",
+    "https://wannerooridingcentre.com.au/riding-lessons",
+    "https://wannerooridingcentre.com.au/online-bookings",
+    "https://wannerooridingcentre.com.au/mini-trail-rides"
+   ],
+   "suburb": "Mariginiup",
+   "region": "north",
+   "meeting_point": "",
+   "address": "170 Rousset Road, Mariginiup WA 6078",
+   "meeting_varies": false,
+   "blurb": "One-on-one riding lessons in Mariginiup, near Wanneroo, with outdoor and indoor arenas. Lessons run for 30 minutes and take riders from five years up, including complete beginners. Sunday mornings are for a mini trail ride with time in the arena first.",
+   "join": {
+    "method": "booking",
+    "url": "https://wannerooridingcentre.com.au/online-bookings"
+   },
+   "cost": "paid",
+   "price_note": "30-minute private lesson $85 casual or $80 regular; five-week Riding 101 group course $400",
+   "price_from": 85,
+   "schedule": "Lessons Tuesday, Wednesday, Thursday and Saturday; mini trail rides Sunday mornings",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Lesson types",
+     "value": "Private lessons, and the five-week Riding 101 group course"
+    },
+    {
+     "label": "Trail rides",
+     "value": "Mini trail ride on Sunday mornings"
+    },
+    {
+     "label": "Ages",
+     "value": "5 and over for private lessons"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "",
+    "phone": "0412 922 588"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://wannerooridingcentre.com.au/contact-us",
+     "excerpt": "Wanneroo Riding Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "Most of our lessons are private 1 on 1 riding sessions"
+    },
+    {
+     "field": "location",
+     "url": "https://wannerooridingcentre.com.au/contact-us",
+     "excerpt": "170 Rousset Road, Mariginiup"
+    },
+    {
+     "field": "cost",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "Casual lesson $85"
+    },
+    {
+     "field": "price",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "Regular lessons $80"
+    },
+    {
+     "field": "schedule",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "We run lessons on a Tue, Wed, Thur and Sat"
+    },
+    {
+     "field": "join",
+     "url": "https://wannerooridingcentre.com.au/online-bookings",
+     "excerpt": "all of our activities are available to book online"
+    },
+    {
+     "field": "beginner",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "from complete beginners, right up to experienced riders"
+    },
+    {
+     "field": "detail:Lesson types",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "Riding 101"
+    },
+    {
+     "field": "detail:Trail rides",
+     "url": "https://wannerooridingcentre.com.au/mini-trail-rides",
+     "excerpt": "Available Every Sunday Morning"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://wannerooridingcentre.com.au/riding-lessons",
+     "excerpt": "Private lessons start from 5 years and over"
+    }
+   ]
+  },
+  {
+   "key": "brockmans-riding-school-oakford",
+   "category": "horse-riding",
+   "status": "candidate",
+   "name": "Brockman's Riding School",
+   "kind": "place",
+   "website": "https://www.brockmansridingschool.com.au/",
+   "source_urls": [
+    "https://www.brockmansridingschool.com.au/about-us/",
+    "https://www.brockmansridingschool.com.au/service/lessons/",
+    "https://www.brockmansridingschool.com.au/contact-us/"
+   ],
+   "suburb": "Oakford",
+   "region": "southeast",
+   "meeting_point": "",
+   "address": "919 Nicholson Road, Oakford WA 6121",
+   "meeting_varies": false,
+   "blurb": "A riding school in Oakford that has been teaching for over 50 years and keeps close to 30 horses and ponies. Private and shared lessons are by appointment for children and adults, from first ride through to competition level.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.brockmansridingschool.com.au/service/lessons/"
+   },
+   "cost": "paid",
+   "price_note": "30-minute private lesson $165 by EFT ($150 cash); 30-minute shared lesson $135 each by EFT ($120 cash); prices for 2026",
+   "schedule": "Every day, 7am to 5pm, by appointment",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Lesson types",
+     "value": "Private, shared and group lessons, and pony rides"
+    },
+    {
+     "label": "Weight limit",
+     "value": "70 kg"
+    }
+   ],
+   "flags": [
+    "Prices are headed 2026; check for 2027 prices"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "0417 770 312"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.brockmansridingschool.com.au/about-us/",
+     "excerpt": "Brockman’s Riding School"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+     "excerpt": "both group lessons and private lessons"
+    },
+    {
+     "field": "location",
+     "url": "https://www.brockmansridingschool.com.au/contact-us/",
+     "excerpt": "919 Nicholson Road, Oakford Western Australia 6121"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+     "excerpt": "$150.00 (cash) or $165.00 (EFT)"
+    },
+    {
+     "field": "price",
+     "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+     "excerpt": "$120.00 (cash) or $135 (EFT) per person"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.brockmansridingschool.com.au/contact-us/",
+     "excerpt": "7:00am - 5:00pm"
+    },
+    {
+     "field": "join",
+     "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+     "excerpt": "All lessons are by appointment"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.brockmansridingschool.com.au/about-us/",
+     "excerpt": "We cater for the young inexperienced child and adult rider"
+    },
+    {
+     "field": "detail:Lesson types",
+     "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+     "excerpt": "Shared (2 People)"
+    },
+    {
+     "field": "detail:Weight limit",
+     "url": "https://www.brockmansridingschool.com.au/service/lessons/",
+     "excerpt": "Maximum weight of rider is 70kg"
+    }
+   ]
+  },
+  {
+   "key": "zia-park-equestrian-centre-gidgegannup",
+   "category": "horse-riding",
+   "status": "candidate",
+   "name": "Zia Park Equestrian Centre",
+   "kind": "place",
+   "website": "https://www.ziapark.com.au/",
+   "source_urls": [
+    "https://www.ziapark.com.au/",
+    "https://www.ziapark.com.au/contact"
+   ],
+   "suburb": "Gidgegannup",
+   "region": "hills",
+   "meeting_point": "",
+   "address": "8410 Stoneville Road, Gidgegannup WA 6083",
+   "meeting_varies": false,
+   "blurb": "A 140-acre equestrian centre in Gidgegannup with five arenas, a cross country course and private riding trails. Its riding school has horses and ponies for riders from three years old, and it also offers agistment and horse leasing.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.ziapark.com.au/contact"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ages",
+     "value": "From 3 years"
+    },
+    {
+     "label": "Facilities",
+     "value": "Five arenas, cross country course and private trails"
+    }
+   ],
+   "flags": [
+    "Lesson prices are not published on the pages read"
+   ],
+   "contact": {
+    "email": "enquiries@ziapark.com.au",
+    "phone": "0457 588 405"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.ziapark.com.au/",
+     "excerpt": "Zia Park Equestrian Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.ziapark.com.au/",
+     "excerpt": "operates a Horse Riding School with many school horses and ponies"
+    },
+    {
+     "field": "location",
+     "url": "https://www.ziapark.com.au/",
+     "excerpt": "8410 Stoneville Road, Gidgegannup"
+    },
+    {
+     "field": "join",
+     "url": "https://www.ziapark.com.au/contact",
+     "excerpt": "Zia Park"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.ziapark.com.au/",
+     "excerpt": "clients of all ages from 3 years"
+    },
+    {
+     "field": "detail:Facilities",
+     "url": "https://www.ziapark.com.au/",
+     "excerpt": "140 acre complex with five arenas"
+    }
+   ]
+  },
+  {
+   "key": "jarrahdale-equestrian",
+   "category": "horse-riding",
+   "status": "candidate",
+   "name": "Jarrahdale Equestrian Centre",
+   "kind": "place",
+   "website": "https://jarrahdaleequestrian.com.au/",
+   "source_urls": [
+    "https://jarrahdaleequestrian.com.au/adult-riders/",
+    "https://jarrahdaleequestrian.com.au/contact-jarrahdale-equestrian/"
+   ],
+   "suburb": "Jarrahdale",
+   "region": "southeast",
+   "meeting_point": "",
+   "address": "162 Jarrahdale Rd, Jarrahdale WA 6124",
+   "meeting_varies": false,
+   "blurb": "Riding lessons in Jarrahdale for adults and children, including adults who have never ridden or haven't for years. New riders start with a private lesson, then can join small groups of up to four. Helmets are provided.",
+   "join": {
+    "method": "booking",
+    "url": "https://jarrahdaleequestrian.com.au/adult-riders/"
+   },
+   "cost": "paid",
+   "price_note": "Private lesson $194 an hour on weekdays, $242.50 at weekends; exclusive group lesson from $149 a rider on weekdays",
+   "price_from": 194,
+   "schedule": "Weekdays 8:30am to 6:30pm, Saturday from 8am, Sunday from 9am",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Lesson types",
+     "value": "Private lessons, and groups of up to four riders"
+    },
+    {
+     "label": "What to wear",
+     "value": "Long pants and enclosed shoes; helmets provided"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "info@jarrahdaleequestrian.com.au",
+    "phone": "(08) 9525 5025"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "Jarrahdale Equestrian Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "We teach beginner adults the basic principles of horse riding"
+    },
+    {
+     "field": "location",
+     "url": "https://jarrahdaleequestrian.com.au/contact-jarrahdale-equestrian/",
+     "excerpt": "162 Jarrahdale Rd, Jarrahdale WA 6124"
+    },
+    {
+     "field": "cost",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "Individual Weekday Private Lesson $194.00 per hour"
+    },
+    {
+     "field": "price",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "Weekday Exclusive Group Lesson $149.00 per rider"
+    },
+    {
+     "field": "schedule",
+     "url": "https://jarrahdaleequestrian.com.au/contact-jarrahdale-equestrian/",
+     "excerpt": "Monday to Friday: 8:30am - 6:30pm"
+    },
+    {
+     "field": "join",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "Book Now Individual Weekday Private Lesson"
+    },
+    {
+     "field": "beginner",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "We are pleased to cater to riders of any experience level"
+    },
+    {
+     "field": "detail:Lesson types",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "Individual Weekend Private Lesson"
+    },
+    {
+     "field": "detail:What to wear",
+     "url": "https://jarrahdaleequestrian.com.au/adult-riders/",
+     "excerpt": "All riders must wear HELMETS"
+    }
+   ]
+  },
+  {
+   "key": "claremont-therapeutic-riding-centre",
+   "category": "horse-riding",
+   "status": "candidate",
+   "name": "Claremont Therapeutic Riding Centre",
+   "kind": "place",
+   "website": "https://claremonttherapeuticridingcentre.org.au/",
+   "source_urls": [
+    "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+    "https://claremonttherapeuticridingcentre.org.au/inspirational-riders/"
+   ],
+   "suburb": "Mount Claremont",
+   "region": "west",
+   "meeting_point": "",
+   "address": "Brockway Rd cnr John XIII Ave, Mt Claremont WA 6010",
+   "meeting_varies": false,
+   "blurb": "A registered charity in Mt Claremont that teaches riders of all abilities, including lessons for people with disability led by trained coaches and volunteers. Weekday after-school lessons range from beginner to experienced, and riders can start at six.",
+   "join": {
+    "method": "booking",
+    "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/"
+   },
+   "cost": "paid",
+   "price_note": "One-off lesson $85 for able-bodied riders, 10% less when paying for a term; other lesson costs vary",
+   "price_from": 85,
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ages",
+     "value": "From 6 years"
+    },
+    {
+     "label": "Riders with disability",
+     "value": "Coaches trained to work with a wide range of disabilities"
+    }
+   ],
+   "flags": [
+    "Term dates and price on the site look out of date; confirm by phone"
+   ],
+   "contact": {
+    "email": "ctrc@bigpond.net",
+    "phone": "(08) 9384 3492"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "Claremont Therapeutic Riding Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "We provide lessons and camps for complete beginners"
+    },
+    {
+     "field": "location",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "Brockway Rd cnr John XIII Ave, Mt Claremont, WA 6010"
+    },
+    {
+     "field": "cost",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "One off lessons for able bodied riders are $85 each"
+    },
+    {
+     "field": "price",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "you will receive a 10% discount"
+    },
+    {
+     "field": "join",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "(08) 9384 3492"
+    },
+    {
+     "field": "beginner",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "complete beginners through to riders competing in open competition"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+     "excerpt": "Riders can begin lessons at 6 years of age"
+    },
+    {
+     "field": "detail:Riders with disability",
+     "url": "https://claremonttherapeuticridingcentre.org.au/inspirational-riders/",
+     "excerpt": "Our qualified coaches are trained to work with a wide variety of disabilities"
+    }
+   ]
+  },
+  {
+   "key": "market-street-counselling-fremantle",
+   "category": "counselling",
+   "status": "candidate",
+   "name": "Market Street Counselling",
+   "kind": "practice",
+   "website": "https://www.marketstreetcounselling.com.au/",
+   "source_urls": [
+    "https://www.marketstreetcounselling.com.au/",
+    "https://www.marketstreetcounselling.com.au/contact",
+    "https://www.marketstreetcounselling.com.au/portal"
+   ],
+   "suburb": "Fremantle",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "Office 2, 45 Market Street, Fremantle WA 6160",
+   "meeting_varies": false,
+   "blurb": "A counselling practice in central Fremantle for individuals, couples and families, in person or by video. The counsellor is registered with PACFA. A free 10-minute phone call is available first, and some reduced-fee places are set aside.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.marketstreetcounselling.com.au/portal"
+   },
+   "cost": "paid",
+   "price_note": "Individual session $100, couples $130; limited reduced-fee places at $75",
+   "price_from": 100,
+   "schedule": "Monday and Tuesday noon to 8pm, Wednesday and Thursday 8am to 4pm, every second Saturday 8am to 4pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Who it is for",
+     "value": "Individuals, couples and families"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes"
+    },
+    {
+     "label": "Registration",
+     "value": "PACFA"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "hello@marketstreetcounselling.com.au",
+    "phone": "0492 980 829"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "Market Street Counselling"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "counselling for individuals, couples and families"
+    },
+    {
+     "field": "location",
+     "url": "https://www.marketstreetcounselling.com.au/contact",
+     "excerpt": "Office 2 45 Market Street FREMANTLE WA 6160"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "INDIVIDUAL counselling $100/session"
+    },
+    {
+     "field": "price",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "Couples Counselling $130/session"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "Mondays & Tuesdays (noon-8pm) Wednesdays & Thursdays (8am-4pm)"
+    },
+    {
+     "field": "join",
+     "url": "https://www.marketstreetcounselling.com.au/portal",
+     "excerpt": "You can create new appointments"
+    },
+    {
+     "field": "detail:Who it is for",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "counselling for individuals, couples and families"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "I offer telehealth appointments"
+    },
+    {
+     "field": "detail:Registration",
+     "url": "https://www.marketstreetcounselling.com.au/",
+     "excerpt": "Psychotherapy and Counselling Federation of Australia"
+    }
+   ]
+  },
+  {
+   "key": "perth-counselling-and-psychotherapy-stirling",
+   "category": "counselling",
+   "status": "candidate",
+   "name": "Perth Counselling & Psychotherapy",
+   "kind": "practice",
+   "website": "https://perthcounsellingandpsychotherapy.com.au/",
+   "source_urls": [
+    "https://perthcounsellingandpsychotherapy.com.au/",
+    "https://perthcounsellingandpsychotherapy.com.au/contact-us/"
+   ],
+   "suburb": "Stirling",
+   "region": "north",
+   "meeting_point": "",
+   "address": "12 Harrier Pl, Stirling WA 6021",
+   "meeting_varies": false,
+   "blurb": "Two Gestalt therapists offering individual, couples and family counselling, one seeing people in Stirling and the other in Subiaco. Appointments are needed, and a small therapy dog sits in on some Stirling sessions.",
+   "join": {
+    "method": "booking",
+    "url": "https://perthcounsellingandpsychotherapy.com.au/contact-us/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Stirling: Tuesday to Thursday, 10:30am to 5:30pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Who it is for",
+     "value": "Individuals, couples and families"
+    },
+    {
+     "label": "Second location",
+     "value": "Subiaco"
+    }
+   ],
+   "flags": [
+    "Session fees are not published"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "0458 677 108"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/",
+     "excerpt": "Perth Counselling & Psychotherapy"
+    },
+    {
+     "field": "activity",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/",
+     "excerpt": "Relationships Counselling, Individual Counselling and Family Counselling"
+    },
+    {
+     "field": "location",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/contact-us/",
+     "excerpt": "12 Harrier Pl, Stirling WA 6021"
+    },
+    {
+     "field": "schedule",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/contact-us/",
+     "excerpt": "10:30am - 5:30pm Tue, Wed & Thurs"
+    },
+    {
+     "field": "join",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/contact-us/",
+     "excerpt": "Appointment required"
+    },
+    {
+     "field": "detail:Who it is for",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/",
+     "excerpt": "short and long term counselling for individuals and couples"
+    },
+    {
+     "field": "detail:Second location",
+     "url": "https://perthcounsellingandpsychotherapy.com.au/contact-us/",
+     "excerpt": "Subiaco, 6008"
+    }
+   ]
+  },
+  {
+   "key": "cottesloe-counselling-centre",
+   "category": "counselling",
+   "status": "candidate",
+   "name": "Cottesloe Counselling Centre",
+   "kind": "practice",
+   "website": "https://cottesloecounselling.com.au/",
+   "source_urls": [
+    "https://cottesloecounselling.com.au/",
+    "https://cottesloecounselling.com.au/contact"
+   ],
+   "suburb": "Cottesloe",
+   "region": "west",
+   "meeting_point": "",
+   "address": "11 Brixton Street, Cottesloe WA 6011",
+   "meeting_varies": false,
+   "blurb": "A team of psychologists and counsellors near Cottesloe station, established in 1997. It sees adults, couples, children, adolescents and families six days a week, with further rooms in Ardross, Mandurah and Perth and telehealth appointments.",
+   "join": {
+    "method": "booking",
+    "url": "https://cottesloecounselling.com.au/contact"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Six days a week, by appointment",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Who it is for",
+     "value": "Adults, couples, children, adolescents and families"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes"
+    },
+    {
+     "label": "Other locations",
+     "value": "Ardross, Mandurah and Perth"
+    }
+   ],
+   "flags": [
+    "Session fees are not published"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "(08) 9278 6578"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://cottesloecounselling.com.au/",
+     "excerpt": "Cottesloe Counselling Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://cottesloecounselling.com.au/",
+     "excerpt": "We provide Psychology, Counselling and Telehealth services"
+    },
+    {
+     "field": "location",
+     "url": "https://cottesloecounselling.com.au/contact",
+     "excerpt": "11 Brixton Street Cottesloe"
+    },
+    {
+     "field": "schedule",
+     "url": "https://cottesloecounselling.com.au/",
+     "excerpt": "available 6 days a week"
+    },
+    {
+     "field": "join",
+     "url": "https://cottesloecounselling.com.au/contact",
+     "excerpt": "to book an appointment, please complete our contact form"
+    },
+    {
+     "field": "detail:Who it is for",
+     "url": "https://cottesloecounselling.com.au/",
+     "excerpt": "adults of all ages, couples, children, adolescents and families"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://cottesloecounselling.com.au/",
+     "excerpt": "Telehealth services"
+    },
+    {
+     "field": "detail:Other locations",
+     "url": "https://cottesloecounselling.com.au/",
+     "excerpt": "Cottesloe, Ardross, Mandurah and Perth locations"
+    }
+   ]
+  },
+  {
+   "key": "joondalup-counselling",
+   "category": "counselling",
+   "status": "candidate",
+   "name": "Joondalup Counselling",
+   "kind": "practice",
+   "website": "https://www.joondalupcounselling.com.au/",
+   "source_urls": [
+    "https://www.joondalupcounselling.com.au/joondalup-counselling-contact",
+    "https://www.joondalupcounselling.com.au/counselling-fees-rebates"
+   ],
+   "suburb": "Joondalup",
+   "region": "north",
+   "meeting_point": "",
+   "address": "96 Reid Promenade, Joondalup WA 6027",
+   "meeting_varies": false,
+   "blurb": "Individual and couples counselling on Reid Promenade in Joondalup, in person or by video at the same fee. The practice publishes its prices and explains when a Medicare rebate can apply to individual sessions.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.joondalupcounselling.com.au/joondalup-counselling-contact"
+   },
+   "cost": "paid",
+   "price_note": "Individual session $185, couples $195 (55 minutes); Medicare rebates may apply to individual sessions with a GP plan",
+   "price_from": 185,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Session length",
+     "value": "55 minutes"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes, by video"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "",
+    "phone": "0410 461 588"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.joondalupcounselling.com.au/joondalup-counselling-contact",
+     "excerpt": "Joondalup Counselling"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.joondalupcounselling.com.au/counselling-fees-rebates",
+     "excerpt": "Couples Counselling $195 per 55 min session"
+    },
+    {
+     "field": "location",
+     "url": "https://www.joondalupcounselling.com.au/joondalup-counselling-contact",
+     "excerpt": "96 Reid Promenade Joondalup WA 6027"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.joondalupcounselling.com.au/counselling-fees-rebates",
+     "excerpt": "Individual Counselling $185 per 55 min session"
+    },
+    {
+     "field": "price",
+     "url": "https://www.joondalupcounselling.com.au/counselling-fees-rebates",
+     "excerpt": "Couples Counselling $195 per 55 min session"
+    },
+    {
+     "field": "join",
+     "url": "https://www.joondalupcounselling.com.au/joondalup-counselling-contact",
+     "excerpt": "Book an Appointment"
+    },
+    {
+     "field": "detail:Session length",
+     "url": "https://www.joondalupcounselling.com.au/counselling-fees-rebates",
+     "excerpt": "$185 per 55 min session"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://www.joondalupcounselling.com.au/counselling-fees-rebates",
+     "excerpt": "Online sessions by video are the same length and the same fee"
+    }
+   ]
+  },
+  {
+   "key": "fremantle-counselling-psychological-services",
+   "category": "counselling",
+   "status": "candidate",
+   "name": "Fremantle Counselling & Psychological Services",
+   "kind": "practice",
+   "website": "https://fremantlecounselling.com.au/",
+   "source_urls": [
+    "https://fremantlecounselling.com.au/",
+    "https://fremantlecounselling.com.au/contact-us"
+   ],
+   "suburb": "Hamilton Hill",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "Units 4 & 6, 5 Rockingham Road, Hamilton Hill WA 6163",
+   "meeting_varies": false,
+   "blurb": "A group practice on the edge of Fremantle with psychologists, mental health social workers, psychotherapists and counsellors working side by side. Sessions are offered face to face or by telehealth. One of the founders is not taking new one-on-one clients.",
+   "join": {
+    "method": "booking",
+    "url": "https://fremantlecounselling.com.au/contact-us"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Practitioners",
+     "value": "Psychologists, mental health social workers, psychotherapists and counsellors"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes"
+    }
+   ],
+   "flags": [
+    "Session fees are not published"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "(08) 9430 9533"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://fremantlecounselling.com.au/",
+     "excerpt": "Fremantle Counselling & Psychological Services"
+    },
+    {
+     "field": "activity",
+     "url": "https://fremantlecounselling.com.au/",
+     "excerpt": "Couples Counselling, Relationship Therapy"
+    },
+    {
+     "field": "location",
+     "url": "https://fremantlecounselling.com.au/contact-us",
+     "excerpt": "5 Rockingham Road Hamilton Hill"
+    },
+    {
+     "field": "join",
+     "url": "https://fremantlecounselling.com.au/",
+     "excerpt": "click our contact button below"
+    },
+    {
+     "field": "detail:Practitioners",
+     "url": "https://fremantlecounselling.com.au/",
+     "excerpt": "Psychologists, Clinical Mental Health Social Workers, Psychotherapists, and Professional Counsellors"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://fremantlecounselling.com.au/",
+     "excerpt": "via Telehealth and Video Conferencing"
+    }
+   ]
+  },
+  {
+   "key": "danza-loca-perth",
+   "category": "dance",
+   "status": "candidate",
+   "name": "Danza Loca",
+   "kind": "place",
+   "website": "https://www.danzaloca.com/",
+   "source_urls": [
+    "https://www.danzaloca.com/contact",
+    "https://www.danzaloca.com/salsa/classes",
+    "https://www.danzaloca.com/salsa/faq/"
+   ],
+   "suburb": "Perth",
+   "region": "central",
+   "meeting_point": "",
+   "address": "Mustang Bar, 46 Lake St, Northbridge; King St Arts Centre, 357 Murray St, Perth",
+   "meeting_varies": false,
+   "blurb": "Salsa, bachata and kizomba classes in the city, run casually so you can turn up in any week. Tuesday nights are at the Mustang Bar in Northbridge, with a free intro lesson, and Saturday workshops are at the King St Arts Centre. Partners rotate through the class.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.danzaloca.com/salsa/classes"
+   },
+   "cost": "paid",
+   "price_note": "Intro lesson free; one class $25, five-lesson pack $100, Saturday workshop $35",
+   "price_from": 25,
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "yes",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Salsa, bachata and kizomba"
+    },
+    {
+     "label": "Booking",
+     "value": "Casual; no need to book"
+    }
+   ],
+   "flags": [
+    "Start times differ between pages; check with the school before going"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "0402 092 900"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.danzaloca.com/contact",
+     "excerpt": "Danza Loca"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "Danza Loca offers Perth's most popular Salsa, Kizomba and Bachata classes"
+    },
+    {
+     "field": "location",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "King St Arts Centre - 2nd Floor, 357 Murray St Perth"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "1 Paid Class: $25"
+    },
+    {
+     "field": "price",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "Intro Lesson: FREE"
+    },
+    {
+     "field": "join",
+     "url": "https://www.danzaloca.com/salsa/faq/",
+     "excerpt": "Just come on down!"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "No prior experience or partner required!"
+    },
+    {
+     "field": "come_alone",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "You don’t need a partner or any dancing experience!"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://www.danzaloca.com/salsa/classes",
+     "excerpt": "Salsa, Kizomba and Bachata"
+    },
+    {
+     "field": "detail:Booking",
+     "url": "https://www.danzaloca.com/salsa/faq/",
+     "excerpt": "run on a completely casual basis"
+    }
+   ]
+  },
+  {
+   "key": "danza-pasion",
+   "category": "dance",
+   "status": "candidate",
+   "name": "Danza Pasión",
+   "kind": "place",
+   "website": "https://www.danzapasion.com.au/",
+   "source_urls": [
+    "https://www.danzapasion.com.au/",
+    "https://www.danzapasion.com.au/contact-us/enrolment/",
+    "https://www.danzapasion.com.au/contact-us/"
+   ],
+   "suburb": "",
+   "region": "north",
+   "meeting_point": "",
+   "address": "",
+   "meeting_varies": true,
+   "blurb": "Five-week courses in ballroom and street Latin, with beginner and higher-level classes on Tuesday and Wednesday evenings and a social dance afterwards. You can come with or without a partner. Classes are in the northern suburbs; confirm the venue when you enrol.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.danzapasion.com.au/contact-us/enrolment/"
+   },
+   "cost": "paid",
+   "price_note": "Five-week course $115; beginner courses listed at $65 on special",
+   "schedule": "Tuesday and Wednesday evenings",
+   "beginner": "yes",
+   "come_alone": "yes",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Ballroom and street Latin (salsa, bachata, merengue, kizomba)"
+    }
+   ],
+   "flags": [
+    "The site gives two venues, Stirling and Balcatta: ask before adding an address"
+   ],
+   "contact": {
+    "email": "info@danzapasion.com.au",
+    "phone": "0413 371 447"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.danzapasion.com.au/",
+     "excerpt": "Danza Pasión"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.danzapasion.com.au/contact-us/enrolment/",
+     "excerpt": "Both Street Latin and Ballroom courses at Danza Pasion run for 5 weeks"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.danzapasion.com.au/contact-us/enrolment/",
+     "excerpt": "at a cost of $115 per person"
+    },
+    {
+     "field": "price",
+     "url": "https://www.danzapasion.com.au/contact-us/enrolment/",
+     "excerpt": "$65 for a 5 week course"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.danzapasion.com.au/contact-us/",
+     "excerpt": "Tuesday and Wednesday"
+    },
+    {
+     "field": "join",
+     "url": "https://www.danzapasion.com.au/contact-us/enrolment/",
+     "excerpt": "Online Class Enrolment and Payment"
+    },
+    {
+     "field": "come_alone",
+     "url": "https://www.danzapasion.com.au/",
+     "excerpt": "Come with or without a partner!"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.danzapasion.com.au/contact-us/enrolment/",
+     "excerpt": "Ballroom and Street Latin Beginners classes"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://www.danzapasion.com.au/",
+     "excerpt": "Street Latin (Salsa, Bachata, merengue and Kizomba), and Ballroom"
+    }
+   ]
+  },
+  {
+   "key": "perth-tango-club",
+   "category": "dance",
+   "status": "candidate",
+   "name": "Perth Tango Club",
+   "kind": "group",
+   "website": "https://perthtangoclubinc.wildapricot.org/",
+   "source_urls": [
+    "https://perthtangoclubinc.wildapricot.org/",
+    "https://perthtangoclubinc.wildapricot.org/Lessons"
+   ],
+   "suburb": "West Leederville",
+   "region": "central",
+   "meeting_point": "",
+   "address": "Lesser Hall, 82 Cambridge Street, West Leederville WA",
+   "meeting_varies": false,
+   "blurb": "A not-for-profit social club for Argentine tango, based at a hall in West Leederville. Beginner courses run for eight Thursday evenings and need no partner or experience, and there is a free half-hour taster at 7pm. Practice sessions and social dances run through the week.",
+   "join": {
+    "method": "booking",
+    "url": "https://perthtangoclubinc.wildapricot.org/Lessons"
+   },
+   "cost": "paid",
+   "price_note": "Eight-week beginner course $110, including club membership",
+   "schedule": "Beginner course Thursdays 7pm to 8:30pm",
+   "beginner": "yes",
+   "come_alone": "yes",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Argentine tango"
+    },
+    {
+     "label": "Free taster",
+     "value": "Half-hour introduction on course nights at 7pm"
+    }
+   ],
+   "flags": [
+    "Next beginner course starts 11 February 2027"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://perthtangoclubinc.wildapricot.org/",
+     "excerpt": "Perth Tango Club"
+    },
+    {
+     "field": "activity",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "We regularly run Argentine Tango lessons for beginners"
+    },
+    {
+     "field": "location",
+     "url": "https://perthtangoclubinc.wildapricot.org/",
+     "excerpt": "82 Cambridge Street, West Leederville"
+    },
+    {
+     "field": "cost",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "$110 each"
+    },
+    {
+     "field": "price",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "includes Club membership offering reduced fees"
+    },
+    {
+     "field": "schedule",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "Thursdays 7.00pm - 8.30pm"
+    },
+    {
+     "field": "join",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "CLICK HERE TO BOOK NEXT COURSE"
+    },
+    {
+     "field": "beginner",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "The class is ideal for beginners"
+    },
+    {
+     "field": "come_alone",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "No partner is required, but couples are most welcome"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "Argentine Tango"
+    },
+    {
+     "field": "detail:Free taster",
+     "url": "https://perthtangoclubinc.wildapricot.org/Lessons",
+     "excerpt": "a half-hour introduction to tango with no obligation"
+    }
+   ]
+  },
+  {
+   "key": "west-australian-ballet-adult-classes",
+   "category": "dance",
+   "status": "candidate",
+   "name": "West Australian Ballet: Adult Ballet Classes",
+   "kind": "place",
+   "website": "https://waballet.com.au/adult-ballet-classes",
+   "source_urls": [
+    "https://waballet.com.au/adult-ballet-classes"
+   ],
+   "suburb": "Maylands",
+   "region": "central",
+   "meeting_point": "",
+   "address": "West Australian Ballet Centre, 134 Whatley Crescent, Maylands WA 6051",
+   "meeting_varies": false,
+   "blurb": "Ballet classes for adults aged 16 and over at the West Australian Ballet Centre in Maylands, taught by company dancers and teaching artists. Complete beginners can take a five-week Ballet Basics course or come casually, and there is a weekly seniors class.",
+   "join": {
+    "method": "booking",
+    "url": "https://waballet.com.au/adult-ballet-classes"
+   },
+   "cost": "paid",
+   "price_note": "Casual class $27.50; seniors class $22; 10-class pass $218",
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Ballet"
+    },
+    {
+     "label": "Ages",
+     "value": "16 and over"
+    }
+   ],
+   "flags": [
+    "The page also shows $25 for a casual class in one place"
+   ],
+   "contact": {
+    "email": "info@waballet.com.au",
+    "phone": "(08) 9214 0707"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "Adult Ballet Classes - West Australian Ballet"
+    },
+    {
+     "field": "activity",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "offer classes at the West Australian Ballet Centre catering for adults (16+ years only)"
+    },
+    {
+     "field": "location",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "134 Whatley Crescent Maylands, WA 6051"
+    },
+    {
+     "field": "cost",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "Casual Class: $27.50"
+    },
+    {
+     "field": "price",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "Seniors Ballet Casual Class: $22.00"
+    },
+    {
+     "field": "join",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "Enrolments are done online"
+    },
+    {
+     "field": "beginner",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "No ballet experience needed whatsoever"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "ADULT BALLET CLASSES"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://waballet.com.au/adult-ballet-classes",
+     "excerpt": "16+ years only"
+    }
+   ]
+  },
+  {
+   "key": "street-corner-dance-west-perth",
+   "category": "dance",
+   "status": "candidate",
+   "name": "Street Corner Dance",
+   "kind": "place",
+   "website": "https://www.streetcornerdance.com/",
+   "source_urls": [
+    "https://www.streetcornerdance.com/contact",
+    "https://www.streetcornerdance.com/hip-hop-classes",
+    "https://www.streetcornerdance.com/dance-class-timetable-perth"
+   ],
+   "suburb": "West Perth",
+   "region": "central",
+   "meeting_point": "",
+   "address": "City West Centre, Suite 17/102 Railway St, West Perth WA 6005",
+   "meeting_varies": false,
+   "blurb": "A hip hop studio opposite City West station that teaches groove, foundations and freestyle rather than set choreography. Adult classes run Thursday to Sunday with several aimed at beginners, and there are kids classes from age five.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.streetcornerdance.com/hip-hop-classes"
+   },
+   "cost": "paid",
+   "price_note": "First adult class $26",
+   "price_from": 26,
+   "schedule": "Adult classes Thursday to Sunday",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Hip hop"
+    },
+    {
+     "label": "Ages",
+     "value": "Adults, teens, and kids from 5"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "hello@streetcornerdance.com",
+    "phone": "0450 475 950"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.streetcornerdance.com/contact",
+     "excerpt": "Street Corner Dance"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.streetcornerdance.com/contact",
+     "excerpt": "offering beginner to advanced classes for adults and kids"
+    },
+    {
+     "field": "location",
+     "url": "https://www.streetcornerdance.com/contact",
+     "excerpt": "102 Railway St, West Perth WA 6005"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.streetcornerdance.com/hip-hop-classes",
+     "excerpt": "BOOK YOUR FIRST HIP HOP CLASS $26"
+    },
+    {
+     "field": "price",
+     "url": "https://www.streetcornerdance.com/hip-hop-classes",
+     "excerpt": "any day from Thursday to Sunday for $26"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.streetcornerdance.com/hip-hop-classes",
+     "excerpt": "any day from Thursday to Sunday"
+    },
+    {
+     "field": "join",
+     "url": "https://www.streetcornerdance.com/hip-hop-classes",
+     "excerpt": "BOOK YOUR FIRST HIP HOP CLASS"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.streetcornerdance.com/hip-hop-classes",
+     "excerpt": "No Experience Needed"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://www.streetcornerdance.com/hip-hop-classes",
+     "excerpt": "authentic Hip Hop foundations"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.streetcornerdance.com/dance-class-timetable-perth",
+     "excerpt": "Kids Hip Hop Classes"
+    }
+   ]
+  },
+  {
+   "key": "m1fc-osborne-park",
+   "category": "martial-arts",
+   "status": "candidate",
+   "name": "M1FC",
+   "kind": "place",
+   "website": "https://m1fc.com.au/",
+   "source_urls": [
+    "https://m1fc.com.au/contact/",
+    "https://m1fc.com.au/",
+    "https://m1fc.com.au/bjj-beginners-course/",
+    "https://m1fc.com.au/faq/"
+   ],
+   "suburb": "Osborne Park",
+   "region": "north",
+   "meeting_point": "",
+   "address": "Unit 5B, 443 Scarborough Beach Rd, Osborne Park WA 6017",
+   "meeting_varies": false,
+   "blurb": "A mixed martial arts gym in Osborne Park, open since 1997, with boxing, Muay Thai, MMA, Brazilian jiu-jitsu and grappling on one timetable of more than 60 classes a week. A first class is free, and kids programs start at four.",
+   "join": {
+    "method": "booking",
+    "url": "https://m1fc.com.au/contact/"
+   },
+   "cost": "paid",
+   "price_note": "First class free; five-week beginner jiu-jitsu course $395; membership prices not published",
+   "schedule": "Weekdays 6am to 9pm, Saturday 8am to 2pm",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Boxing, Muay Thai, MMA, Brazilian jiu-jitsu and grappling"
+    },
+    {
+     "label": "First visit",
+     "value": "Free trial class"
+    },
+    {
+     "label": "Ages",
+     "value": "Kids from 4, teens and adults"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "admin@m1fc.com.au",
+    "phone": "0422 109 225"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://m1fc.com.au/contact/",
+     "excerpt": "M1FC"
+    },
+    {
+     "field": "activity",
+     "url": "https://m1fc.com.au/",
+     "excerpt": "we provide training and classes in Boxing"
+    },
+    {
+     "field": "location",
+     "url": "https://m1fc.com.au/contact/",
+     "excerpt": "443 Scarborough Beach Rd Osborne Park 6017"
+    },
+    {
+     "field": "cost",
+     "url": "https://m1fc.com.au/bjj-beginners-course/",
+     "excerpt": "$395 for the full course"
+    },
+    {
+     "field": "price",
+     "url": "https://m1fc.com.au/bjj-beginners-course/",
+     "excerpt": "Cost $395 for 5 weeks"
+    },
+    {
+     "field": "schedule",
+     "url": "https://m1fc.com.au/contact/",
+     "excerpt": "Mon- Fri: 6am- 9pm"
+    },
+    {
+     "field": "join",
+     "url": "https://m1fc.com.au/contact/",
+     "excerpt": "Get a free trial pass to any class of your choice!"
+    },
+    {
+     "field": "beginner",
+     "url": "https://m1fc.com.au/contact/",
+     "excerpt": "No prior experience required"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://m1fc.com.au/",
+     "excerpt": "Boxing"
+    },
+    {
+     "field": "detail:First visit",
+     "url": "https://m1fc.com.au/contact/",
+     "excerpt": "FREE TRIAL"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://m1fc.com.au/faq/",
+     "excerpt": "Our kids programs start from 4 years old"
+    }
+   ]
+  },
+  {
+   "key": "champions-gym-myaree",
+   "category": "martial-arts",
+   "status": "candidate",
+   "name": "Champions Gym",
+   "kind": "place",
+   "website": "https://championsgym.com.au/",
+   "source_urls": [
+    "https://championsgym.com.au/contact-us/",
+    "https://championsgym.com.au/faq/",
+    "https://championsgym.com.au/location/myaree/"
+   ],
+   "suburb": "Myaree",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "90 Norma Road, Myaree WA 6154",
+   "meeting_varies": false,
+   "blurb": "Muay Thai, boxing and strength classes at a purpose-built club in Myaree, with sister clubs in Highgate and Joondalup. Fundamentals classes teach the basics in order, and there are boxing classes for 13 to 17 year olds.",
+   "join": {
+    "method": "booking",
+    "url": "https://championsgym.com.au/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Muay Thai, boxing and strength"
+    },
+    {
+     "label": "Other clubs",
+     "value": "Highgate and Joondalup"
+    },
+    {
+     "label": "Ages",
+     "value": "Adults, and teens boxing for 13 to 17"
+    }
+   ],
+   "flags": [
+    "Prices are not published"
+   ],
+   "contact": {
+    "email": "membersmyaree@championsgym.com.au",
+    "phone": "0468 777 680"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://championsgym.com.au/contact-us/",
+     "excerpt": "Champions Gym"
+    },
+    {
+     "field": "activity",
+     "url": "https://championsgym.com.au/faq/",
+     "excerpt": "coached training across Muay Thai, Boxing, and Strength & Conditioning"
+    },
+    {
+     "field": "location",
+     "url": "https://championsgym.com.au/location/myaree/",
+     "excerpt": "Located at 90 Norma Road"
+    },
+    {
+     "field": "join",
+     "url": "https://championsgym.com.au/contact-us/",
+     "excerpt": "Get Started"
+    },
+    {
+     "field": "beginner",
+     "url": "https://championsgym.com.au/faq/",
+     "excerpt": "Our training is structured and beginner-friendly"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://championsgym.com.au/faq/",
+     "excerpt": "Muay Thai, Boxing, and Strength & Conditioning"
+    },
+    {
+     "field": "detail:Other clubs",
+     "url": "https://championsgym.com.au/contact-us/",
+     "excerpt": "Highgate Myaree Joondalup"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://championsgym.com.au/contact-us/",
+     "excerpt": "Teens Boxing (Ages 13-17)"
+    }
+   ]
+  },
+  {
+   "key": "guardians-gym-east-perth",
+   "category": "martial-arts",
+   "status": "candidate",
+   "name": "Guardians Gym",
+   "kind": "place",
+   "website": "https://www.guardiansgym.com/",
+   "source_urls": [
+    "https://www.guardiansgym.com/location",
+    "https://www.guardiansgym.com/timetable",
+    "https://www.guardiansgym.com/"
+   ],
+   "suburb": "East Perth",
+   "region": "central",
+   "meeting_point": "",
+   "address": "72 Brown Street, East Perth WA 6004",
+   "meeting_varies": false,
+   "blurb": "A martial arts gym in East Perth teaching jiu-jitsu, judo, Muay Thai, boxing and wrestling. The timetable marks which jiu-jitsu and Muay Thai classes are for beginners, and children from four have their own jiu-jitsu sessions.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.guardiansgym.com/"
+   },
+   "cost": "paid",
+   "price_note": "New member offer: $99 for four weeks of unlimited classes",
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Jiu-jitsu, judo, Muay Thai, boxing and wrestling"
+    },
+    {
+     "label": "Ages",
+     "value": "Kids from 4, and adults"
+    }
+   ],
+   "flags": [
+    "A holiday timetable was showing on 30 December 2026"
+   ],
+   "contact": {
+    "email": "info@guardiansgym.com.au",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.guardiansgym.com/location",
+     "excerpt": "Guardians Gym"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.guardiansgym.com/timetable",
+     "excerpt": "Classes Offered Jiu Jitsu (No Gi)"
+    },
+    {
+     "field": "location",
+     "url": "https://www.guardiansgym.com/location",
+     "excerpt": "72 Brown Street, East Perth WA 6004"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.guardiansgym.com/",
+     "excerpt": "Just $99 for 4 weeks of Unlimited Classes"
+    },
+    {
+     "field": "price",
+     "url": "https://www.guardiansgym.com/",
+     "excerpt": "Intro Offer for New Members"
+    },
+    {
+     "field": "join",
+     "url": "https://www.guardiansgym.com/",
+     "excerpt": "Fill out the form below to start your journey"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.guardiansgym.com/timetable",
+     "excerpt": "5:30–6:30pm, Beginners"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://www.guardiansgym.com/timetable",
+     "excerpt": "Muay Thai"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.guardiansgym.com/timetable",
+     "excerpt": "Kids Jiu Jitsu (4–7yrs)"
+    }
+   ]
+  },
+  {
+   "key": "krav-maga-perth",
+   "category": "martial-arts",
+   "status": "candidate",
+   "name": "Krav Maga Perth",
+   "kind": "place",
+   "website": "https://www.kmperth.com.au/",
+   "source_urls": [
+    "https://www.kmperth.com.au/",
+    "https://www.kmperth.com.au/classes.html",
+    "https://www.kmperth.com.au/fees.html",
+    "https://www.kmperth.com.au/faq.html"
+   ],
+   "suburb": "Perth",
+   "region": "central",
+   "meeting_point": "",
+   "address": "Steel Fitness, 6 Church St, Perth WA",
+   "meeting_varies": false,
+   "blurb": "Krav Maga self-defence classes in the city on Tuesday and Thursday evenings and in Hamersley on Mondays, Wednesdays and Saturdays. Established in 2004, with members from 16 to over 70. Members can train at both places.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.kmperth.com.au/"
+   },
+   "cost": "paid",
+   "price_note": "Two classes a week $60 a fortnight, unlimited $75; five-class pass $120; joining fee $75",
+   "schedule": "City: Tuesday and Thursday 7pm; Hamersley: Monday and Wednesday 7pm, Saturday 10am",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Krav Maga"
+    },
+    {
+     "label": "Second venue",
+     "value": "Hamersley Scout Hall"
+    },
+    {
+     "label": "Ages",
+     "value": "16 and over"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "",
+    "phone": "0403 782 539"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.kmperth.com.au/",
+     "excerpt": "Krav Maga Perth"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.kmperth.com.au/",
+     "excerpt": "providing practical, realistic and effective self-defence training"
+    },
+    {
+     "field": "location",
+     "url": "https://www.kmperth.com.au/classes.html",
+     "excerpt": "6 Church St, Perth"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.kmperth.com.au/fees.html",
+     "excerpt": "$60 per fortnight"
+    },
+    {
+     "field": "price",
+     "url": "https://www.kmperth.com.au/fees.html",
+     "excerpt": "$120 for 5 classes"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.kmperth.com.au/classes.html",
+     "excerpt": "Tuesday 7:00 – 8:00 pm Thursday 7:00 – 8:00 pm"
+    },
+    {
+     "field": "join",
+     "url": "https://www.kmperth.com.au/classes.html",
+     "excerpt": "BOOK A TRIAL CLASS"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.kmperth.com.au/faq.html",
+     "excerpt": "no prior experience is necessary"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://www.kmperth.com.au/",
+     "excerpt": "Krav Maga"
+    },
+    {
+     "field": "detail:Second venue",
+     "url": "https://www.kmperth.com.au/classes.html",
+     "excerpt": "Hamersley Scout Hall 5 Glendale Ave, Hamersley"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.kmperth.com.au/fees.html",
+     "excerpt": "the minimum age is 16 years"
+    }
+   ]
+  },
+  {
+   "key": "perth-aikido-leederville",
+   "category": "martial-arts",
+   "status": "candidate",
+   "name": "Perth Aikido",
+   "kind": "place",
+   "website": "https://www.aikidoperth.com.au/",
+   "source_urls": [
+    "https://www.aikidoperth.com.au/"
+   ],
+   "suburb": "Leederville",
+   "region": "central",
+   "meeting_point": "",
+   "address": "Loftus Recreation Centre, cnr Loftus and Vincent St, Leederville WA",
+   "meeting_varies": false,
+   "blurb": "Traditional Iwama Ryu aikido at the Loftus Recreation Centre in Leederville, where classes have run since 2005. Sessions cover open-hand technique as well as wooden sword and staff. Visitors are welcome to come and watch or join the Sunday basics class.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.aikidoperth.com.au/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Sunday 12:30pm to 2:30pm, Tuesday 6:45pm to 8:45pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Styles",
+     "value": "Iwama Ryu aikido, open hand and weapons"
+    },
+    {
+     "label": "Ages",
+     "value": "11 to 60 for adult classes; children 6 to 11 by arrangement"
+    }
+   ],
+   "flags": [
+    "Classes resume on 10 January 2027",
+    "No price or contact details in readable text"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "Perth Aikido"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "Aikido training classes"
+    },
+    {
+     "field": "location",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "We train at Loftus Recreation Centre"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "Sunday 12.30-1.30pm Basics open handed & weapons class"
+    },
+    {
+     "field": "join",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "visitors always welcome"
+    },
+    {
+     "field": "detail:Styles",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "Iwama Ryu is the style of Aikido"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.aikidoperth.com.au/",
+     "excerpt": "Adult classes suitable for 11-60 yrs"
+    }
+   ]
+  }
+ ]
+}

@@ -505,7 +505,7 @@ function business_type( int $id ): string {
 		$cats  = wp_get_post_terms( $id, 'practice', array( 'fields' => 'slugs' ) );
 		return array_intersect( $sport, is_array( $cats ) ? $cats : array() ) ? 'SportsOrganization' : 'Organization';
 	}
-	if ( 'pickleball' === (string) ( function_exists( '\Oria\Core\Primary\of' ) ? \Oria\Core\Primary\of( $id ) : '' ) ) {
+	if ( in_array( (string) ( function_exists( '\Oria\Core\Primary\of' ) ? \Oria\Core\Primary\of( $id ) : '' ), array( 'pickleball', 'padel', 'rock-climbing', 'horse-riding', 'dance-classes', 'martial-arts' ), true ) ) {
 		return 'SportsActivityLocation';
 	}
 	if ( ! function_exists( '\Oria\Core\Primary\of' ) ) {

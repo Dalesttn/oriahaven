@@ -1,0 +1,415 @@
+{
+ "batch": "2026-12-30-new-categories",
+ "_note": "Every domain considered. decision: fetch = own site used as evidence; reject = ruled out, with reason.",
+ "sources": [
+  {
+   "category": "padel",
+   "domain": "padelwest.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://padelwest.com.au/",
+    "https://padelwest.com.au/wp/contact-us/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "padel",
+   "domain": "playpadel.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://playpadel.com.au/",
+    "https://playpadel.com.au/about-us/",
+    "https://playpadel.com.au/contact-us/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "padel",
+   "domain": "westcoastpadel.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://westcoastpadel.com.au/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "padel",
+   "domain": "padel360clubs.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.padel360clubs.com.au/",
+    "https://www.padel360clubs.com.au/faqs"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "padel",
+   "domain": "linkskennedybay.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://linkskennedybay.com.au/padel/",
+    "https://linkskennedybay.com.au/contact/",
+    "https://linkskennedybay.com.au/padel-faqs/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "climbing",
+   "domain": "adrenalinevault.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://adrenalinevault.com.au/",
+    "https://adrenalinevault.com.au/locations/",
+    "https://adrenalinevault.com.au/pricing/",
+    "https://adrenalinevault.com.au/contact-us/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "climbing",
+   "domain": "theboulderhub.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://theboulderhub.com.au/contact-us/",
+    "https://theboulderhub.com.au/your-visit/price-list/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "climbing",
+   "domain": "oasisclimbing.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.oasisclimbing.com.au/contact-us",
+    "https://www.oasisclimbing.com.au/prices"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "climbing",
+   "domain": "portsideboulders.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.portsideboulders.com.au/",
+    "https://www.portsideboulders.com.au/first-visit",
+    "https://www.portsideboulders.com.au/locations"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "climbing",
+   "domain": "urbanjungleirc.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.urbanjungleirc.com/",
+    "https://www.urbanjungleirc.com/pricing"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "wannerooridingcentre.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://wannerooridingcentre.com.au/contact-us",
+    "https://wannerooridingcentre.com.au/riding-lessons",
+    "https://wannerooridingcentre.com.au/online-bookings",
+    "https://wannerooridingcentre.com.au/mini-trail-rides"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "brockmansridingschool.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.brockmansridingschool.com.au/about-us/",
+    "https://www.brockmansridingschool.com.au/service/lessons/",
+    "https://www.brockmansridingschool.com.au/contact-us/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "ziapark.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.ziapark.com.au/",
+    "https://www.ziapark.com.au/contact"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "jarrahdaleequestrian.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://jarrahdaleequestrian.com.au/adult-riders/",
+    "https://jarrahdaleequestrian.com.au/contact-jarrahdale-equestrian/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "claremonttherapeuticridingcentre.org.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://claremonttherapeuticridingcentre.org.au/achiever-riders/",
+    "https://claremonttherapeuticridingcentre.org.au/inspirational-riders/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "counselling",
+   "domain": "marketstreetcounselling.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.marketstreetcounselling.com.au/",
+    "https://www.marketstreetcounselling.com.au/contact",
+    "https://www.marketstreetcounselling.com.au/portal"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "counselling",
+   "domain": "perthcounsellingandpsychotherapy.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://perthcounsellingandpsychotherapy.com.au/",
+    "https://perthcounsellingandpsychotherapy.com.au/contact-us/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "counselling",
+   "domain": "cottesloecounselling.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://cottesloecounselling.com.au/",
+    "https://cottesloecounselling.com.au/contact"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "counselling",
+   "domain": "joondalupcounselling.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.joondalupcounselling.com.au/joondalup-counselling-contact",
+    "https://www.joondalupcounselling.com.au/counselling-fees-rebates"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "counselling",
+   "domain": "fremantlecounselling.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://fremantlecounselling.com.au/",
+    "https://fremantlecounselling.com.au/contact-us"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "dance",
+   "domain": "danzaloca.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.danzaloca.com/contact",
+    "https://www.danzaloca.com/salsa/classes",
+    "https://www.danzaloca.com/salsa/faq/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "dance",
+   "domain": "danzapasion.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.danzapasion.com.au/",
+    "https://www.danzapasion.com.au/contact-us/enrolment/",
+    "https://www.danzapasion.com.au/contact-us/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "dance",
+   "domain": "perthtangoclubinc.wildapricot.org",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://perthtangoclubinc.wildapricot.org/",
+    "https://perthtangoclubinc.wildapricot.org/Lessons"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "dance",
+   "domain": "waballet.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://waballet.com.au/adult-ballet-classes"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "dance",
+   "domain": "streetcornerdance.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.streetcornerdance.com/contact",
+    "https://www.streetcornerdance.com/hip-hop-classes",
+    "https://www.streetcornerdance.com/dance-class-timetable-perth"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "martial-arts",
+   "domain": "m1fc.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://m1fc.com.au/contact/",
+    "https://m1fc.com.au/",
+    "https://m1fc.com.au/bjj-beginners-course/",
+    "https://m1fc.com.au/faq/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "martial-arts",
+   "domain": "championsgym.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://championsgym.com.au/contact-us/",
+    "https://championsgym.com.au/faq/",
+    "https://championsgym.com.au/location/myaree/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "martial-arts",
+   "domain": "guardiansgym.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.guardiansgym.com/location",
+    "https://www.guardiansgym.com/timetable",
+    "https://www.guardiansgym.com/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "martial-arts",
+   "domain": "kmperth.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.kmperth.com.au/",
+    "https://www.kmperth.com.au/classes.html",
+    "https://www.kmperth.com.au/fees.html",
+    "https://www.kmperth.com.au/faq.html"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "martial-arts",
+   "domain": "aikidoperth.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.aikidoperth.com.au/"
+   ],
+   "reason": "Practice's own site; every quoted page listed."
+  },
+  {
+   "category": "climbing",
+   "domain": "rockface.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Old web address now shows a casino site; no longer the climbing gym."
+  },
+  {
+   "category": "padel",
+   "domain": "outbackpadel.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Not open yet."
+  },
+  {
+   "category": "padel",
+   "domain": "padelsocial.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Site has almost no readable text to quote."
+  },
+  {
+   "category": "counselling",
+   "domain": "swancounselling.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "In Queensland, not Perth."
+  },
+  {
+   "category": "dance",
+   "domain": "co3.org.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Open classes are for professional dancers only."
+  },
+  {
+   "category": "dance",
+   "domain": "secretstudios.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Site refused the request; not retried."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "happyhooveswanneroo.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Children only; held in reserve."
+  },
+  {
+   "category": "horse-riding",
+   "domain": "greengablesstables.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Bakers Hill, well outside Perth; held in reserve."
+  }
+ ]
+}
