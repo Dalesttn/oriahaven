@@ -358,8 +358,24 @@ function check( $listing ): void {
 	fall_back( $listing, 'the job did not finish' );
 }
 
+/**
+ * Draft this one, then any others waiting. WordPress will not start a second
+ * scheduled run while this one is going, so on a quiet night somebody who
+ * signed up a moment later would sit in the queue until the next visitor.
+ */
 function work( $listing ): void {
-	$listing = (int) $listing;
+	work_one( (int) $listing );
+	for ( $n = 0; $n < 5; $n++ ) {
+		wp_cache_flush_runtime(); // the queue may have moved while we were reading.
+		$next = get_posts( array( 'post_type' => PostTypes\LISTING, 'post_status' => 'pending', 'posts_per_page' => 1, 'fields' => 'ids', 'orderby' => 'ID', 'order' => 'ASC', 'suppress_filters' => true, 'cache_results' => false, 'meta_key' => STATE, 'meta_value' => 'queued', 'post__not_in' => array( (int) $listing ) ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
+		if ( ! $next || (int) ( info( (int) $next[0] )['tries'] ?? 0 ) > 0 ) {
+			return; // nothing new; one waiting for its second try keeps its own time.
+		}
+		work_one( (int) $next[0] );
+	}
+}
+
+function work_one( int $listing ): void {
 	if ( 'queued' !== state( $listing ) || 'pending' !== get_post_status( $listing ) ) {
 		return;
 	}
