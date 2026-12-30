@@ -1655,6 +1655,320 @@
         "Where a venue doesn't say something, it is counted as not stated -- never as no.",
         "Prices and inclusions change. Check the venue's own site before you book."
       ]
+    },
+    "cat:cooking-classes": {
+      "city": "perth",
+      "checked": "2026-12-30",
+      "basis": "prices published by five Perth cooking schools on their own websites",
+      "snapshot": "Typical class $160",
+      "venues": 5,
+      "items": [
+        {
+          "label": "Typical adult class",
+          "value": "$160",
+          "note": "Median of the standard class at five schools. Range $135–$185.",
+          "group": "lead"
+        },
+        {
+          "label": "Cheapest class",
+          "value": "$135",
+          "note": "The Little Italian School, Tuart Hill: about two hours, one pasta dish.",
+          "links": {
+            "The Little Italian School": "the-little-italian-school-tuart-hill"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Longest class",
+          "value": "6 hours",
+          "note": "Perth BBQ School, Maylands: 11am to 5pm, $185 with food.",
+          "links": {
+            "Perth BBQ School": "perth-bbq-school-maylands"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Kids’ classes",
+          "value": "$95",
+          "note": "The Cooking Professor, ages 6 to 12. Parent and child workshops $90 a person.",
+          "links": {
+            "The Cooking Professor": "the-cooking-professor-mount-hawthorn"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Smoking larger cuts",
+          "value": "$249",
+          "note": "Low n Slow at Hot Things BBQ School; its other classes are $179.",
+          "links": {
+            "Hot Things BBQ School": "hot-things-bbq-school-balcatta"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Thermomix methods",
+          "value": "Included",
+          "note": "Many recipes at Urban Provider, Leederville; classes $160.",
+          "links": {
+            "Urban Provider": "urban-provider-leederville"
+          },
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Standard scheduled adult classes as each school publishes them; private events and gift vouchers are left out.",
+        "Where a venue doesn't say something, it is counted as not stated -- never as no.",
+        "Prices, inclusions and dates change. Check the venue's own site before you book."
+      ]
+    },
+    "cat:archery": {
+      "city": "perth",
+      "checked": "2026-12-30",
+      "basis": "prices published by Perth archery clubs and ranges on their own websites",
+      "snapshot": "Come-and-try from $25",
+      "venues": 5,
+      "items": [
+        {
+          "label": "Come-and-try session",
+          "value": "$25–$30",
+          "note": "Three of the five publish a price: Yokine Archery Club and Bowmen of Melville $25, Sunset Coast Archers $30.",
+          "links": {
+            "Yokine Archery Club": "yokine-archery-club",
+            "Bowmen of Melville": "bowmen-of-melville-leeming",
+            "Sunset Coast Archers": "sunset-coast-archers-wembley"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Beginner course",
+          "value": "$150",
+          "note": "Four weeks at Sunset Coast Archers or five at Yokine Archery Club.",
+          "links": {
+            "Sunset Coast Archers": "sunset-coast-archers-wembley",
+            "Yokine Archery Club": "yokine-archery-club"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "No booking needed",
+          "value": "Saturdays",
+          "note": "Bowmen of Melville, Leeming: the first 30 people get in.",
+          "links": {
+            "Bowmen of Melville": "bowmen-of-melville-leeming"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Indoors",
+          "value": "Daily",
+          "note": "Indoor Archery WA, Forrestdale: two-hour sessions by booking. Price not stated.",
+          "links": {
+            "Indoor Archery WA": "indoor-archery-wa-forrestdale"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Course with membership",
+          "value": "Free",
+          "note": "Kalamunda Governor Stirling Archers: five Saturdays at the start of each school term.",
+          "links": {
+            "Kalamunda Governor Stirling Archers": "kalamunda-governor-stirling-archers-maida-vale"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Youngest age",
+          "value": "10",
+          "note": "Yokine Archery Club and Bowmen of Melville; 11 at Sunset Coast Archers.",
+          "links": {
+            "Yokine Archery Club": "yokine-archery-club",
+            "Bowmen of Melville": "bowmen-of-melville-leeming"
+          },
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Prices for people without their own gear or a club membership.",
+        "Where a venue doesn't say something, it is counted as not stated -- never as no.",
+        "Prices, inclusions and dates change. Check the venue's own site before you book."
+      ]
+    },
+    "cat:swimming-lessons": {
+      "city": "perth",
+      "checked": "2026-12-30",
+      "basis": "prices published by Perth swim schools on their own websites",
+      "snapshot": "Adult lessons from $25",
+      "venues": 5,
+      "items": [
+        {
+          "label": "Adult group lesson",
+          "value": "$25–$26",
+          "note": "30 minutes at UWA Aquatic Centre ($25) or Swim Mechanix ($26). Aquanat is $60 for an hour.",
+          "links": {
+            "UWA Aquatic Centre": "uwa-aquatic-centre-crawley",
+            "Swim Mechanix": "swim-mechanix-success",
+            "Aquanat": "aquanat-alfred-cove"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Private lesson",
+          "value": "From $65",
+          "note": "30 minutes: UWA Aquatic Centre $65, Swim Mechanix $70, Aquanat $90.",
+          "links": {
+            "UWA Aquatic Centre": "uwa-aquatic-centre-crawley",
+            "Swim Mechanix": "swim-mechanix-success",
+            "Aquanat": "aquanat-alfred-cove"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Smallest adult class",
+          "value": "Up to 4",
+          "note": "Waterwise, Canning Vale. UWA takes up to 5.",
+          "links": {
+            "Waterwise": "waterwise-swim-school-canning-vale"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Women-only classes",
+          "value": "$26",
+          "note": "Swim Mechanix, Success, on weekday evenings; men-only on Thursdays.",
+          "links": {
+            "Swim Mechanix": "swim-mechanix-success"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Baby and kids’ lessons",
+          "value": "$24–$33",
+          "note": "Swim Mechanix $24 infants and $27 children; Aquanat $33.",
+          "links": {
+            "Swim Mechanix": "swim-mechanix-success",
+            "Aquanat": "aquanat-alfred-cove"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Warmest pool",
+          "value": "34–35°C",
+          "note": "Aquanat, Alfred Cove, with one class in the water at a time.",
+          "links": {
+            "Aquanat": "aquanat-alfred-cove"
+          },
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Three of the five publish prices. Lessons differ in length, so the length is shown beside each price.",
+        "Where a venue doesn't say something, it is counted as not stated -- never as no.",
+        "Prices, inclusions and dates change. Check the venue's own site before you book."
+      ]
+    },
+    "cat:rock-climbing": {
+      "city": "perth",
+      "checked": "2026-12-30",
+      "basis": "prices published by Perth climbing gyms on their own websites",
+      "snapshot": "Adult entry from $20",
+      "venues": 5,
+      "items": [
+        {
+          "label": "Adult day entry",
+          "value": "$20–$26",
+          "note": "Oasis Climbing $20, The Boulder Hub $23, Urban Jungle $24, Adrenaline Vault $26.",
+          "links": {
+            "Oasis Climbing": "oasis-climbing-malaga",
+            "The Boulder Hub": "the-boulder-hub-wangara",
+            "Urban Jungle": "urban-jungle-jandakot",
+            "Adrenaline Vault": "adrenaline-vault-belmont"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Shoe hire",
+          "value": "$5",
+          "note": "The Boulder Hub and Urban Jungle. Oasis Climbing hires shoes, harness and chalk for $10.",
+          "group": "lead"
+        },
+        {
+          "label": "Starter pack",
+          "value": "$35",
+          "note": "Two weeks with gear at Adrenaline Vault. The Boulder Hub: $50 for three visits with shoes.",
+          "group": "lead"
+        },
+        {
+          "label": "Highest boulder walls stated",
+          "value": "4.5 m",
+          "note": "Portside Boulders, O’Connor; no ropes.",
+          "links": {
+            "Portside Boulders": "portside-boulders-oconnor"
+          },
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Casual adult entry; memberships are left out. One gym shows prices only in its booking tool.",
+        "Where a venue doesn't say something, it is counted as not stated -- never as no.",
+        "Prices, inclusions and dates change. Check the venue's own site before you book."
+      ]
+    },
+    "cat:horse-riding": {
+      "city": "perth",
+      "checked": "2026-12-30",
+      "basis": "prices published by riding schools around Perth on their own websites",
+      "snapshot": "Lessons from $80",
+      "venues": 5,
+      "items": [
+        {
+          "label": "30-minute private lesson",
+          "value": "$80–$165",
+          "note": "Wanneroo Riding Centre $80–$85; Brockman’s Riding School $150 cash or $165 by transfer.",
+          "links": {
+            "Wanneroo Riding Centre": "wanneroo-riding-centre",
+            "Brockman’s Riding School": "brockmans-riding-school-oakford"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "One-hour private lesson",
+          "value": "$194",
+          "note": "Weekdays at Jarrahdale Equestrian Centre; $242.50 at weekends.",
+          "links": {
+            "Jarrahdale Equestrian Centre": "jarrahdale-equestrian"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Beginner course",
+          "value": "$400",
+          "note": "Five-week Riding 101 group course at Wanneroo Riding Centre.",
+          "group": "lead"
+        },
+        {
+          "label": "Youngest riders",
+          "value": "3 years",
+          "note": "Zia Park Equestrian Centre, Gidgegannup.",
+          "links": {
+            "Zia Park Equestrian Centre": "zia-park-equestrian-centre-gidgegannup"
+          },
+          "group": "detail"
+        },
+        {
+          "label": "Riders with disability",
+          "value": "Trained coaches",
+          "note": "Claremont Therapeutic Riding Centre, a registered charity.",
+          "links": {
+            "Claremont Therapeutic Riding Centre": "claremont-therapeutic-riding-centre"
+          },
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Lessons differ in length, so 30-minute and one-hour prices are kept apart.",
+        "Where a venue doesn't say something, it is counted as not stated -- never as no.",
+        "Prices, inclusions and dates change. Check the venue's own site before you book."
+      ]
     }
   }
 }

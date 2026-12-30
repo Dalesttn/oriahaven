@@ -1,0 +1,263 @@
+{
+ "batch": "2026-12-30-search-categories",
+ "_note": "Every domain considered. decision: fetch = own site used as evidence; reject = ruled out, with reason.",
+ "sources": [
+  {
+   "category": "cooking",
+   "domain": "thecookingprofessor.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.thecookingprofessor.com.au/",
+    "https://www.thecookingprofessor.com.au/contact-us/",
+    "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/",
+    "https://www.thecookingprofessor.com.au/kids-cooking-classes/"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "cooking",
+   "domain": "thelittleitalianschool.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.thelittleitalianschool.com.au/",
+    "https://www.thelittleitalianschool.com.au/classes",
+    "https://www.thelittleitalianschool.com.au/contact"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "cooking",
+   "domain": "hotthingsbbqschool.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://hotthingsbbqschool.com/",
+    "https://hotthingsbbqschool.com/Classes"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "cooking",
+   "domain": "perthbbqschool.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://perthbbqschool.com/",
+    "https://perthbbqschool.com/charcoal-barbecue-fundamentals/"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "cooking",
+   "domain": "urbanprovider.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://urbanprovider.com.au/contact/",
+    "https://urbanprovider.com.au/cooking-classes/",
+    "https://urbanprovider.com.au/upcoming-classes/"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "archery",
+   "domain": "sunsetcoastarchers.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.sunsetcoastarchers.com/",
+    "https://www.sunsetcoastarchers.com/beginners-courses",
+    "https://www.sunsetcoastarchers.com/contact"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "archery",
+   "domain": "yokinearcheryclub.org",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.yokinearcheryclub.org/",
+    "https://www.yokinearcheryclub.org/courses"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "archery",
+   "domain": "bom.org.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://bom.org.au/",
+    "https://bom.org.au/contact/",
+    "https://bom.org.au/come-n-try/"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "archery",
+   "domain": "indoorarcherywa.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.indoorarcherywa.com.au/",
+    "https://www.indoorarcherywa.com.au/contact",
+    "https://www.indoorarcherywa.com.au/come-and-try"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "archery",
+   "domain": "kgsa.org.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.kgsa.org.au/",
+    "https://www.kgsa.org.au/coaching-and-lessons.html"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "swimming",
+   "domain": "uwa.edu.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+    "https://www.uwa.edu.au/sport/swim/uwa-aquatic-centre"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "swimming",
+   "domain": "aquanat.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.aquanat.com.au/",
+    "https://www.aquanat.com.au/contact-us",
+    "https://www.aquanat.com.au/swimming-lessons-pricing",
+    "https://www.aquanat.com.au/adult-swimming-lessons",
+    "https://www.aquanat.com.au/our-pool"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "swimming",
+   "domain": "stateswim.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+    "https://www.stateswim.com.au/swimming-lessons/adults/learn-to-swim/"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "swimming",
+   "domain": "waterwiseperth.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://waterwiseperth.com/",
+    "https://waterwiseperth.com/venue/canning-vale/",
+    "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
+    "https://waterwiseperth.com/contact-us/"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "swimming",
+   "domain": "swimmechanix.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.swimmechanix.com.au/success",
+    "https://www.swimmechanix.com.au/adult-swimming-lessons"
+   ],
+   "reason": "Venue's own site; every quoted page listed."
+  },
+  {
+   "category": "cooking",
+   "domain": "shikisaicooking.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "New bookings paused until about May 2027."
+  },
+  {
+   "category": "cooking",
+   "domain": "mattersoftaste.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Now runs food tours rather than classes."
+  },
+  {
+   "category": "cooking",
+   "domain": "wildsourdough.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "No Perth venue address or current dates."
+  },
+  {
+   "category": "cooking",
+   "domain": "cooking.elementiconcept.com",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Private events at the customer’s own venue only; held in reserve."
+  },
+  {
+   "category": "cooking",
+   "domain": "saltandcompany.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Site refused the connection; not retried."
+  },
+  {
+   "category": "archery",
+   "domain": "pertharcheryclub.org",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Perth, Scotland."
+  },
+  {
+   "category": "archery",
+   "domain": "aofg.archerywa.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Full for 2026 and come-and-try not running; held in reserve."
+  },
+  {
+   "category": "swimming",
+   "domain": "hookedswim.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Children and squads; held in reserve."
+  },
+  {
+   "category": "swimming",
+   "domain": "carlile.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Held in reserve (Mandurah, Melville and others)."
+  },
+  {
+   "category": "swimming",
+   "domain": "craigieleisurecentre.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Already listed."
+  }
+ ]
+}

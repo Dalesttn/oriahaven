@@ -294,6 +294,36 @@
    "source": "https://www.pexels.com/photo/16666312/",
    "licence": "Pexels licence",
    "added": "2026-12-30"
+  },
+  "cooking-classes": {
+   "source": "https://www.pexels.com/photo/6223106/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-cooking-classes": {
+   "source": "https://www.pexels.com/photo/7489003/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "archery": {
+   "source": "https://www.pexels.com/photo/6540748/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-archery": {
+   "source": "https://www.pexels.com/photo/6540688/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "swimming-lessons": {
+   "source": "https://www.pexels.com/photo/6539742/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
+  },
+  "scene-swimming-lessons": {
+   "source": "https://www.pexels.com/photo/40068492/",
+   "licence": "Pexels licence",
+   "added": "2026-12-30"
   }
  }
 }

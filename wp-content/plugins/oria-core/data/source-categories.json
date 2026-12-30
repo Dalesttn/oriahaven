@@ -536,6 +536,98 @@
 					"cost"
 				]
 			}
+		},
+		{
+			"key": "cooking",
+			"slug": "cooking-classes",
+			"name": "Cooking Classes",
+			"taxonomy": "practice",
+			"parent": "experiences",
+			"kind": "place",
+			"feelings": [
+				"connect",
+				"reset"
+			],
+			"intro": "Perth cooking schools teach everything from pasta and ramen to charcoal barbecue. Compare them by how hands-on the class is, what you cook and the price per person.",
+			"tags": [],
+			"details": [
+				"Class format",
+				"Cuisines",
+				"Group size"
+			],
+			"description": "Cooking classes in Perth: hands-on evenings, pasta making, barbecue schools and kids’ classes, with prices.",
+			"glance": {
+				"eyebrow": "Your class at a glance",
+				"heading": "Know what’s cooking before you book.",
+				"when": "Class times",
+				"summary": [
+					"Class format",
+					"Cuisines",
+					"cost"
+				]
+			},
+			"scene": "scene-cooking-classes"
+		},
+		{
+			"key": "archery",
+			"slug": "archery",
+			"name": "Archery",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Most Perth archery clubs run come-and-try sessions with the bow, arrows and coaching supplied. Compare them by price, minimum age and whether you need to book.",
+			"tags": [],
+			"details": [
+				"Ways to start",
+				"Minimum age",
+				"Equipment"
+			],
+			"description": "Archery in Perth: clubs and ranges with come-and-try sessions, beginner courses, prices and minimum ages.",
+			"glance": {
+				"eyebrow": "Your session at a glance",
+				"heading": "Before you pick up a bow.",
+				"when": "Shooting times",
+				"summary": [
+					"Ways to start",
+					"Minimum age",
+					"cost"
+				]
+			},
+			"scene": "scene-archery"
+		},
+		{
+			"key": "swimming",
+			"slug": "swimming-lessons",
+			"name": "Swimming Lessons",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move"
+			],
+			"intro": "Swim schools around Perth teach adults, children and babies. Compare them by class size, pool, adult options and price per lesson.",
+			"tags": [],
+			"details": [
+				"Adult lessons",
+				"Class size",
+				"Pool"
+			],
+			"description": "Swimming lessons in Perth for adults, children and babies: swim schools by suburb, class size and price.",
+			"glance": {
+				"eyebrow": "Your lesson at a glance",
+				"heading": "Know the pool before you dive in.",
+				"when": "Lesson times",
+				"summary": [
+					"Adult lessons",
+					"Class size",
+					"cost"
+				]
+			},
+			"scene": "scene-swimming-lessons"
 		}
 	]
 }

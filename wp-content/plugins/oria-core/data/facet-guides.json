@@ -1439,6 +1439,333 @@
           "line": "A full-body massage instead"
         }
       ]
+    },
+    "cat:cooking-classes": {
+      "title": "Cooking Classes in Perth: {count} Schools Compared | Oria Haven",
+      "h1": "Cooking classes in Perth",
+      "phrase": "Cooking classes",
+      "description": "Compare {count} cooking classes in Perth: hands-on evenings, pasta making, barbecue schools and kids’ classes, from $135, with prices checked on each school’s site.",
+      "intro": [
+        "{count} cooking schools are listed here, and the first thing to ask is how much of the cooking you do yourself. At The Cooking Professor in Mount Hawthorn and The Little Italian School in Tuart Hill you are hands-on from the start. At Urban Provider in Leederville most nights are a demonstration followed by a full meal, with a hands-on pasta night on the calendar. At the two barbecue schools you watch, ask questions and eat as you go.",
+        "For adults, $160 is the middle price across the five. The Little Italian School is the cheapest at $135 a person, then The Cooking Professor and Urban Provider at $160, Hot Things BBQ School at $179 for most classes, and Perth BBQ School at $185 for a six-hour day. Smoking larger cuts costs more: Low n Slow at Hot Things is $249. In every case you eat what is cooked, so it is worth weighing the price against a class plus dinner.",
+        "For a particular cuisine, The Cooking Professor has the widest calendar: Japanese ramen, Thai street food, Korean, Moroccan, Greek and Turkish, Spanish paella and tapas, and gnocchi and risotto. For pasta alone, The Little Italian School teaches one shape per class, such as spinach and ricotta ravioli or tagliatelle. Urban Provider’s dates for February to April 2027 cover Greek meze, Thai grill, pasta, food-truck dishes and a Saturday baking class.",
+        "Barbecue has its own schools. Perth BBQ School in Maylands teaches charcoal and smoking mainly on kettle barbecues, 11am to 5pm from Friday to Sunday. Hot Things BBQ School in Balcatta runs Saturday classes from midday on charcoal, gas and pellet grills, with a basics class for people who are just starting.",
+        "Good dates go early. Perth BBQ School releases dates at 9am on the 1st of each month, two months ahead. When we checked on 30 December 2026, three of the January classes at Hot Things were already sold out. Tell the school about allergies or dietary needs when you book, not on the night, because menus are planned ahead."
+      ],
+      "faq": [
+        {
+          "q": "How much does a cooking class cost in Perth?",
+          "a": "Adult classes on this page run from $135 to $249 a person, and $160 is the middle price. The Little Italian School charges $135, The Cooking Professor and Urban Provider $160, Hot Things BBQ School $179 for most classes and Perth BBQ School $185. Prices were checked on each school’s own site on 30 December 2026."
+        },
+        {
+          "q": "Which cooking class is best for a beginner?",
+          "a": "One that sticks to a few dishes. The Little Italian School teaches one pasta dish per class so it is easy to repeat at home. Urban Provider says it caters from beginner to advanced cooks, and both barbecue schools say their basics classes suit people who are new to it."
+        },
+        {
+          "q": "Where can I learn to make pasta in Perth?",
+          "a": "The Little Italian School in Tuart Hill is all about pasta: ravioli, ricotta gnocchi and tagliatelle, $135 a person for about two hours. The Cooking Professor in Mount Hawthorn has a gnocchi and risotto class at $160, and Urban Provider in Leederville has a hands-on pasta night at $160."
+        },
+        {
+          "q": "Are there cooking classes for kids in Perth?",
+          "a": "Yes. The Cooking Professor runs classes for ages 6 to 12 at $95 a child, and parent and child workshops, such as sushi, pizza or pasta, for ages 4 to 14 at $90 a person, booked as a pair."
+        },
+        {
+          "q": "Are there barbecue classes in Perth?",
+          "a": "Two schools specialise in it. Perth BBQ School in Maylands runs a $185 charcoal and smoking day from Friday to Sunday, and Hot Things BBQ School in Balcatta runs Saturday classes at $179, or $249 for low and slow smoking."
+        },
+        {
+          "q": "Do I need to bring anything to a cooking class?",
+          "a": "Usually only yourself. The Little Italian School includes an apron and a glass of wine. The barbecue schools provide drinks and welcome BYO, and at Hot Things you may be asked for photo ID if you plan to drink. Check the class page before you go."
+        },
+        {
+          "q": "Can I book a private or team cooking class?",
+          "a": "Yes, all five take groups. The Little Italian School hosts pasta parties for 4 to 10 people, and The Cooking Professor, Urban Provider and both barbecue schools run corporate or private events by arrangement."
+        },
+        {
+          "q": "What is the difference between a cooking class and culinary school?",
+          "a": "A cooking class is a one-off session for people who cook at home, and everything on this page is that. Culinary school is a longer course towards a qualification for working in a commercial kitchen. None of the schools here advertise a trade qualification."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/creative-workshops/",
+          "label": "Pottery classes in Perth",
+          "line": "Make something to eat it from"
+        },
+        {
+          "path": "/explore/perth/experiences/",
+          "label": "Wellness experiences in Perth",
+          "line": "More one-off things to book"
+        }
+      ]
+    },
+    "cat:archery": {
+      "title": "Archery in Perth: {count} Clubs & Ranges to Try | Oria Haven",
+      "h1": "Archery in Perth",
+      "phrase": "Archery",
+      "description": "Where to try archery in Perth: {count} clubs and ranges with come-and-try sessions from $25, beginner courses at $150, minimum ages and which ones supply the gear.",
+      "intro": [
+        "You can try archery in Perth without owning anything. All {count} places on this page run sessions for beginners, and club gear is supplied for beginners. Four are volunteer-style clubs that shoot outdoors at set times; one, Indoor Archery WA in Forrestdale, is an air-conditioned range with sessions every day.",
+        "A come-and-try session is the place to start. It is $25 at Yokine Archery Club (two hours on a Sunday) and at Bowmen of Melville in Leeming (most Saturday mornings), and $30 at Sunset Coast Archers beside Lake Monger. Bowmen of Melville takes the first 30 people who turn up; the others want you to book. Indoor Archery WA doesn’t put its price in the text of its site, so ask when you book.",
+        "If you like it, a beginner course is the next step, and some clubs need you to finish one before you can join. Sunset Coast Archers charges $150 for four weeks and Yokine Archery Club $150 for five Saturday mornings. Kalamunda Governor Stirling Archers in Maida Vale includes a five-week course in its membership, starting with each school term.",
+        "By area: Sunset Coast Archers shoots in Wembley and Yokine Archery Club at Yokine Primary School, both close to the city. Bowmen of Melville is beside the Melville Glade golf course in Leeming, Indoor Archery WA is in Forrestdale in the south-east, and Kalamunda Governor Stirling Archers is in the foothills.",
+        "Clubs stop over summer, so check dates first. Bowmen of Melville’s come-and-try reopens on 19 January 2027 and Kalamunda Governor Stirling’s on 6 February. Outdoor sessions can also be called off for storms or extreme heat: Bowmen of Melville cancels on Saturdays forecast to reach 40°C. In that weather the indoor range in Forrestdale is the one to call."
+      ],
+      "faq": [
+        {
+          "q": "How much does it cost to try archery in Perth?",
+          "a": "A come-and-try session is $25 to $30 at the clubs that publish a price: $25 at Yokine Archery Club and Bowmen of Melville, and $30 at Sunset Coast Archers. Equipment is supplied. Prices were checked on 30 December 2026."
+        },
+        {
+          "q": "How much are archery lessons or a beginner course?",
+          "a": "Sunset Coast Archers charges $150 for four weeks and Yokine Archery Club $150 for five weeks. Kalamunda Governor Stirling Archers includes a five-week beginner course free with membership."
+        },
+        {
+          "q": "Do I need my own bow?",
+          "a": "No. Beginners use club gear at every club here, and most teach on a recurve bow. It is worth finishing a course before you buy, because the right bow depends on your size, your draw and the style you end up enjoying. Club coaches can advise you."
+        },
+        {
+          "q": "What age can children start archery?",
+          "a": "It varies by club: 10 at Yokine Archery Club and Bowmen of Melville, and 11 at Sunset Coast Archers. At Bowmen of Melville, children aged 10 to 12 need a guardian with them."
+        },
+        {
+          "q": "Is there an indoor archery range in Perth?",
+          "a": "Yes. Indoor Archery WA at 12 Alex Wood Drive in Forrestdale is air-conditioned, runs two-hour come-and-try sessions daily by booking, and lets archers with their own gear drop in during staffed hours."
+        },
+        {
+          "q": "What should I wear to archery?",
+          "a": "Closed-in shoes are required, and Bowmen of Melville asks for closer-fitting clothes and long hair tied back so nothing catches the string. For an outdoor session, bring a hat, sunscreen and water."
+        },
+        {
+          "q": "Can I just turn up and shoot?",
+          "a": "At Bowmen of Melville’s Saturday come-and-try, yes: arrive between 8:45am and 9am, because the first 30 people get in. Elsewhere you need to book, and ordinary club shoots are for members of an affiliated archery club."
+        },
+        {
+          "q": "What is the difference between recurve, compound and longbow?",
+          "a": "A recurve has tips that curve away from you and is what most beginners learn on. A compound uses wheels and cables, so it is easier to hold at full draw. A longbow is the simple traditional shape. Bowmen of Melville caters for all three."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/rock-climbing/",
+          "label": "Rock climbing in Perth",
+          "line": "Another indoor option for a hot day"
+        },
+        {
+          "path": "/explore/perth/horse-riding/",
+          "label": "Horse riding in Perth",
+          "line": "Lessons and trail rides"
+        }
+      ]
+    },
+    "cat:swimming-lessons": {
+      "title": "Swimming Lessons in Perth for Adults & Kids | Oria Haven",
+      "h1": "Swimming lessons in Perth",
+      "phrase": "Swimming lessons",
+      "description": "Compare {count} swim schools in Perth: adult beginner lessons from $25, women-only classes, private lessons from $65 and babies from 10 weeks, prices checked.",
+      "intro": [
+        "It is common to learn as an adult, and all {count} swim schools on this page teach adults as well as children. What differs is the setting. Aquanat in Alfred Cove has a small private pool with one class in the water at a time. Swim Mechanix in Success runs women-only and men-only classes. UWA Aquatic Centre in Crawley and State Swim Joondalup teach in full 25-metre pools.",
+        "Adult group lessons are $25 for 30 minutes at UWA Aquatic Centre and $26 for 30 minutes at Swim Mechanix. Aquanat’s beginner adult group is $60 for a full hour. A private 30-minute lesson is $65 at UWA, $70 at Swim Mechanix and $90 at Aquanat. State Swim and Waterwise don’t show prices in the text of their sites, so ask before you enrol.",
+        "If you are nervous, look at group size and water temperature first. Waterwise in Canning Vale takes up to four adults in a class and UWA up to five. Aquanat’s pool is kept at 34 to 35 degrees and Swim Mechanix’s at 34. UWA also has a five-week water awareness course for people with little experience, which covers confidence and safety before strokes.",
+        "For children, Aquanat takes babies from 10 weeks at $33 a lesson. Swim Mechanix has a free session for babies of two to five months, then charges $24 for infants and $27 for older children. Waterwise starts at about 12 weeks and State Swim at six months. Ask how often children are reassessed and whether missed lessons can be made up.",
+        "Most schools work in terms, and places after work go first. UWA’s first term of 2027 runs from 5 January to 31 March, and new swimmers can start part-way through with a minimum of four lessons. Swim Mechanix’s term starts on 1 February. Several council leisure centres, such as Craigie Leisure Centre and Beatty Park, teach swimming too and are listed separately on Oria Haven."
+      ],
+      "faq": [
+        {
+          "q": "How much are adult swimming lessons in Perth?",
+          "a": "Group lessons are $25 for 30 minutes at UWA Aquatic Centre, $26 for 30 minutes at Swim Mechanix in Success and $60 for an hour at Aquanat in Alfred Cove. Prices were checked on each school’s own site on 30 December 2026."
+        },
+        {
+          "q": "How much are private swimming lessons in Perth?",
+          "a": "A 30-minute private lesson is $65 at UWA Aquatic Centre, $70 for adults at Swim Mechanix and $90 at Aquanat. Waterwise also offers private lessons, with the price on request."
+        },
+        {
+          "q": "How long does it take an adult to learn to swim?",
+          "a": "It depends on where you start and how often you practise, and no school here promises a number. As a guide to the goal, State Swim’s adult learn-to-swim level works towards 25 metres each of freestyle, backstroke and survival backstroke. UWA asks for at least four lessons and recommends a full term."
+        },
+        {
+          "q": "Are there women-only swimming lessons in Perth?",
+          "a": "Yes. Swim Mechanix runs women-only classes at its Success pool on weekday evenings, at $26 for 30 minutes, with its own swimwear guidelines. It also has men-only classes on Thursday evenings."
+        },
+        {
+          "q": "Am I too old to learn to swim?",
+          "a": "No. Every school on this page takes adult beginners, and Waterwise, State Swim and UWA all run a level for people who have never swum."
+        },
+        {
+          "q": "What age can babies start swimming lessons?",
+          "a": "Aquanat takes babies from 10 weeks, Waterwise from about 12 weeks and State Swim from six months. Swim Mechanix has free introductory sessions for babies of two to five months. A parent is in the water for baby classes."
+        },
+        {
+          "q": "Where are the swimming lessons north and south of the river?",
+          "a": "North of the river, State Swim is in Joondalup and UWA Aquatic Centre in Crawley. South of the river, Aquanat is in Alfred Cove, Waterwise in Canning Vale and Swim Mechanix in Success. Waterwise also teaches in Willetton, Subiaco, Wembley and Mosman Park."
+        },
+        {
+          "q": "What should I bring to a first swimming lesson?",
+          "a": "Swimmers, a towel and goggles, and a swim nappy for a baby. Some schools have swimwear guidelines, so check first. Arrive ten minutes early so you can meet the teacher and see the pool."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/ocean-swimming/",
+          "label": "Ocean swimming groups in Perth",
+          "line": "For when you can swim and want company"
+        }
+      ]
+    },
+    "cat:padel": {
+      "title": "Padel Courts in Perth: {count} Clubs, Prices & Hire | Oria Haven",
+      "h1": "Padel in Perth",
+      "phrase": "Padel",
+      "description": "Where to play padel in Perth: {count} clubs compared by court hire (from $48 an hour), racquet hire, opening hours, and sessions for people who have never played.",
+      "intro": [
+        "Padel is doubles tennis’s smaller cousin: four players on a walled court, with a solid racquet and serves hit underarm. The ball can come off the glass, so rallies last and beginners get a game quickly. {count} clubs are listed here, from Floreat to Port Kennedy.",
+        "Courts are hired by the hour and split between four. Padel West in Melville and Padel Perth Reabold in Floreat both charge $48 an hour off-peak and $60 at peak times, which is $12 or $15 each. West Coast Padel, Padel 360 and Padel Kennedy Bay show their prices in a booking app or on request.",
+        "You don’t need your own racquet. Padel West includes racquets with the court booking and sells balls on site, and hire at Padel Perth Reabold is $5. West Coast Padel and Padel Kennedy Bay rent them too. Wear tennis or court shoes.",
+        "If you have never played, start with a session for newcomers. West Coast Padel in Dalkeith has a one-hour introduction with a coach for groups of two to four, racquets and balls supplied. Padel 360 in Yangebup lists beginner-friendly classes and social games, and Padel Kennedy Bay points first-timers to its open sessions.",
+        "Without three friends, join a social. Padel Perth Reabold’s start at $25 a person, and Padel West sorts its social sessions by level. Most courts open early and close around 10pm, and off-peak hours are cheaper and easier to get."
+      ],
+      "faq": [
+        {
+          "q": "How much does it cost to play padel in Perth?",
+          "a": "Court hire is $48 an hour off-peak and $60 an hour at peak times at Padel West and Padel Perth Reabold, so $12 to $15 each with four players. The other clubs show prices in their booking app or on request. Prices were checked on 30 December 2026."
+        },
+        {
+          "q": "Where can I play padel in Perth?",
+          "a": "Padel West is in Melville, Padel Perth Reabold in Floreat, West Coast Padel in Dalkeith, Padel 360 in Yangebup and Padel Kennedy Bay in Port Kennedy, south of Rockingham."
+        },
+        {
+          "q": "Is padel easy for beginners?",
+          "a": "It is one of the easier racquet sports to pick up, because the court is small and the serve is underarm. West Coast Padel’s introduction needs no experience, and Padel 360 and Padel Kennedy Bay have sessions for newcomers."
+        },
+        {
+          "q": "Do I need my own padel racquet?",
+          "a": "No. Padel West includes racquets with the booking, Padel Perth Reabold hires them for $5, and West Coast Padel and Padel Kennedy Bay also rent them."
+        },
+        {
+          "q": "Do I have to be a member to play padel?",
+          "a": "Not to hire a court at Padel Perth Reabold or Padel Kennedy Bay, which both say anyone can book. Padel West sells an $80 a month membership for regular players."
+        },
+        {
+          "q": "Can I play padel on my own?",
+          "a": "You need four for a normal game, but social sessions will put you with others. Padel Perth Reabold’s socials start at $25 a person, and Padel West groups its socials by level."
+        },
+        {
+          "q": "What is the difference between padel and pickleball?",
+          "a": "Padel is played on a walled court with a solid racquet and a tennis-style ball, and the walls are in play. Pickleball uses a flat paddle and a light plastic ball on a small open court, often indoors."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/pickleball/",
+          "label": "Pickleball in Perth",
+          "line": "The other small-court game, often indoors"
+        }
+      ]
+    },
+    "cat:rock-climbing": {
+      "title": "Rock Climbing in Perth: {count} Gyms & Prices | Oria Haven",
+      "h1": "Rock climbing and bouldering in Perth",
+      "phrase": "Rock climbing",
+      "description": "Compare {count} indoor rock climbing and bouldering gyms in Perth: adult day entry from $20, shoe and harness hire, opening hours and the best starts for beginners.",
+      "intro": [
+        "Indoor climbing in Perth comes in two kinds. Bouldering is on low walls over thick mats, with no rope and no partner needed. Top rope and lead climbing go higher, with a harness and someone holding the rope. {count} gyms are listed here, and the kind of climbing is the first thing to check.",
+        "For bouldering only, there is The Boulder Hub in Wangara and Portside Boulders in O’Connor, which also has gyms in Osborne Park and Joondalup. Adrenaline Vault in Belmont, Oasis Climbing in Malaga and Urban Jungle in Jandakot have ropes as well as bouldering. Adrenaline Vault also has auto-belays, which let you climb a rope wall alone, and Urban Jungle has speed climbing.",
+        "Adult entry is $20 at Oasis Climbing, $23 at The Boulder Hub, $24 at Urban Jungle and $26 at Adrenaline Vault. Portside Boulders shows its prices in a booking tool. Concession, student and child entry is a few dollars less at each.",
+        "You can hire everything. Shoes are $5 at The Boulder Hub and Urban Jungle, and Oasis Climbing hires shoes, harness and chalk together for $10. Urban Jungle’s adult entry with all the gear is $34.",
+        "For a first few visits, starter packs are better value. The Boulder Hub’s is $50 for three visits with shoes, and Adrenaline Vault’s is $35 for two weeks of climbing with gear. Adrenaline Vault also runs a beginner’s bouldering course. Weekday daytimes are quieter than evenings, though The Boulder Hub opens at 3pm on weekdays."
+      ],
+      "faq": [
+        {
+          "q": "How much does indoor rock climbing cost in Perth?",
+          "a": "Adult entry is $20 to $26: $20 at Oasis Climbing, $23 at The Boulder Hub, $24 at Urban Jungle and $26 at Adrenaline Vault. Allow $5 to $10 more to hire gear. Prices were checked on 30 December 2026."
+        },
+        {
+          "q": "Can I go rock climbing with no experience?",
+          "a": "Yes. Bouldering is the simplest start because there is no rope to learn. The Boulder Hub and Adrenaline Vault sell starter packs, and Adrenaline Vault has a beginner’s bouldering course."
+        },
+        {
+          "q": "What is the difference between bouldering and rock climbing?",
+          "a": "Bouldering is climbing without ropes on low walls above mats; at Portside Boulders the walls are up to 4.5 metres. Top rope and lead climbing use a harness and rope on higher walls, with a partner or an auto-belay."
+        },
+        {
+          "q": "Can I go climbing alone?",
+          "a": "Yes, for bouldering, at any of the five. Adrenaline Vault in Belmont also has auto-belays, so you can climb roped walls without a partner."
+        },
+        {
+          "q": "Do I need to book?",
+          "a": "Adrenaline Vault doesn’t need a booking for a casual climb, and Urban Jungle only asks for one from groups of 12 or more. Check the gym’s own site for the others, and for school holidays."
+        },
+        {
+          "q": "What should I wear indoor climbing?",
+          "a": "Stretchy clothes you can lift your knees in, and socks if you are hiring shoes. Leave rings and loose jewellery at home. Climbing shoes, chalk and harnesses can be hired."
+        },
+        {
+          "q": "Where are the climbing gyms in Perth?",
+          "a": "North of the river: The Boulder Hub in Wangara, Oasis Climbing in Malaga, and Portside Boulders’ Osborne Park and Joondalup gyms. South and east: Adrenaline Vault in Belmont, Portside Boulders in O’Connor and Urban Jungle in Jandakot."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/archery/",
+          "label": "Archery in Perth",
+          "line": "Come-and-try sessions at clubs and an indoor range"
+        },
+        {
+          "path": "/explore/perth/padel/",
+          "label": "Padel in Perth",
+          "line": "Courts to hire and socials to join"
+        }
+      ]
+    },
+    "cat:horse-riding": {
+      "title": "Horse Riding in Perth: {count} Schools & Lessons | Oria Haven",
+      "h1": "Horse riding in Perth",
+      "phrase": "Horse riding",
+      "description": "Compare {count} horse riding schools around Perth: beginner lessons from $80, starting ages, trail rides, weight limits and lessons for riders with disability.",
+      "intro": [
+        "{count} riding schools around Perth are listed here, and most start newcomers with a private lesson in an arena before anything else. That is how they match you to a horse and see what you can do. Expect 30 minutes for a first lesson at most of them, which is plenty if you haven’t ridden.",
+        "Prices vary a lot, so compare like with like. A 30-minute private lesson is $85 at Wanneroo Riding Centre ($80 if you ride regularly) and $165 by bank transfer at Brockman’s Riding School in Oakford, or $150 in cash. Jarrahdale Equestrian Centre charges by the hour: $194 on weekdays and $242.50 at weekends. A one-off lesson at Claremont Therapeutic Riding Centre is $85.",
+        "Learning in a group brings the price down. Wanneroo Riding Centre’s five-week Riding 101 course is $400, a shared 30-minute lesson at Brockman’s is $135 each, and Jarrahdale takes groups of up to four once you have had a private lesson.",
+        "For a ride out of the arena, Wanneroo Riding Centre runs a mini trail ride on Sunday mornings, with time in the arena first. Zia Park Equestrian Centre in Gidgegannup has private trails and a cross country course on its 140 acres. Ask any school how much experience it wants before a trail ride.",
+        "Ask about age and weight limits before you book, because they protect the horses. Brockman’s has a 70 kg limit. Riders can start at three at Zia Park, five at Wanneroo and six at Claremont. Claremont Therapeutic Riding Centre, a charity in Mount Claremont, also teaches riders with disability with trained coaches and volunteers."
+      ],
+      "faq": [
+        {
+          "q": "How much are horse riding lessons in Perth?",
+          "a": "A 30-minute private lesson is $80 to $85 at Wanneroo Riding Centre and $150 to $165 at Brockman’s Riding School. Jarrahdale Equestrian Centre charges $194 an hour on weekdays. A one-off lesson at Claremont Therapeutic Riding Centre is $85. Prices were read on 30 December 2026, and some schools set new ones each January."
+        },
+        {
+          "q": "Can adults learn to ride as complete beginners?",
+          "a": "Yes. Wanneroo Riding Centre, Brockman’s Riding School and Jarrahdale Equestrian Centre all say they teach adults who have never ridden. Jarrahdale starts everyone new with a private lesson."
+        },
+        {
+          "q": "Where can I go on a trail ride near Perth?",
+          "a": "Wanneroo Riding Centre in Mariginiup has a mini trail ride on Sunday mornings that begins in the arena. Zia Park in Gidgegannup has private riding trails on its property; ask about joining a ride there."
+        },
+        {
+          "q": "What age can children start horse riding?",
+          "a": "From three at Zia Park Equestrian Centre, five for private lessons at Wanneroo Riding Centre and six at Claremont Therapeutic Riding Centre."
+        },
+        {
+          "q": "Is there a weight limit for horse riding?",
+          "a": "Often, and it is there for the horse’s sake. Brockman’s Riding School publishes a limit of 70 kg. Others decide by the horses they have, so mention your height and weight when you book."
+        },
+        {
+          "q": "What should I wear for a riding lesson?",
+          "a": "Long pants and enclosed shoes, ideally boots with a small heel. Jarrahdale Equestrian Centre provides helmets; check with the others when you book."
+        },
+        {
+          "q": "Are there riding lessons for people with disability in Perth?",
+          "a": "Yes. Claremont Therapeutic Riding Centre in Mount Claremont is a registered charity whose coaches are trained to work with riders with a wide range of disabilities. Contact the centre about places and costs."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/archery/",
+          "label": "Archery in Perth",
+          "line": "Clubs with come-and-try sessions"
+        }
+      ]
     }
   }
 }

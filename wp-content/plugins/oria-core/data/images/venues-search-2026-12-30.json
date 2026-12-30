@@ -1,0 +1,210 @@
+{
+  "_about": "Each venue's own photos, from its own website, at Dale's request (30 Dec 2026). Stock images, posters, headshots and close-ups of children were left out. Aquanat's site says its photos may not be used, so none were taken. Remove on an owner's request.",
+  "batch": "2026-12-30-search-categories",
+  "listings": [
+    {
+      "key": "the-cooking-professor-mount-hawthorn",
+      "name": "The Cooking Professor",
+      "photos": [
+        {
+          "file": "the-cooking-professor-mount-hawthorn-1.jpg",
+          "alt": "A cooking class at The Cooking Professor in Mount Hawthorn",
+          "src": "https://www.thecookingprofessor.com.au/wp-content/uploads/sites/1554/2019/12/IMG_3912.jpg?w=1000&h=1000&zoom=2",
+          "page": "https://www.thecookingprofessor.com.au/"
+        },
+        {
+          "file": "the-cooking-professor-mount-hawthorn-2.jpg",
+          "alt": "The dining table and kitchen at The Cooking Professor",
+          "src": "https://www.thecookingprofessor.com.au/wp-content/uploads/sites/1554/2022/08/Copy-of-IMG_2559-scaled.jpg?w=414&zoom=2",
+          "page": "https://www.thecookingprofessor.com.au/"
+        },
+        {
+          "file": "the-cooking-professor-mount-hawthorn-3.jpg",
+          "alt": "Rolling pasta at The Cooking Professor",
+          "src": "https://www.thecookingprofessor.com.au/wp-content/uploads/sites/1554/2021/11/Youth-Cooking-Workshop-ages-10-15-Italian-Pasta-Hand-made-image-2-rotated.jpg?w=414&zoom=2",
+          "page": "https://www.thecookingprofessor.com.au/"
+        },
+        {
+          "file": "the-cooking-professor-mount-hawthorn-4.jpg",
+          "alt": "Pans of food ready to share at The Cooking Professor",
+          "src": "https://www.thecookingprofessor.com.au/wp-content/uploads/sites/1554/2019/12/Slide-FH1.jpg?w=1000&h=1000&zoom=2",
+          "page": "https://www.thecookingprofessor.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "the-little-italian-school-tuart-hill",
+      "name": "The Little Italian School",
+      "photos": [
+        {
+          "file": "the-little-italian-school-tuart-hill-1.jpg",
+          "alt": "A tray of handmade ravioli at The Little Italian School",
+          "src": "https://images.squarespace-cdn.com/content/v1/5cd3809294d71ad4b4e4ec2b/77b9e3d3-4b56-40d0-9f9c-e808c4640557/Screenshot+2024-07-22+at+12.36.56%E2%80%AFPM.png?format=1500w",
+          "page": "https://www.thelittleitalianschool.com.au/classes"
+        }
+      ]
+    },
+    {
+      "key": "hot-things-bbq-school-balcatta",
+      "name": "Hot Things BBQ School",
+      "photos": [
+        {
+          "file": "hot-things-bbq-school-balcatta-1.jpg",
+          "alt": "Slicing beef at Hot Things BBQ School",
+          "src": "https://d2j6dbq0eux0bg.cloudfront.net/images/37029097/products/869986255/5591100733.jpg",
+          "page": "https://hotthingsbbqschool.com/"
+        },
+        {
+          "file": "hot-things-bbq-school-balcatta-2.jpg",
+          "alt": "Smash burgers on the grill at Hot Things BBQ School",
+          "src": "https://d2j6dbq0eux0bg.cloudfront.net/images/37029097/products/869986255/3199884509.jpg",
+          "page": "https://hotthingsbbqschool.com/"
+        },
+        {
+          "file": "hot-things-bbq-school-balcatta-3.jpg",
+          "alt": "Chicken wings on a charcoal grill at Hot Things BBQ School",
+          "src": "https://d2j6dbq0eux0bg.cloudfront.net/images/37029097/products/869984010/5117390100.webp",
+          "page": "https://hotthingsbbqschool.com/"
+        }
+      ]
+    },
+    {
+      "key": "perth-bbq-school-maylands",
+      "name": "Perth BBQ School",
+      "photos": [
+        {
+          "file": "perth-bbq-school-maylands-1.jpg",
+          "alt": "The meat platter served at Perth BBQ School",
+          "src": "https://perthbbqschool.com/wp-content/uploads/2024/10/PXL_20240602_072250036.jpg",
+          "page": "https://perthbbqschool.com/"
+        }
+      ]
+    },
+    {
+      "key": "urban-provider-leederville",
+      "name": "Urban Provider Cooking School",
+      "photos": [
+        {
+          "file": "urban-provider-leederville-1.jpg",
+          "alt": "A table of dishes by Urban Provider Cooking School",
+          "src": "https://urbanprovider.com.au/wp-content/uploads/2020/05/Arabic-Mezze-Spread-800x600-1.jpeg",
+          "page": "https://urbanprovider.com.au/"
+        },
+        {
+          "file": "urban-provider-leederville-2.jpg",
+          "alt": "A baked tart by Urban Provider Cooking School",
+          "src": "https://urbanprovider.com.au/wp-content/uploads/2020/05/Nico_Arabic_Mezze-197_sml.jpg",
+          "page": "https://urbanprovider.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "yokine-archery-club",
+      "name": "Yokine Archery Club",
+      "photos": [
+        {
+          "file": "yokine-archery-club-1.jpg",
+          "alt": "The range at Yokine Archery Club",
+          "src": "https://static.wixstatic.com/media/724a57_9463fb5cfc334749a425d54a58f81afaf000.jpg/v1/fit/w_1600,h_1200,q_85/a.jpg",
+          "page": "https://www.yokinearcheryclub.org/"
+        }
+      ]
+    },
+    {
+      "key": "bowmen-of-melville-leeming",
+      "name": "Bowmen of Melville",
+      "photos": [
+        {
+          "file": "bowmen-of-melville-leeming-1.jpg",
+          "alt": "Archers on the shooting line at Bowmen of Melville",
+          "src": "https://bom.org.au/wp-content/uploads/2025/03/home_pic_background_19.jpg",
+          "page": "https://bom.org.au/come-n-try/"
+        },
+        {
+          "file": "bowmen-of-melville-leeming-2.jpg",
+          "alt": "Walking back from the targets at Bowmen of Melville",
+          "src": "https://bom.org.au/wp-content/uploads/2025/03/home_pic_background_14-1.jpg",
+          "page": "https://bom.org.au/contact/"
+        },
+        {
+          "file": "bowmen-of-melville-leeming-3.jpg",
+          "alt": "Two archers talking at Bowmen of Melville",
+          "src": "https://bom.org.au/wp-content/uploads/2025/01/IMG_1436.jpg",
+          "page": "https://bom.org.au/"
+        },
+        {
+          "file": "bowmen-of-melville-leeming-4.jpg",
+          "alt": "Traditional archers at Bowmen of Melville",
+          "src": "https://bom.org.au/wp-content/uploads/2025/03/home_pic_background_17.jpg",
+          "page": "https://bom.org.au/contact/"
+        }
+      ]
+    },
+    {
+      "key": "indoor-archery-wa-forrestdale",
+      "name": "Indoor Archery WA",
+      "photos": [
+        {
+          "file": "indoor-archery-wa-forrestdale-1.jpg",
+          "alt": "The shop at Indoor Archery WA in Forrestdale",
+          "src": "https://cdn.revolutionise.com.au/gallery/ox8akrmmg0eigahz.jpg",
+          "page": "https://www.indoorarcherywa.com.au/"
+        },
+        {
+          "file": "indoor-archery-wa-forrestdale-2.jpg",
+          "alt": "An arrow in the target at Indoor Archery WA",
+          "src": "https://cdn.revolutionise.com.au/gallery/dylfvbqdyxm2e9cx.jpg",
+          "page": "https://www.indoorarcherywa.com.au/"
+        }
+      ]
+    },
+    {
+      "key": "kalamunda-governor-stirling-archers-maida-vale",
+      "name": "Kalamunda Governor Stirling Archers",
+      "photos": [
+        {
+          "file": "kalamunda-governor-stirling-archers-maida-vale-1.jpg",
+          "alt": "Archers on the shooting line at the Maida Vale range",
+          "src": "https://www.kgsa.org.au/uploads/1/2/4/5/12450654/background-images/1025179392.jpg",
+          "page": "https://www.kgsa.org.au/"
+        }
+      ]
+    },
+    {
+      "key": "state-swim-joondalup",
+      "name": "State Swim Joondalup",
+      "photos": [
+        {
+          "file": "state-swim-joondalup-1.jpg",
+          "alt": "The 25-metre pool at State Swim",
+          "src": "https://www.stateswim.com.au/wp-content/uploads/2023/09/joondalup-banner-min.png",
+          "page": "https://www.stateswim.com.au/our-swim-schools/joondalup/"
+        }
+      ]
+    },
+    {
+      "key": "waterwise-swim-school-canning-vale",
+      "name": "Waterwise Swim School Canning Vale",
+      "photos": [
+        {
+          "file": "waterwise-swim-school-canning-vale-1.jpg",
+          "alt": "A swimmer at Waterwise Swim School",
+          "src": "https://waterwiseperth.com/wp-content/uploads/2024/01/Kids-freestyle.jpeg",
+          "page": "https://waterwiseperth.com/"
+        }
+      ]
+    },
+    {
+      "key": "swim-mechanix-success",
+      "name": "Swim Mechanix Success",
+      "photos": [
+        {
+          "file": "swim-mechanix-success-1.jpg",
+          "alt": "The indoor pool at Swim Mechanix",
+          "src": "https://static.wixstatic.com/media/7eeeb8_95e71ff41d7f43f2a4c20d801d4f7345~mv2.jpg/v1/fit/w_1600,h_1200,q_85/a.jpg",
+          "page": "https://www.swimmechanix.com.au/success"
+        }
+      ]
+    }
+  ]
+}

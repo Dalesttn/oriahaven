@@ -1,0 +1,1530 @@
+{
+ "batch": "2026-12-30-search-categories",
+ "_note": "Three categories picked on search volume, five venues each. Facts read from each venue's own website on 30 December 2026; every excerpt is verbatim. Blurbs are our own words.",
+ "candidates": [
+  {
+   "key": "the-cooking-professor-mount-hawthorn",
+   "category": "cooking",
+   "status": "candidate",
+   "name": "The Cooking Professor",
+   "kind": "place",
+   "website": "https://www.thecookingprofessor.com.au/",
+   "source_urls": [
+    "https://www.thecookingprofessor.com.au/",
+    "https://www.thecookingprofessor.com.au/contact-us/",
+    "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/",
+    "https://www.thecookingprofessor.com.au/kids-cooking-classes/"
+   ],
+   "suburb": "Mount Hawthorn",
+   "region": "central",
+   "meeting_point": "",
+   "address": "267 Scarborough Beach Rd, Mount Hawthorn WA 6016",
+   "meeting_varies": false,
+   "blurb": "A cooking school where a class of 14 splits into small teams, cooks five or six dishes and sits down to eat them together. The calendar moves from ramen and Thai street food to paella, gnocchi and Moroccan dishes, with separate classes for children and for a parent and child.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/"
+   },
+   "cost": "paid",
+   "price_note": "Hands-on evening classes $160 a person; kids’ classes $95; parent and child classes $90 a person, booked as a pair",
+   "price_from": 90,
+   "schedule": "Hands-on classes 6pm to 8:30pm on listed dates; kids’ classes 10am to 12pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Class format",
+     "value": "Hands-on, in teams of two or three, then a shared meal"
+    },
+    {
+     "label": "Cuisines",
+     "value": "Japanese, Thai, Korean, Spanish, Moroccan, Greek and Turkish, Italian and more"
+    },
+    {
+     "label": "Group size",
+     "value": "14 in a class, 18 in a workshop"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "info@thecookingprofessor.com.au",
+    "phone": "0411 274 712"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.thecookingprofessor.com.au/",
+     "excerpt": "The Cooking Professor"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.thecookingprofessor.com.au/",
+     "excerpt": "professional Cooking Classes and Cooking Workshops for adults, kids"
+    },
+    {
+     "field": "location",
+     "url": "https://www.thecookingprofessor.com.au/contact-us/",
+     "excerpt": "267 Scarborough Beach R"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/",
+     "excerpt": "6pm-8:30pm | A$160pp"
+    },
+    {
+     "field": "price",
+     "url": "https://www.thecookingprofessor.com.au/kids-cooking-classes/",
+     "excerpt": "A$90 per person"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/",
+     "excerpt": "6pm-8:30pm"
+    },
+    {
+     "field": "join",
+     "url": "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/",
+     "excerpt": "Book Now"
+    },
+    {
+     "field": "detail:Class format",
+     "url": "https://www.thecookingprofessor.com.au/",
+     "excerpt": "cooking together as a ‘team effort’ a complete meal of 5-6 dishes"
+    },
+    {
+     "field": "detail:Cuisines",
+     "url": "https://www.thecookingprofessor.com.au/hands-on-cooking-classes/",
+     "excerpt": "Japanese Ramen Soup Cooking Class"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://www.thecookingprofessor.com.au/",
+     "excerpt": "you join a small team of 14 people"
+    }
+   ]
+  },
+  {
+   "key": "the-little-italian-school-tuart-hill",
+   "category": "cooking",
+   "status": "candidate",
+   "name": "The Little Italian School",
+   "kind": "place",
+   "website": "https://www.thelittleitalianschool.com.au/",
+   "source_urls": [
+    "https://www.thelittleitalianschool.com.au/",
+    "https://www.thelittleitalianschool.com.au/classes",
+    "https://www.thelittleitalianschool.com.au/contact"
+   ],
+   "suburb": "Tuart Hill",
+   "region": "north",
+   "meeting_point": "",
+   "address": "Tuart Hill WA 6060",
+   "meeting_varies": false,
+   "blurb": "Pasta classes in a farmhouse-style kitchen, run by a mother and daughter who also teach Italian. Each class sticks to one dish, such as spinach and ricotta ravioli or tagliatelle, so you are more likely to make it again at home. You start with an aperitivo and take home what you make.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.thelittleitalianschool.com.au/classes"
+   },
+   "cost": "paid",
+   "price_note": "Pasta and pizza classes $135 a person including GST",
+   "price_from": 135,
+   "schedule": "Saturday mornings or Friday evenings, about 2 hours",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Class format",
+     "value": "Hands-on, one dish a class, about 2 hours"
+    },
+    {
+     "label": "Cuisines",
+     "value": "Italian: ravioli, ricotta gnocchi, tagliatelle, pizza"
+    },
+    {
+     "label": "Group size",
+     "value": "Private pasta parties for 4 to 10"
+    }
+   ],
+   "flags": [
+    "Footer gives 230 Main Street, Osborne Park; contact page says Tuart Hill. Street address left off."
+   ],
+   "contact": {
+    "email": "ciao@thelittleitalianschool.com.au",
+    "phone": "0403 777 715"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.thelittleitalianschool.com.au/",
+     "excerpt": "The Little Italian School"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "Small Group Pasta Classes"
+    },
+    {
+     "field": "location",
+     "url": "https://www.thelittleitalianschool.com.au/contact",
+     "excerpt": "Situated in Tuart Hill"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "Pasta/pizza classes cost $135pp"
+    },
+    {
+     "field": "price",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "$135pp"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "Classes are held on either Saturday mornings or Friday evenings"
+    },
+    {
+     "field": "join",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "To book all you have to do is send us an email"
+    },
+    {
+     "field": "detail:Class format",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "are hands on & run for approximately 2 hours"
+    },
+    {
+     "field": "detail:Cuisines",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "Ravioli con Spinaci e Ricotta"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://www.thelittleitalianschool.com.au/classes",
+     "excerpt": "Minimum 4 guests. Maximum 10 guests"
+    }
+   ]
+  },
+  {
+   "key": "hot-things-bbq-school-balcatta",
+   "category": "cooking",
+   "status": "candidate",
+   "name": "Hot Things BBQ School",
+   "kind": "place",
+   "website": "https://hotthingsbbqschool.com/",
+   "source_urls": [
+    "https://hotthingsbbqschool.com/",
+    "https://hotthingsbbqschool.com/Classes"
+   ],
+   "suburb": "Balcatta",
+   "region": "north",
+   "meeting_point": "",
+   "address": "13/30 Erindale Road, Balcatta WA 6021",
+   "meeting_varies": false,
+   "blurb": "Saturday barbecue classes attached to the Hot Things store in Balcatta. Just Good BBQ covers the basics on charcoal, gas and pellet grills; Low n Slow is about smoking larger cuts. Expect to watch, ask questions and eat a lot, then go home with recipes and a goodie bag.",
+   "join": {
+    "method": "booking",
+    "url": "https://hotthingsbbqschool.com/"
+   },
+   "cost": "paid",
+   "price_note": "Most classes $179 a person; Low n Slow $249",
+   "price_from": 179,
+   "schedule": "Saturdays from 12pm, about 4 hours",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Class format",
+     "value": "Demonstrations with plenty of tasting"
+    },
+    {
+     "label": "Cuisines",
+     "value": "Barbecue on charcoal, gas and pellet grills; smoking"
+    },
+    {
+     "label": "Group size",
+     "value": "Small classes; private groups by arrangement"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "bbqschool@hotthings.com.au",
+    "phone": "(08) 9240 7189"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://hotthingsbbqschool.com/",
+     "excerpt": "Hot Things BBQ School"
+    },
+    {
+     "field": "activity",
+     "url": "https://hotthingsbbqschool.com/Classes",
+     "excerpt": "Learn real barbecue with the pitmasters at Hot Things BBQ School in Balcatta"
+    },
+    {
+     "field": "location",
+     "url": "https://hotthingsbbqschool.com/",
+     "excerpt": "13/30 Erindale Road, Balcatta"
+    },
+    {
+     "field": "cost",
+     "url": "https://hotthingsbbqschool.com/",
+     "excerpt": "$179.00 Just Good BBQ"
+    },
+    {
+     "field": "price",
+     "url": "https://hotthingsbbqschool.com/",
+     "excerpt": "$249.00 Low n Slow"
+    },
+    {
+     "field": "schedule",
+     "url": "https://hotthingsbbqschool.com/Classes",
+     "excerpt": "Classes Scheduled for Saturday"
+    },
+    {
+     "field": "beginner",
+     "url": "https://hotthingsbbqschool.com/Classes",
+     "excerpt": "Whether you're new to barbecue"
+    },
+    {
+     "field": "join",
+     "url": "https://hotthingsbbqschool.com/",
+     "excerpt": "Class Selection"
+    },
+    {
+     "field": "detail:Class format",
+     "url": "https://hotthingsbbqschool.com/Classes",
+     "excerpt": "You'll experience straightforward demonstrations"
+    },
+    {
+     "field": "detail:Cuisines",
+     "url": "https://hotthingsbbqschool.com/Classes",
+     "excerpt": "essential barbecue techniques for charcoal, gas, and pellet grills"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://hotthingsbbqschool.com/Classes",
+     "excerpt": "Small Classes"
+    }
+   ]
+  },
+  {
+   "key": "perth-bbq-school-maylands",
+   "category": "cooking",
+   "status": "candidate",
+   "name": "Perth BBQ School",
+   "kind": "place",
+   "website": "https://perthbbqschool.com/",
+   "source_urls": [
+    "https://perthbbqschool.com/",
+    "https://perthbbqschool.com/charcoal-barbecue-fundamentals/"
+   ],
+   "suburb": "Maylands",
+   "region": "central",
+   "meeting_point": "",
+   "address": "195 Guildford Road, Maylands WA 6051",
+   "meeting_varies": false,
+   "blurb": "A six-hour introduction to charcoal and smoking, taught mainly on kettle barbecues and bullet smokers so you can repeat it at home. Dishes include burgers, pulled pork, beef short ribs and smoked chicken. New dates open at 9am on the 1st of each month, two months ahead, and can sell out.",
+   "join": {
+    "method": "booking",
+    "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/"
+   },
+   "cost": "paid",
+   "price_note": "Charcoal & Smoking Fundamentals $185 a person, lunch and a meat platter included",
+   "price_from": 185,
+   "schedule": "11am to 5pm, Friday, Saturday and Sunday",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Class format",
+     "value": "Full-day class on grilling, smoking, reverse searing and brining"
+    },
+    {
+     "label": "Cuisines",
+     "value": "Barbecue: burgers, pulled pork, short ribs, smoked chicken"
+    },
+    {
+     "label": "Group size",
+     "value": "Small class; corporate groups by arrangement"
+    }
+   ],
+   "flags": [
+    "No public phone or email; contact form only"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://perthbbqschool.com/",
+     "excerpt": "Perth BBQ School"
+    },
+    {
+     "field": "activity",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "introduce people to the world of smoked meats, charcoal and wood fuelled barbecue"
+    },
+    {
+     "field": "location",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "195 Guildford Road, Maylands"
+    },
+    {
+     "field": "cost",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "$185"
+    },
+    {
+     "field": "price",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "$185"
+    },
+    {
+     "field": "schedule",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "Time: 11am – 5pm, Friday, Saturday & Sunday"
+    },
+    {
+     "field": "beginner",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "Whether you’re just starting out"
+    },
+    {
+     "field": "join",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "Bookings are available via the calendar below"
+    },
+    {
+     "field": "detail:Class format",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "Techniques we cover include grilling, smoking, reverse searing, brining and more"
+    },
+    {
+     "field": "detail:Cuisines",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "Dishes include the ultimate burger, pulled pork, beef short ribs, smoked chicken breast and more"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://perthbbqschool.com/charcoal-barbecue-fundamentals/",
+     "excerpt": "intimate class size"
+    }
+   ]
+  },
+  {
+   "key": "urban-provider-leederville",
+   "category": "cooking",
+   "status": "candidate",
+   "name": "Urban Provider Cooking School",
+   "kind": "place",
+   "website": "https://urbanprovider.com.au/",
+   "source_urls": [
+    "https://urbanprovider.com.au/contact/",
+    "https://urbanprovider.com.au/cooking-classes/",
+    "https://urbanprovider.com.au/upcoming-classes/"
+   ],
+   "suburb": "Leederville",
+   "region": "central",
+   "meeting_point": "",
+   "address": "267 Vincent Street, Leederville WA 6007",
+   "meeting_varies": false,
+   "blurb": "Evening classes with Nico Moretti in a Leederville kitchen that looks onto a Balinese-style garden. Four or five dishes are cooked in front of you and then served as a full meal. Pasta night is hands-on if you want it to be, and many recipes come with Thermomix methods.",
+   "join": {
+    "method": "booking",
+    "url": "https://urbanprovider.com.au/upcoming-classes/"
+   },
+   "cost": "paid",
+   "price_note": "Scheduled classes $160 a person",
+   "price_from": 160,
+   "schedule": "Listed dates, mostly 7pm to 9:30pm; seven classes from February to April 2027",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Class format",
+     "value": "Mostly demonstration with a full meal; pasta night is hands-on"
+    },
+    {
+     "label": "Cuisines",
+     "value": "Greek, Thai, barbecue, pasta, street food and baking"
+    },
+    {
+     "label": "Group size",
+     "value": "Private and corporate groups by arrangement"
+    }
+   ],
+   "flags": [
+    "Limited schedule: seven dates February to April 2027"
+   ],
+   "contact": {
+    "email": "urbanprovider@icloud.com",
+    "phone": "0424 564 106"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://urbanprovider.com.au/contact/",
+     "excerpt": "Urban Provider"
+    },
+    {
+     "field": "activity",
+     "url": "https://urbanprovider.com.au/cooking-classes/",
+     "excerpt": "Our cooking classes are held in Perth’s most unique cooking school kitchen"
+    },
+    {
+     "field": "location",
+     "url": "https://urbanprovider.com.au/contact/",
+     "excerpt": "267 Vincent Street**, Leederville, Western Australia 6007"
+    },
+    {
+     "field": "cost",
+     "url": "https://urbanprovider.com.au/upcoming-classes/",
+     "excerpt": "$160 per person"
+    },
+    {
+     "field": "price",
+     "url": "https://urbanprovider.com.au/upcoming-classes/",
+     "excerpt": "$160 pp Greek Meze Passion"
+    },
+    {
+     "field": "schedule",
+     "url": "https://urbanprovider.com.au/upcoming-classes/",
+     "excerpt": "GREEK MEZE PASSION – 7pm to 9:30pm"
+    },
+    {
+     "field": "beginner",
+     "url": "https://urbanprovider.com.au/cooking-classes/",
+     "excerpt": "from Beginner Cooks to Advanced Cooks"
+    },
+    {
+     "field": "join",
+     "url": "https://urbanprovider.com.au/upcoming-classes/",
+     "excerpt": "where you may book directly online"
+    },
+    {
+     "field": "detail:Class format",
+     "url": "https://urbanprovider.com.au/cooking-classes/",
+     "excerpt": "a complete meal of the 4 to 5 different dishes presented during the class then served"
+    },
+    {
+     "field": "detail:Cuisines",
+     "url": "https://urbanprovider.com.au/upcoming-classes/",
+     "excerpt": "PASTA MAKING PASSION (Hands-On)"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://urbanprovider.com.au/upcoming-classes/",
+     "excerpt": "Private Group or Corporate Events"
+    }
+   ]
+  },
+  {
+   "key": "sunset-coast-archers-wembley",
+   "category": "archery",
+   "status": "candidate",
+   "name": "Sunset Coast Archers",
+   "kind": "place",
+   "website": "https://www.sunsetcoastarchers.com/",
+   "source_urls": [
+    "https://www.sunsetcoastarchers.com/",
+    "https://www.sunsetcoastarchers.com/beginners-courses",
+    "https://www.sunsetcoastarchers.com/contact"
+   ],
+   "suburb": "Wembley",
+   "region": "west",
+   "meeting_point": "",
+   "address": "Lake Monger Reserve, 144 Gregory Street, Wembley WA 6014",
+   "meeting_varies": false,
+   "blurb": "An archery club on the grass beside Lake Monger, shooting on Sunday mornings all year with a break at Christmas. Newcomers can book a single come-and-try session or go straight into a four-week beginner course. You learn on a recurve bow and the club supplies all the gear.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.sunsetcoastarchers.com/beginners-courses"
+   },
+   "cost": "paid",
+   "price_note": "Come-and-try session $30; four-week beginner course $150; family discounts on request",
+   "price_from": 30,
+   "schedule": "Sundays, 8am to 11am",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ways to start",
+     "value": "Single come-and-try session or a four-week course"
+    },
+    {
+     "label": "Minimum age",
+     "value": "11 years"
+    },
+    {
+     "label": "Equipment",
+     "value": "All supplied; you learn on a recurve bow"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "SunsetCoastArchers@gmail.com",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.sunsetcoastarchers.com/",
+     "excerpt": "Sunset Coast Archers"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "Sunset Coast Archers offer Come and Try sessions"
+    },
+    {
+     "field": "location",
+     "url": "https://www.sunsetcoastarchers.com/contact",
+     "excerpt": "144 Gregory Street Wembley"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "Cost is $30 for a single session or $150 for a Beginner course"
+    },
+    {
+     "field": "price",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "$30 for a single session"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.sunsetcoastarchers.com/",
+     "excerpt": "shoot from 8.00am - 11am* every Sunday"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "Single sessions are ideal for people who wish to experience"
+    },
+    {
+     "field": "join",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "Click for Come and Try form"
+    },
+    {
+     "field": "detail:Ways to start",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "as a block of 4 consecutive weeks"
+    },
+    {
+     "field": "detail:Minimum age",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "Minimum age is 11"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://www.sunsetcoastarchers.com/beginners-courses",
+     "excerpt": "All equipment is provided by the club"
+    }
+   ]
+  },
+  {
+   "key": "yokine-archery-club",
+   "category": "archery",
+   "status": "candidate",
+   "name": "Yokine Archery Club",
+   "kind": "place",
+   "website": "https://www.yokinearcheryclub.org/",
+   "source_urls": [
+    "https://www.yokinearcheryclub.org/",
+    "https://www.yokinearcheryclub.org/courses"
+   ],
+   "suburb": "Yokine",
+   "region": "north",
+   "meeting_point": "",
+   "address": "Yokine Primary School, Woodrow Ave, Yokine WA 6060",
+   "meeting_varies": false,
+   "blurb": "A mostly recurve target club in the grounds of Yokine Primary School. Start with a two-hour Sunday come-and-try, or take the five-week Saturday course, which you need before joining. Accredited coaches run the courses and an advanced course follows on from the first.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.yokinearcheryclub.org/courses"
+   },
+   "cost": "paid",
+   "price_note": "Come-and-try $25; five-week beginner course $150; five-week advanced course $150",
+   "price_from": 25,
+   "schedule": "Saturday and Sunday 9am to 12pm; Tuesday and Thursday 4pm to 6pm (check with the club first)",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ways to start",
+     "value": "Two-hour Sunday come-and-try or a five-week Saturday course"
+    },
+    {
+     "label": "Minimum age",
+     "value": "10 years"
+    },
+    {
+     "label": "Equipment",
+     "value": "All supplied by the club"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "yokinearcheryclub@gmail.com",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.yokinearcheryclub.org/",
+     "excerpt": "Yokine Archery Club"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.yokinearcheryclub.org/",
+     "excerpt": "We are predominantly a recurve target archery club"
+    },
+    {
+     "field": "location",
+     "url": "https://www.yokinearcheryclub.org/",
+     "excerpt": "located on the grounds of Yokine Primary School"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "$25 per person"
+    },
+    {
+     "field": "price",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "$150 for 5 consecutive weeks"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.yokinearcheryclub.org/",
+     "excerpt": "Saturday: 9AM - 12PM"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "Our club provides pathways for newcomers"
+    },
+    {
+     "field": "join",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "BOOK NOW"
+    },
+    {
+     "field": "detail:Ways to start",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "A 2-hour shooting session (Sunday from 9-11am)"
+    },
+    {
+     "field": "detail:Minimum age",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "Minimum age is 10"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://www.yokinearcheryclub.org/courses",
+     "excerpt": "the club supplies all necessary equipment"
+    }
+   ]
+  },
+  {
+   "key": "bowmen-of-melville-leeming",
+   "category": "archery",
+   "status": "candidate",
+   "name": "Bowmen of Melville",
+   "kind": "place",
+   "website": "https://bom.org.au/",
+   "source_urls": [
+    "https://bom.org.au/",
+    "https://bom.org.au/contact/",
+    "https://bom.org.au/come-n-try/"
+   ],
+   "suburb": "Leeming",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "51 Beasley Rd, Leeming WA 6149",
+   "meeting_varies": false,
+   "blurb": "One of Perth’s older archery clubs, set up in 1965, with target and field shooting for traditional, recurve and compound bows. Come ’n’ Try runs most Saturday mornings: no booking, first come first served, up to 30 people. Members with their own gear can use the range at any hour.",
+   "join": {
+    "method": "booking",
+    "url": "https://bom.org.au/come-n-try/"
+   },
+   "cost": "paid",
+   "price_note": "Come ’n’ Try $25 a person, with equipment, insurance and coaching",
+   "price_from": 25,
+   "schedule": "Come ’n’ Try most Saturdays: register from 9am, shoot 9:30am to 11am",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ways to start",
+     "value": "Turn up on a Saturday morning; places go to the first 30"
+    },
+    {
+     "label": "Minimum age",
+     "value": "10 years; ages 10 to 12 need a guardian there"
+    },
+    {
+     "label": "Equipment",
+     "value": "Included for Come ’n’ Try; members bring their own"
+    }
+   ],
+   "flags": [
+    "Come n Try closed from 12 December, reopens 19 January 2027"
+   ],
+   "contact": {
+    "email": "secretary@bom.org.au",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://bom.org.au/",
+     "excerpt": "Bowmen of Melville"
+    },
+    {
+     "field": "activity",
+     "url": "https://bom.org.au/",
+     "excerpt": "We run Come and Try sessions most Saturday mornings"
+    },
+    {
+     "field": "location",
+     "url": "https://bom.org.au/contact/",
+     "excerpt": "51 Beasley Rd, Leeming WA 6149"
+    },
+    {
+     "field": "cost",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "It costs $25 per archer"
+    },
+    {
+     "field": "price",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "$25 per archer"
+    },
+    {
+     "field": "schedule",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "Registration starts at 9am and shooting is between 9:30 and 11am"
+    },
+    {
+     "field": "beginner",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "with all range of knowledge of the sport"
+    },
+    {
+     "field": "join",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "first come first serve"
+    },
+    {
+     "field": "detail:Ways to start",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "sessions run most Saturday mornings"
+    },
+    {
+     "field": "detail:Minimum age",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "We can assist anyone age 10 and up"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://bom.org.au/come-n-try/",
+     "excerpt": "This covers equipment, insurances and coaching"
+    }
+   ]
+  },
+  {
+   "key": "indoor-archery-wa-forrestdale",
+   "category": "archery",
+   "status": "candidate",
+   "name": "Indoor Archery WA",
+   "kind": "place",
+   "website": "https://www.indoorarcherywa.com.au/",
+   "source_urls": [
+    "https://www.indoorarcherywa.com.au/",
+    "https://www.indoorarcherywa.com.au/contact",
+    "https://www.indoorarcherywa.com.au/come-and-try"
+   ],
+   "suburb": "Forrestdale",
+   "region": "southeast",
+   "meeting_point": "",
+   "address": "12 Alex Wood Dr, Forrestdale WA 6112",
+   "meeting_varies": false,
+   "blurb": "An air-conditioned indoor range in Forrestdale, so heat and rain don’t matter. Two-hour come-and-try sessions run every day and must be booked. Archers with their own gear can drop in during staffed hours, and the range also has a shop, a workshop and a league.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.indoorarcherywa.com.au/come-and-try"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Come-and-try daily in two-hour sessions: from 10am Monday, Friday and Saturday, from 12pm other days, last session 4pm to 6pm",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ways to start",
+     "value": "Two-hour come-and-try session, booked ahead"
+    },
+    {
+     "label": "Equipment",
+     "value": "Range gear for come-and-try; your own welcome"
+    }
+   ],
+   "flags": [
+    "No price in readable text",
+    "Monday to Thursday morning sessions vary with school holidays"
+   ],
+   "contact": {
+    "email": "info@indoorarcherywa.com.au",
+    "phone": "0447 741 974"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.indoorarcherywa.com.au/",
+     "excerpt": "Indoor Archery WA"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.indoorarcherywa.com.au/",
+     "excerpt": "INDOOR ARCHERY RANGE & EQUIPMENT SALES"
+    },
+    {
+     "field": "location",
+     "url": "https://www.indoorarcherywa.com.au/contact",
+     "excerpt": "12 Alex Wood Dr, Forrestdale WA 6112"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.indoorarcherywa.com.au/come-and-try",
+     "excerpt": "Saturday 10AM - 12PM, 12 - 2PM, 2 - 4PM, 4 - 6PM"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.indoorarcherywa.com.au/",
+     "excerpt": "If you are new to the sport or using our archery equipment please refer to the"
+    },
+    {
+     "field": "join",
+     "url": "https://www.indoorarcherywa.com.au/come-and-try",
+     "excerpt": "You can book by contacting us"
+    },
+    {
+     "field": "detail:Ways to start",
+     "url": "https://www.indoorarcherywa.com.au/come-and-try",
+     "excerpt": "COME & TRY SESSION TIMES"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://www.indoorarcherywa.com.au/",
+     "excerpt": "Archers with their own equipment can pop by anytime during staffed hours"
+    }
+   ]
+  },
+  {
+   "key": "kalamunda-governor-stirling-archers-maida-vale",
+   "category": "archery",
+   "status": "candidate",
+   "name": "Kalamunda Governor Stirling Archers",
+   "kind": "place",
+   "website": "https://www.kgsa.org.au/",
+   "source_urls": [
+    "https://www.kgsa.org.au/",
+    "https://www.kgsa.org.au/coaching-and-lessons.html"
+   ],
+   "suburb": "Maida Vale",
+   "region": "hills",
+   "meeting_point": "",
+   "address": "Maida Vale WA 6057",
+   "meeting_varies": false,
+   "blurb": "A foothills club, known as KGSA, with a range in quiet bushland at Maida Vale. Beginners come along on Saturday mornings and members shoot in the afternoon. New members get a five-week beginner course at no extra charge, starting with each school term, then weekly group lessons.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.kgsa.org.au/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Saturday mornings; beginner course on the first five Saturdays of each school term",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ways to start",
+     "value": "Saturday come-and-try, or a five-week course free with membership"
+    },
+    {
+     "label": "Equipment",
+     "value": "Provided for the beginner course"
+    }
+   ],
+   "flags": [
+    "Come N Try returns 6 February 2027",
+    "Times-and-fees page is closed to automated readers by robots.txt: not used",
+    "No street address, phone or readable email on the site"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.kgsa.org.au/",
+     "excerpt": "Kalamunda Governor Stirling Archers"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.kgsa.org.au/",
+     "excerpt": "Saturday morning beginners sessions"
+    },
+    {
+     "field": "location",
+     "url": "https://www.kgsa.org.au/",
+     "excerpt": "based in the beautiful foothills of Maida Vale, Perth"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.kgsa.org.au/coaching-and-lessons.html",
+     "excerpt": "Runs the first 5 Saturdays of each school term"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.kgsa.org.au/coaching-and-lessons.html",
+     "excerpt": "the perfect way to get started"
+    },
+    {
+     "field": "join",
+     "url": "https://www.kgsa.org.au/",
+     "excerpt": "Bookings are available 10 days before each session"
+    },
+    {
+     "field": "detail:Ways to start",
+     "url": "https://www.kgsa.org.au/coaching-and-lessons.html",
+     "excerpt": "Over 5 Saturday mornings"
+    },
+    {
+     "field": "detail:Equipment",
+     "url": "https://www.kgsa.org.au/coaching-and-lessons.html",
+     "excerpt": "Equipment provided"
+    }
+   ]
+  },
+  {
+   "key": "uwa-aquatic-centre-crawley",
+   "category": "swimming",
+   "status": "candidate",
+   "name": "UWA Aquatic Centre",
+   "kind": "place",
+   "website": "https://www.uwa.edu.au/sport/swim/uwa-aquatic-centre",
+   "source_urls": [
+    "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+    "https://www.uwa.edu.au/sport/swim/uwa-aquatic-centre"
+   ],
+   "suburb": "Crawley",
+   "region": "west",
+   "meeting_point": "",
+   "address": "Entrance 4, Parkway, Crawley WA 6009",
+   "meeting_varies": false,
+   "blurb": "Adult lessons at the university pools in Crawley, split into beginner, intermediate and advanced. Classes are capped at five and you can start at any time in the term, for a minimum of four lessons. There is also a five-week water awareness course for people with little swimming experience.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults"
+   },
+   "cost": "paid",
+   "price_note": "Group lessons $25 for 30 minutes, minimum four; private lessons $65 for 30 minutes",
+   "price_from": 25,
+   "schedule": "Beginner classes: Monday to Thursday evenings, Tuesday and Thursday 10am",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Adult lessons",
+     "value": "Beginner, intermediate, advanced and private"
+    },
+    {
+     "label": "Class size",
+     "value": "Up to 5"
+    },
+    {
+     "label": "Pool",
+     "value": "Two heated 25-metre pools"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "",
+    "phone": "(08) 6488 2277"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "UWA Aquatic Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "provides specialised adult lessons and private swimming lessons for all abilities"
+    },
+    {
+     "field": "location",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "UWA Aquatic Centre Entrance 4 Parkway Crawley"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "$25 per lesson"
+    },
+    {
+     "field": "price",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "$65 per 30-minute lesson"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "Tuesday 10:00 am and 6:15 pm"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "Beginner lessons are suitable for anyone new to swimming"
+    },
+    {
+     "field": "join",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "Registrations open 4 weeks before the start of each term"
+    },
+    {
+     "field": "detail:Adult lessons",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "Beginner, Intermediate, Advanced, and Private lesson options"
+    },
+    {
+     "field": "detail:Class size",
+     "url": "https://www.uwa.edu.au/sport/swim/lessons-for-adults",
+     "excerpt": "with a maximum of 5 participants per class"
+    },
+    {
+     "field": "detail:Pool",
+     "url": "https://www.uwa.edu.au/sport/swim/uwa-aquatic-centre",
+     "excerpt": "two 25-metre swimming pools"
+    }
+   ]
+  },
+  {
+   "key": "aquanat-alfred-cove",
+   "category": "swimming",
+   "status": "candidate",
+   "name": "Aquanat",
+   "kind": "place",
+   "website": "https://www.aquanat.com.au/",
+   "source_urls": [
+    "https://www.aquanat.com.au/",
+    "https://www.aquanat.com.au/contact-us",
+    "https://www.aquanat.com.au/swimming-lessons-pricing",
+    "https://www.aquanat.com.au/adult-swimming-lessons",
+    "https://www.aquanat.com.au/our-pool"
+   ],
+   "suburb": "Alfred Cove",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "545 Canning Highway, Alfred Cove WA 6154",
+   "meeting_varies": false,
+   "blurb": "A small private pool on Canning Highway, kept at 34 to 35 degrees, with only one class in the water at a time. Babies can start at 10 weeks. Adults can join a small beginner group or learn one to one, and the school says it is used to people who are nervous about water.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.aquanat.com.au/contact-us"
+   },
+   "cost": "paid",
+   "price_note": "Baby and kids’ lessons $33 for 30 minutes; adult beginner group $60 an hour; private lessons $90 for 30 minutes",
+   "price_from": 33,
+   "schedule": "Office hours Monday to Friday, 9am to 3pm; class times on request",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Adult lessons",
+     "value": "Beginner group of one hour, or one to one"
+    },
+    {
+     "label": "Class size",
+     "value": "Up to 6"
+    },
+    {
+     "label": "Pool",
+     "value": "Private indoor pool at 34 to 35°C"
+    }
+   ],
+   "flags": [
+    "Site says photos may not be used: none taken"
+   ],
+   "contact": {
+    "email": "info@aquanat.com.au",
+    "phone": "0439 925 952"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.aquanat.com.au/",
+     "excerpt": "Aquanat"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.aquanat.com.au/",
+     "excerpt": "Learn to swim with Aquanat"
+    },
+    {
+     "field": "location",
+     "url": "https://www.aquanat.com.au/contact-us",
+     "excerpt": "545 Canning Highway, Alfred Cove, WA 6154"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.aquanat.com.au/swimming-lessons-pricing",
+     "excerpt": "Kids Swimming Lessons 30min $33"
+    },
+    {
+     "field": "price",
+     "url": "https://www.aquanat.com.au/swimming-lessons-pricing",
+     "excerpt": "Beginner Adult Group Swim Classes 1hr $60"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.aquanat.com.au/contact-us",
+     "excerpt": "Mondays - Fridays: 9am to 3pm"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.aquanat.com.au/adult-swimming-lessons",
+     "excerpt": "Are you anxious about learning to swim?"
+    },
+    {
+     "field": "join",
+     "url": "https://www.aquanat.com.au/contact-us",
+     "excerpt": "We would love to hear from you!"
+    },
+    {
+     "field": "detail:Adult lessons",
+     "url": "https://www.aquanat.com.au/adult-swimming-lessons",
+     "excerpt": "The sessions are conducted in small, age-compatible groups, or you can choose to have a one-on-one session"
+    },
+    {
+     "field": "detail:Class size",
+     "url": "https://www.aquanat.com.au/",
+     "excerpt": "with only up to 6 per class"
+    },
+    {
+     "field": "detail:Pool",
+     "url": "https://www.aquanat.com.au/our-pool",
+     "excerpt": "34-35°C year-round"
+    }
+   ]
+  },
+  {
+   "key": "state-swim-joondalup",
+   "category": "swimming",
+   "status": "candidate",
+   "name": "State Swim Joondalup",
+   "kind": "place",
+   "website": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+   "source_urls": [
+    "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+    "https://www.stateswim.com.au/swimming-lessons/adults/learn-to-swim/"
+   ],
+   "suburb": "Joondalup",
+   "region": "north",
+   "meeting_point": "",
+   "address": "6 Buick Way, Joondalup WA 6027",
+   "meeting_varies": false,
+   "blurb": "A large swim school with a heated 25-metre pool, open seven days with more than 370 classes a week. Lessons start at six months. Adult learn-to-swim classes last an hour, mostly early morning or evening, and work towards 25 metres of freestyle and backstroke.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "Weekdays from 7am to 6pm–8pm, Saturday 7am to 12pm, Sunday 8am to 12pm",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Adult lessons",
+     "value": "One-hour learn-to-swim, stroke development and fitness classes"
+    },
+    {
+     "label": "Pool",
+     "value": "Heated 25-metre pool"
+    }
+   ],
+   "flags": [
+    "No price in readable text"
+   ],
+   "contact": {
+    "email": "joondalup@stateswim.com.au",
+    "phone": "(08) 9300 0500"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+     "excerpt": "State Swim"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+     "excerpt": "Swimming Lessons Joondalup"
+    },
+    {
+     "field": "location",
+     "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+     "excerpt": "6 Buick Way, Joondalup WA 6027"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+     "excerpt": "Mon: 7:00am - 7:30pm"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.stateswim.com.au/swimming-lessons/adults/learn-to-swim/",
+     "excerpt": "whatever your ability"
+    },
+    {
+     "field": "join",
+     "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+     "excerpt": "Book a class"
+    },
+    {
+     "field": "detail:Adult lessons",
+     "url": "https://www.stateswim.com.au/swimming-lessons/adults/learn-to-swim/",
+     "excerpt": "Classes run for one hour and are mostly held early morning or evenings"
+    },
+    {
+     "field": "detail:Pool",
+     "url": "https://www.stateswim.com.au/our-swim-schools/joondalup/",
+     "excerpt": "25m Heated Pool"
+    }
+   ]
+  },
+  {
+   "key": "waterwise-swim-school-canning-vale",
+   "category": "swimming",
+   "status": "candidate",
+   "name": "Waterwise Swim School Canning Vale",
+   "kind": "place",
+   "website": "https://waterwiseperth.com/venue/canning-vale/",
+   "source_urls": [
+    "https://waterwiseperth.com/",
+    "https://waterwiseperth.com/venue/canning-vale/",
+    "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
+    "https://waterwiseperth.com/contact-us/"
+   ],
+   "suburb": "Canning Vale",
+   "region": "southeast",
+   "meeting_point": "",
+   "address": "499 Nicholson Road, Canning Vale WA 6155",
+   "meeting_varies": false,
+   "blurb": "An indoor heated pool in Canning Vale teaching babies, children and adults. The adult program takes people from 14, up to four in a class, and starts with water safety before strokes. Waterwise has four more pools, in Willetton, Subiaco, Wembley and Mosman Park.",
+   "join": {
+    "method": "booking",
+    "url": "https://waterwiseperth.com/contact-us/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Adult lessons",
+     "value": "Learn-to-swim and stroke development from 14; private lessons"
+    },
+    {
+     "label": "Class size",
+     "value": "Up to 4 in adult classes"
+    },
+    {
+     "label": "Pool",
+     "value": "Indoor heated pool"
+    }
+   ],
+   "flags": [
+    "No price or timetable in readable text"
+   ],
+   "contact": {
+    "email": "cv@waterwiseperth.com",
+    "phone": "0402 987 625"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://waterwiseperth.com/",
+     "excerpt": "Waterwise Swim School"
+    },
+    {
+     "field": "activity",
+     "url": "https://waterwiseperth.com/venue/canning-vale/",
+     "excerpt": "Our indoor, heated swim school facility"
+    },
+    {
+     "field": "location",
+     "url": "https://waterwiseperth.com/venue/canning-vale/",
+     "excerpt": "499 Nicholson Road Canning Vale"
+    },
+    {
+     "field": "beginner",
+     "url": "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
+     "excerpt": "Prerequisite Skill Level : None"
+    },
+    {
+     "field": "join",
+     "url": "https://waterwiseperth.com/contact-us/",
+     "excerpt": "please email or complete a contact form"
+    },
+    {
+     "field": "detail:Adult lessons",
+     "url": "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
+     "excerpt": "Adult Learn-to-Swim Program Applicable Age Groups : 14+"
+    },
+    {
+     "field": "detail:Class size",
+     "url": "https://waterwiseperth.com/programs/adult-swimming-lessons-in-perth/",
+     "excerpt": "Class Size : Up to 4 students"
+    },
+    {
+     "field": "detail:Pool",
+     "url": "https://waterwiseperth.com/venue/canning-vale/",
+     "excerpt": "indoor, heated swim school facility"
+    }
+   ]
+  },
+  {
+   "key": "swim-mechanix-success",
+   "category": "swimming",
+   "status": "candidate",
+   "name": "Swim Mechanix Success",
+   "kind": "place",
+   "website": "https://www.swimmechanix.com.au/success",
+   "source_urls": [
+    "https://www.swimmechanix.com.au/success",
+    "https://www.swimmechanix.com.au/adult-swimming-lessons"
+   ],
+   "suburb": "Success",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "Success Primary School, 390 Wentworth Parade, Success WA 6164",
+   "meeting_varies": false,
+   "blurb": "A warm 11-metre pool at Success Primary School with women-only, men-only and mixed adult classes, which are hard to find elsewhere. Lessons are 30 minutes, with up to six adults or five children in a class. There are also one-to-one lessons for swimmers with additional needs.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.swimmechanix.com.au/success"
+   },
+   "cost": "paid",
+   "price_note": "Adults $26 a lesson; children $27; infants $24; adult private lessons $70",
+   "price_from": 24,
+   "schedule": "Weekdays 3:30pm to 7:15pm, weekends 8am to 4pm in term time",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Adult lessons",
+     "value": "Women-only, men-only and mixed classes; private lessons"
+    },
+    {
+     "label": "Class size",
+     "value": "Up to 6 adults or 5 children"
+    },
+    {
+     "label": "Pool",
+     "value": "Indoor, 11 by 7 metres, 34°C"
+    }
+   ],
+   "flags": [
+    "Term 1 runs 1 February to 11 April 2027"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "(08) 6255 7740"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "Swim Mechanix Success"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "swimming lessons tailored for all ages"
+    },
+    {
+     "field": "location",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "390 Wentworth Parade Success WA 6164"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "$26 per lesson Adults"
+    },
+    {
+     "field": "price",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "$24 per lesson Infant Aquatics"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "Sat: 8:00am - 4:00pm"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.swimmechanix.com.au/adult-swimming-lessons",
+     "excerpt": "Whether you're new to swimming"
+    },
+    {
+     "field": "join",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "Enrol Now"
+    },
+    {
+     "field": "detail:Adult lessons",
+     "url": "https://www.swimmechanix.com.au/adult-swimming-lessons",
+     "excerpt": "we proudly offer Men Only, Women Only, and Mixed Adult lessons"
+    },
+    {
+     "field": "detail:Class size",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "$26 per lesson Adults Per Lesson Info: Duration: 30 minutes Max Students: 6"
+    },
+    {
+     "field": "detail:Pool",
+     "url": "https://www.swimmechanix.com.au/success",
+     "excerpt": "34 degree pool 11m x 7m Pool"
+    }
+   ]
+  }
+ ]
+}
