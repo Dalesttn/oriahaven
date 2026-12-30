@@ -485,7 +485,7 @@ function handle_reset_set(): void {
 	reset_password( $user, $pass );
 	wp_set_current_user( (int) $user->ID );
 	wp_set_auth_cookie( (int) $user->ID, true );
-	wp_safe_redirect( add_query_arg( 'ok', 'password', is_member_role( (int) $user->ID ) ? url() : admin_url() ), 303 );
+	wp_safe_redirect( add_query_arg( 'ok', 'password', after_login_url( (int) $user->ID ) ), 303 );
 	exit;
 }
 

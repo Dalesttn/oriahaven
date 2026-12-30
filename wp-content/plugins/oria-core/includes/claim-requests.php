@@ -126,11 +126,17 @@ function handle_submission(): void {
 		)
 	);
 	if ( $existing ) {
-		wp_safe_redirect( add_query_arg( 'oria_claim', 'received', get_permalink( $listing_id ) . '#claim' ) );
+		wp_safe_redirect( add_query_arg( 'oria_claim', \Oria\Core\AutoList\offer( (int) $existing[0]->ID ) ? 'check' : 'received', get_permalink( $listing_id ) . '#claim' ) );
 		exit;
 	}
 
-	create( $listing_id, $name, $email, $phone, $note );
+	$request = create( $listing_id, $name, $email, $phone, $note );
+
+	// An address on the listing's own domain can settle it without us.
+	if ( $request && \Oria\Core\AutoList\offer( $request ) ) {
+		wp_safe_redirect( add_query_arg( 'oria_claim', 'check', get_permalink( $listing_id ) . '#claim' ) );
+		exit;
+	}
 
 	wp_mail(
 		(string) get_option( 'admin_email' ),
@@ -263,7 +269,7 @@ function from_form( string $form_id, array $values, int $entry_id = 0 ): int {
 	if ( Ownership\is_paid( $listing_id ) || exists_for( $listing_id, $email ) ) {
 		return 0;
 	}
-	return create(
+	$request = create(
 		$listing_id,
 		$name,
 		$email,
@@ -272,6 +278,10 @@ function from_form( string $form_id, array $values, int $entry_id = 0 ): int {
 		'form',
 		$entry_id
 	);
+	if ( $request ) {
+		\Oria\Core\AutoList\offer( $request );
+	}
+	return $request;
 }
 
 /* -------------------------------------------------------------- decision */

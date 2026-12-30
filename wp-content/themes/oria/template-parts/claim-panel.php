@@ -66,7 +66,8 @@ $oria_cl_state = isset( $_GET['oria_claim'] ) ? sanitize_key( (string) wp_unslas
 $oria_cl_corr  = isset( $_GET['ocorr'] ) ? sanitize_key( (string) wp_unslash( $_GET['ocorr'] ) ) : '';
 // phpcs:enable
 
-$oria_cl_done  = 'received' === $oria_cl_state;
+$oria_cl_check = 'check' === $oria_cl_state; // they can confirm it themselves, from their inbox.
+$oria_cl_done  = 'received' === $oria_cl_state || $oria_cl_check;
 $oria_cl_error = 'error' === $oria_cl_state;
 $oria_cl_name  = wp_specialchars_decode( (string) get_the_title( $oria_cl_id ), ENT_QUOTES );
 
@@ -106,8 +107,13 @@ if ( 'link' === $oria_cl_mode ) {
 			 */
 			?>
 			<p class="oclaim__sent" role="status" data-oria-event="claim_completed">
+				<?php if ( $oria_cl_check ) : ?>
+				<b><?php esc_html_e( 'Check your email.', 'oria' ); ?></b>
+				<?php esc_html_e( 'Your address matches the website on this listing, so you can confirm the claim yourself. Open the link we have just sent you and press the button.', 'oria' ); ?>
+				<?php else : ?>
 				<b><?php esc_html_e( 'Request received.', 'oria' ); ?></b>
 				<?php esc_html_e( 'We check every claim by hand, and you will get an email with your log-in once it is approved.', 'oria' ); ?>
+				<?php endif; ?>
 			</p>
 			<?php
 			/*
@@ -237,7 +243,7 @@ if ( 'link' === $oria_cl_mode ) {
 
 			<button class="btn btn--dark odlg__send" type="submit"><?php esc_html_e( 'Send claim request', 'oria' ); ?></button>
 
-			<p class="odlg__after"><?php esc_html_e( 'A person reads every request. If it checks out we will email you a link to set a password, and the profile is yours to edit from then on.', 'oria' ); ?></p>
+			<p class="odlg__after"><?php echo esc_html( function_exists( '\Oria\Core\AutoList\on' ) && \Oria\Core\AutoList\on() ? __( 'If your email address matches the website on this listing, we will send you a link to confirm it yourself. Otherwise a person checks it and emails you.', 'oria' ) : __( 'A person reads every request. If it checks out we will email you a link to set a password, and the profile is yours to edit from then on.', 'oria' ) ); ?></p>
 		</form>
 	</div>
 </dialog>
