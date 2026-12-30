@@ -5,15 +5,20 @@
  * Named "studio cards" throughout, never "banner" or "ad": ad blockers hide
  * elements and requests by those words, and the counts would lie.
  *
- * WHERE. Practice owners first (dashboard, sign-up, claim), then the foot of
- * journal articles and category pages. Never on a practice's own listing.
+ * WHERE. Practice owners first (dashboard, sign-up, claim), then every busy
+ * public page: home, categories, suburbs, events, guides, articles, jobs and
+ * listings nobody has claimed. Never on a claimed listing: that page belongs
+ * to its owner. Busy templates place their own slot; the rest get one above
+ * the footer. One slot a page at most.
  *
  * WHO PICKS. The browser (studio-cards.js), because pages are served from
  * the cache. One card is chosen at random and kept for the visit. The cards
  * are not in the page's HTML, so no page repeats the same copy or links.
  *
  * WHAT IS COUNTED. A daily total per card, place and device: a view (half
- * the card on screen for a second) and a click. Nothing about the person.
+ * the card on screen for a second), a click, and an enquiry, which Oria
+ * Digital's own forms report by card, place and device only. Nothing about
+ * the person.
  *
  * Off unless option oria_studio_cards is '1'.
  *
@@ -31,7 +36,7 @@ defined( 'ABSPATH' ) || exit;
 const SLUG   = 'oria-studio-cards';
 const OPT    = 'oria_studio_cards';
 const PAUSED = 'oria_studio_cards_paused';
-const DB_VER = '1';
+const DB_VER = '2';
 
 function bootstrap(): void {
 	add_action( 'init', __NAMESPACE__ . '\install' );
@@ -65,6 +70,7 @@ function install(): void {
 			device varchar(10) NOT NULL,
 			views int(10) unsigned NOT NULL DEFAULT 0,
 			clicks int(10) unsigned NOT NULL DEFAULT 0,
+			enquiries int(10) unsigned NOT NULL DEFAULT 0,
 			PRIMARY KEY  (day,card,place,device)
 		) " . $wpdb->get_charset_collate() . ';'
 	);
@@ -116,8 +122,15 @@ function places(): array {
 		'signup'    => 'List your practice',
 		'claim'     => 'Claim page',
 		'thanks'    => 'After signing up',
-		'article'   => 'Journal articles',
+		'home'      => 'Home page',
 		'category'  => 'Category pages',
+		'area'      => 'Suburb and region pages',
+		'listing'   => 'Unclaimed listings',
+		'event'     => "What's on and events",
+		'guide'     => 'Best Of guides, apps and trends',
+		'article'   => 'Journal',
+		'jobs'      => 'Jobs',
+		'explore'   => 'Explore, offers and other pages',
 	);
 }
 
@@ -128,11 +141,36 @@ function live(): array {
 
 /** Which place the current page is, or ''. The dashboard asks for itself. */
 function here(): string {
-	if ( is_singular( 'post' ) ) {
+	if ( is_404() || is_search() ) {
+		return '';
+	}
+	if ( is_front_page() ) {
+		return 'home';
+	}
+	if ( is_singular( PostTypes\LISTING ) ) {
+		return (int) get_post_meta( (int) get_queried_object_id(), 'claimed_by', true ) > 0 ? '' : 'listing';
+	}
+	if ( is_tax( 'area' ) ) {
+		return 'area';
+	}
+	if ( is_tax( array( 'practice', 'specialty' ) ) ) {
+		return 'category';
+	}
+	if ( is_singular( PostTypes\EVENT ) || is_post_type_archive( PostTypes\EVENT ) || is_tax( 'event_type' ) || is_page( 'this-weekend' ) ) {
+		return 'event';
+	}
+	$guides = array( 'best_of', 'app_guide', 'wellness_app', 'oria_trend', 'journey' );
+	if ( is_singular( $guides ) || is_post_type_archive( $guides ) || is_tax( 'app_category' ) ) {
+		return 'guide';
+	}
+	if ( is_singular( 'post' ) || is_home() || is_category() || is_tag() ) {
 		return 'article';
 	}
-	if ( is_tax( 'practice' ) ) {
-		return 'category';
+	if ( is_singular( array( 'oria_job', 'oria_shift' ) ) || 'jobs' === first_part() ) {
+		return 'jobs';
+	}
+	if ( is_page( array( 'singing-bowls', 'wellness-map', 'plan-my-week', 'about' ) ) || in_array( first_part(), array( 'explore', 'offers', 'compare', 'retreat-escapes', 'meditation-events-perth' ), true ) ) {
+		return 'explore';
 	}
 	if ( is_page( 'list-your-practice' ) ) {
 		return 'signup';
@@ -146,6 +184,11 @@ function here(): string {
 		return 'thanks';
 	}
 	return '';
+}
+
+/** The first part of the address: 'explore' for /explore/perth/. */
+function first_part(): string {
+	return explode( '/', trim( (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '' ), PHP_URL_PATH ), '/' ) )[0];
 }
 
 function showing(): bool {
@@ -180,9 +223,16 @@ function assets(): void {
 
 /** The empty slot; studio-cards.js fills it. */
 function slot( string $place ): void {
-	if ( showing() && isset( places()[ $place ] ) ) {
+	static $done = false;
+	if ( ! $done && showing() && isset( places()[ $place ] ) ) {
+		$done = true;
 		printf( '<aside class="ostu%s" data-ostu="%s" aria-label="%s"></aside>', 'dashboard' === $place ? ' ostu--in' : ' wrap', esc_attr( $place ), esc_attr__( 'Oria Digital website services', 'oria' ) );
 	}
+}
+
+/** For templates: the slot for this page, placed higher than the footer. */
+function here_slot(): void {
+	before_footer();
 }
 
 function before_footer(): void {
@@ -205,7 +255,7 @@ function routes(): void {
 				'card'   => array( 'type' => 'string', 'required' => true, 'enum' => array_keys( cards() ) ),
 				'place'  => array( 'type' => 'string', 'required' => true, 'enum' => array_keys( places() ) ),
 				'device' => array( 'type' => 'string', 'required' => true, 'enum' => array( 'phone', 'computer' ) ),
-				'type'   => array( 'type' => 'string', 'required' => true, 'enum' => array( 'view', 'click' ) ),
+				'type'   => array( 'type' => 'string', 'required' => true, 'enum' => array( 'view', 'click', 'enquiry' ) ),
 			),
 			'callback'            => __NAMESPACE__ . '\count_one',
 		)
@@ -221,7 +271,7 @@ function count_one( \WP_REST_Request $r ): \WP_REST_Response {
 		return $done;
 	}
 	global $wpdb;
-	$col = 'click' === $r['type'] ? 'clicks' : 'views';
+	$col = array( 'view' => 'views', 'click' => 'clicks', 'enquiry' => 'enquiries' )[ $r['type'] ];
 	// phpcs:ignore WordPress.DB -- table and column are ours, values prepared
 	$wpdb->query( $wpdb->prepare( 'INSERT INTO ' . table() . " (day,card,place,device,$col) VALUES (%s,%s,%s,%s,1) ON DUPLICATE KEY UPDATE $col = $col + 1", current_time( 'Y-m-d' ), $r['card'], $r['place'], $r['device'] ) );
 	return $done;
@@ -234,8 +284,8 @@ function totals( string $by, int $days ): array {
 	$from = $days ? ( new \DateTimeImmutable( 'today', wp_timezone() ) )->modify( '-' . ( $days - 1 ) . ' days' )->format( 'Y-m-d' ) : '2000-01-01';
 	$out  = array();
 	// phpcs:ignore WordPress.DB
-	foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT $by k, SUM(views) v, SUM(clicks) c FROM " . table() . " WHERE day >= %s GROUP BY $by", $from ) ) as $row ) {
-		$out[ $row->k ] = array( (int) $row->v, (int) $row->c );
+	foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT $by k, SUM(views) v, SUM(clicks) c, SUM(enquiries) e FROM " . table() . " WHERE day >= %s GROUP BY $by", $from ) ) as $row ) {
+		$out[ $row->k ] = array( (int) $row->v, (int) $row->c, (int) $row->e );
 	}
 	return $out;
 }
@@ -261,10 +311,10 @@ function save(): void {
 
 function report( string $title, string $by, array $names, int $days ): void {
 	$rows = totals( $by, $days );
-	echo '<h2>' . esc_html( $title ) . '</h2><table class="widefat striped" style="max-width:720px"><thead><tr><th>' . esc_html( $title ) . '</th><th>' . esc_html__( 'Views', 'oria' ) . '</th><th>' . esc_html__( 'Clicks', 'oria' ) . '</th><th>' . esc_html__( 'Clicks per 100 views', 'oria' ) . '</th></tr></thead><tbody>';
+	echo '<h2>' . esc_html( $title ) . '</h2><table class="widefat striped" style="max-width:720px"><thead><tr><th>' . esc_html( $title ) . '</th><th>' . esc_html__( 'Views', 'oria' ) . '</th><th>' . esc_html__( 'Clicks', 'oria' ) . '</th><th>' . esc_html__( 'Clicks per 100 views', 'oria' ) . '</th><th>' . esc_html__( 'Enquiries', 'oria' ) . '</th></tr></thead><tbody>';
 	foreach ( $names as $key => $name ) {
-		list( $v, $c ) = $rows[ $key ] ?? array( 0, 0 );
-		printf( '<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>', esc_html( $name ), esc_html( number_format_i18n( $v ) ), esc_html( number_format_i18n( $c ) ), esc_html( $v ? number_format_i18n( 100 * $c / $v, 1 ) : '–' ) );
+		list( $v, $c, $e ) = $rows[ $key ] ?? array( 0, 0, 0 );
+		printf( '<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>', esc_html( $name ), esc_html( number_format_i18n( $v ) ), esc_html( number_format_i18n( $c ) ), esc_html( $v ? number_format_i18n( 100 * $c / $v, 1 ) : '–' ), esc_html( number_format_i18n( $e ) ) );
 	}
 	echo '</tbody></table>';
 }
@@ -291,5 +341,5 @@ function render(): void {
 	report( __( 'Banner', 'oria' ), 'card', wp_list_pluck( cards(), 'name' ), $days );
 	report( __( 'Where', 'oria' ), 'place', places(), $days );
 	report( __( 'Device', 'oria' ), 'device', array( 'phone' => __( 'Phone', 'oria' ), 'computer' => __( 'Computer', 'oria' ) ), $days );
-	echo '<p class="description" style="max-width:720px">' . esc_html__( 'A view counts when at least half the banner has been on screen for a second. Your own visits while signed in are not counted. Wait until each banner has a few hundred views before dropping one.', 'oria' ) . '</p></div>';
+	echo '<p class="description" style="max-width:720px">' . esc_html__( 'A view counts when at least half the banner has been on screen for a second. An enquiry is a form sent on Oria Digital in the same visit as the click. Your own visits while signed in are not counted. Wait until each banner has a few hundred views before dropping one.', 'oria' ) . '</p></div>';
 }

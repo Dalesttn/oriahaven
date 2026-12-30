@@ -31,6 +31,7 @@
 		to.searchParams.set('utm_medium', 'banner');
 		to.searchParams.set('utm_campaign', card.id);
 		to.searchParams.set('utm_content', place);
+		to.searchParams.set('utm_term', device);
 		var a = el('a', 'ostu__card ostu__card--' + card.id), img = el('img', 'ostu__img'), body = el('span', 'ostu__body');
 		a.href = to.href; a.target = '_blank'; a.rel = 'sponsored noopener';
 		img.alt = ''; img.loading = 'lazy'; img.width = 1600; img.height = 900; img.src = card.img;

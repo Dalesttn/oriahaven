@@ -649,6 +649,11 @@ $oria_vico = static function ( string $name ): string {
 	return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . ( $p[ $name ] ?? '' ) . '</svg>';
 };
 ?>
+<?php
+if ( function_exists( '\Oria\Core\Studio\here_slot' ) ) {
+	\Oria\Core\Studio\here_slot();
+}
+?>
 <div class="oag-dark">
 
 <!-- 7. Plan your visit -->
