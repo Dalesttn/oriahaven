@@ -2634,7 +2634,8 @@
           '<div class="listing__head">' +
             "<div>" +
               '<h3 class="listing__name"><a href="' + esc(l.url || '#') + '">' + esc(l.name) + "</a></h3>" +
-              '<p class="listing__where">' + ICON.pin + esc(l.suburb) + " · " + esc(regionNames[l.region] || "") +
+              '<p class="listing__where">' + ICON.pin + esc(l.suburb) +
+                (regionNames[l.region] && regionNames[l.region] !== l.suburb ? " · " + esc(regionNames[l.region]) : "") +
                 (nearLabel(l) ? '<span class="listing__km">' + esc(nearLabel(l)) + "</span>" : "") + "</p>" +
             "</div>" +
           "</div>" +

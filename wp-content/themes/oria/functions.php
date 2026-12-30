@@ -645,7 +645,9 @@ function listing_data(): array {
 	$posts = get_posts(
 		array(
 			'post_type'      => 'listing',
-			'posts_per_page' => 500,
+			// No cap: at 500 the directory outgrew it and the last names in the
+			// alphabet dropped out of every filterable list without a word.
+			'posts_per_page' => -1,
 			'post_status'    => 'publish',
 			'orderby'        => 'title',
 			'order'          => 'ASC',
