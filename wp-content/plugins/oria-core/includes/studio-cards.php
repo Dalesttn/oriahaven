@@ -1,6 +1,6 @@
 <?php
 /**
- * Oria Digital cards: four house promotions, one shown per visit, counted.
+ * Oria Digital cards: four house promotions, a different one on each page, counted.
  *
  * Named "studio cards" throughout, never "banner" or "ad": ad blockers hide
  * elements and requests by those words, and the counts would lie.
@@ -12,7 +12,8 @@
  * the footer. One slot a page at most.
  *
  * WHO PICKS. The browser (studio-cards.js), because pages are served from
- * the cache. One card is chosen at random and kept for the visit. The cards
+ * the cache. A visitor starts on a random card and each page they open shows
+ * the next, so all four get an equal share. The cards
  * are not in the page's HTML, so no page repeats the same copy or links.
  *
  * WHAT IS COUNTED. A daily total per card, place and device: a view (half

@@ -1,14 +1,14 @@
-/* Oria Digital cards: pick one per visit, draw it, count views and clicks. */
+/* Oria Digital cards: show the next one on every page, draw it, count views and clicks. */
 (function () {
 	var S = window.ORIA_STUDIO, slots = document.querySelectorAll('[data-ostu]');
 	if (!S || !S.cards.length || !slots.length) return;
-	var KEY = 'oria_studio', id = '';
-	try { id = sessionStorage.getItem(KEY) || ''; } catch (e) {}
-	var card = S.cards.filter(function (c) { return c.id === id; })[0];
-	if (!card) {
-		card = S.cards[Math.floor(Math.random() * S.cards.length)];
-		try { sessionStorage.setItem(KEY, card.id); } catch (e) {}
-	}
+	// The one after whatever this browser saw last, on this visit or an earlier
+	// one. First time (or storage blocked): start anywhere, so all get a turn.
+	var KEY = 'oria_studio_last', last = '';
+	try { last = localStorage.getItem(KEY) || ''; } catch (e) {}
+	var at = S.cards.map(function (c) { return c.id; }).indexOf(last);
+	var card = S.cards[at < 0 ? Math.floor(Math.random() * S.cards.length) : (at + 1) % S.cards.length];
+	try { localStorage.setItem(KEY, card.id); } catch (e) {}
 	var device = window.matchMedia('(max-width: 760px)').matches ? 'phone' : 'computer';
 
 	function el(tag, cls, text) {
