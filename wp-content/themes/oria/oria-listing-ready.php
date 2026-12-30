@@ -171,7 +171,7 @@ get_header();
 
 		<?php if ( $oria_pics ) : ?>
 			<fieldset class="lready__sec">
-				<legend class="h4"><?php esc_html_e( 'Photos', 'oria' ); ?></legend>
+				<legend><h2 class="h4"><?php esc_html_e( 'Photos', 'oria' ); ?></h2></legend>
 				<p><?php esc_html_e( 'Untick any you would rather not use. The first one leads.', 'oria' ); ?></p>
 				<div class="lready__pics">
 					<?php foreach ( $oria_pics as $oria_n => $oria_pic ) : ?>

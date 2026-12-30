@@ -9,6 +9,10 @@
 .lready__sec { margin: 0; padding: 1.75rem 0 0; border: 0; border-top: 1px solid var(--line); min-width: 0; }
 .lready__sec > .h4 { margin: 0 0 .75rem; padding: 0; float: left; width: 100%; }
 .lready__sec > .h4 + * { clear: both; }
+.lready__sec legend { float: left; width: 100%; padding: 0; }
+.lready__sec legend h2 { margin: 0 0 .75rem; }
+.lready__sec legend + * { clear: both; }
+.lready__head a { color: var(--deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .lready__sec p { margin: 0 0 .9rem; max-width: 65ch; }
 .lready__facts { margin: 0; display: grid; gap: .75rem; }
 .lready__facts div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem; }
