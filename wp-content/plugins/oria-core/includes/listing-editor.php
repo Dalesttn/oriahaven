@@ -28,6 +28,7 @@ declare(strict_types=1);
 
 namespace Oria\Core\ListingEditor;
 
+use Oria\Core\AutoList;
 use Oria\Core\Ownership;
 use Oria\Core\Tiers;
 use Oria\Core\Analytics;
@@ -1044,6 +1045,21 @@ function status( int $listing ): array {
 	}
 
 	$post = get_post( $listing );
+	$auto = $post && 'pending' === $post->post_status ? (string) get_post_meta( $listing, AutoList\STATE, true ) : '';
+	if ( in_array( $auto, array( 'ready', 'changes' ), true ) ) {
+		return array(
+			'key'   => 'thin',
+			'label' => __( 'Ready for you to approve', 'oria' ),
+			'note'  => __( 'Only you can see this. Change anything you like, then approve it.', 'oria' ),
+		);
+	}
+	if ( 'approved' === $auto ) {
+		return array(
+			'key'   => 'review',
+			'label' => __( 'Approved, going live soon', 'oria' ),
+			'note'  => __( 'Thanks for approving it. We are having a last look, usually within 24 hours, and will email you when it is live.', 'oria' ),
+		);
+	}
 	if ( ! $post || 'publish' !== $post->post_status ) {
 		return array(
 			'key'   => 'paused',
@@ -1434,8 +1450,9 @@ function handle_save(): void {
 			continue;
 		}
 
-		// Changes we check first keep the live value and wait.
-		if ( ! empty( $field['review'] ) ) {
+		// Changes we check first keep the live value and wait. A listing that is
+		// not public yet has no live value to protect: the whole of it is checked.
+		if ( ! empty( $field['review'] ) && 'publish' === get_post_status( $listing ) ) {
 			set_pending( $listing, $name, $value, $user );
 			$held[] = $field['label'];
 			continue;

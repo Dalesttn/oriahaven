@@ -1,0 +1,31 @@
+/* /listing-ready/ (oria-listing-ready.php): check and approve a drafted listing. */
+.lready { max-width: 52rem; padding-block: var(--s-7, 3rem) var(--s-8, 5rem); }
+.lready__say { max-width: 34rem; display: grid; gap: 1rem; justify-items: start; }
+.lready__say p, .lready__head p { margin: 0; color: var(--text-soft); }
+.lready__pair { display: flex; flex-wrap: wrap; gap: .75rem; }
+.lready__head { display: grid; gap: .75rem; margin-bottom: 2rem; }
+.lready__form { display: grid; gap: 2rem; }
+.lready__two { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.lready__sec { margin: 0; padding: 1.75rem 0 0; border: 0; border-top: 1px solid var(--line); min-width: 0; }
+.lready__sec > .h4 { margin: 0 0 .75rem; padding: 0; float: left; width: 100%; }
+.lready__sec > .h4 + * { clear: both; }
+.lready__sec p { margin: 0 0 .9rem; max-width: 65ch; }
+.lready__facts { margin: 0; display: grid; gap: .75rem; }
+.lready__facts div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem; }
+.lready__facts dt { color: var(--text-soft); }
+.lready__facts dd { margin: 0; overflow-wrap: anywhere; }
+.lready__sec .lready__blank { margin: 1.25rem 0 0; color: var(--text-soft); }
+.lready__pics { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.lready__pic { display: grid; gap: .5rem; cursor: pointer; }
+.lready__pic img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.lready__pic:has(input:not(:checked)) img { opacity: .35; }
+.lready__acts { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; margin-top: 2.25rem; }
+.lready__no summary { cursor: pointer; padding: .75rem .25rem; color: var(--text-soft); text-decoration: underline; }
+.lready__no form { padding: .25rem 0 0; }
+.lready__no p { margin: 0 0 .75rem; }
+.lready__small { margin: 1rem 0 0; font-size: .875rem; color: var(--text-soft); }
+.lready__err { margin: 0 0 1.5rem; padding: .9rem 1.1rem; border: 1px solid #c98787; border-radius: 10px; color: #9b2c2c; }
+@media (max-width: 34rem) {
+	.lready__facts div { grid-template-columns: 1fr; gap: .15rem; }
+	.lready__acts > .btn, .lready__acts > form, .lready__acts > form .btn { width: 100%; }
+}

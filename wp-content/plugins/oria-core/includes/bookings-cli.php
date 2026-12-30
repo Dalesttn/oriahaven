@@ -35,7 +35,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const UA        = 'OriaHavenBot/1.0 (+https://oriahaven.com.au/about/; checks how listed businesses take bookings)';
+const UA        = 'OriaHavenBot/1.0 (+https://oriahaven.com.au/about/; reads the public pages of listed businesses)';
 const DELAY     = 2;
 const MAX_BYTES = 1572864;
 const TIMEOUT   = 15;

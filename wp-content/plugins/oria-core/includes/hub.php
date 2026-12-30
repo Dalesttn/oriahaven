@@ -715,6 +715,10 @@ function switches(): array {
 		$on  = \Oria\Core\Bookings\flag( 'public_cta' );
 		$s[] = array( __( 'Public booking buttons', 'oria' ), $on ? __( 'On · provider named', 'oria' ) : __( 'Off · pages unchanged', 'oria' ), $on ? 'on' : 'off', page_url( 'oria-bookings' ) );
 	}
+	if ( function_exists( '\Oria\Core\AutoList\on' ) ) {
+		$on  = \Oria\Core\AutoList\on();
+		$s[] = array( __( 'Automatic sign-up', 'oria' ), ! $on ? __( 'Off', 'oria' ) : ( \Oria\Core\AutoList\publishes() ? __( 'On · goes live when the owner approves', 'oria' ) : __( 'On · you do the final check', 'oria' ) ), $on ? 'on' : 'off', page_url( 'oria-listings' ) );
+	}
 	$s[] = array( __( 'Search engines', 'oria' ), get_option( 'blog_public' ) ? __( 'Allowed', 'oria' ) : __( 'Blocked', 'oria' ), get_option( 'blog_public' ) ? 'on' : 'warn', admin_url( 'options-reading.php' ) );
 	return $s;
 }

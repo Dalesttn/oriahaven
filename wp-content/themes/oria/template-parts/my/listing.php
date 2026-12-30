@@ -68,11 +68,21 @@ $oria_thumb = $oria_logo && wp_attachment_is_image( $oria_logo )
 
 		<div class="mylhead__acts">
 			<a class="btn btn--dark" href="<?php echo esc_url( MyOria\url( 'listing-edit' ) ); ?>"><?php esc_html_e( 'Edit my listing', 'oria' ); ?></a>
+			<?php if ( 'publish' === get_post_status( $oria_listing ) ) : ?>
 			<a class="btn btn--ghost" href="<?php echo esc_url( get_permalink( $oria_listing ) ); ?>" target="_blank" rel="noopener">
 				<?php esc_html_e( 'View live profile', 'oria' ); ?> <span aria-hidden="true">&#8599;</span>
 			</a>
+			<?php endif; ?>
 		</div>
 	</header>
+
+	<?php if ( 'pending' === get_post_status( $oria_listing ) && in_array( \Oria\Core\AutoList\state( $oria_listing ), array( 'ready', 'changes' ), true ) ) : ?>
+		<div class="mylwait">
+			<h2 class="mylwait__h"><?php esc_html_e( 'Happy with your listing?', 'oria' ); ?></h2>
+			<p class="mylwait__p"><?php esc_html_e( 'We put this together from your website. It is not public yet: change what you like, then look it over and approve it.', 'oria' ); ?></p>
+			<p style="margin:var(--s-4) 0 0"><a class="btn btn--dark" href="<?php echo esc_url( \Oria\Core\AutoList\url() ); ?>"><?php esc_html_e( 'Look it over and approve', 'oria' ); ?></a></p>
+		</div>
+	<?php endif; ?>
 
 	<?php if ( $oria_pending ) : ?>
 		<?php

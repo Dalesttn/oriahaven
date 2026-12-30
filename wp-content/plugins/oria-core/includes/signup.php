@@ -24,6 +24,7 @@ declare(strict_types=1);
 
 namespace Oria\Core\Signup;
 
+use Oria\Core\AutoList;
 use Oria\Core\Ownership;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -111,6 +112,16 @@ function handle(): void {
 		'account_email' => sanitize_email( wp_unslash( (string) ( $_POST['account_email'] ?? '' ) ) ),
 		'authorised'    => ! empty( $_POST['authorised'] ),
 	);
+	if ( AutoList\on() ) {
+		// The short form: a business, its website and an address there.
+		$typed            = sanitize_text_field( wp_unslash( (string) ( $_POST['website'] ?? '' ) ) );
+		$in['website']    = AutoList\tidy_url( $typed );
+		$in['permission'] = $in['authorised'];
+		$in['bad_url']    = '' !== $typed && '' === $in['website'];
+		if ( '' === $in['account_name'] ) {
+			$in['account_name'] = $in['practice_name'];
+		}
+	}
 
 	// An existing account owns anything it submits; only a visitor needs
 	// one built for them.
@@ -144,7 +155,11 @@ function handle(): void {
 	}
 	$token = wp_generate_password( 32, false );
 	set_transient( 'oria_signup_pending_' . $token, $in, CONFIRM_HOURS * HOUR_IN_SECONDS );
-	confirm_email( $in, $token );
+	if ( AutoList\on() ) {
+		AutoList\confirm_mail( $in, $token );
+	} else {
+		confirm_email( $in, $token );
+	}
 	wp_safe_redirect( add_query_arg( 'signup', 'check', page_url() ) );
 	exit;
 }
@@ -231,6 +246,19 @@ function confirm_email( array $in, string $token ): void {
  * @param int $existing The signed-in owner's user id, or 0 for a new account.
  */
 function create( array $in, int $existing ): void {
+	// A business we already list is a claim, not a second listing.
+	if ( AutoList\on() ) {
+		$who = $existing ? get_userdata( $existing ) : null;
+		if ( $who ) {
+			$in['account_name']  = $who->display_name;
+			$in['account_email'] = $who->user_email;
+		}
+		$claim = AutoList\as_claim( $in );
+		if ( '' !== $claim ) {
+			AutoList\done( $claim );
+		}
+	}
+
 	// --- The listing (pending: "approved within 24 hours"). --------------
 	$listing = wp_insert_post(
 		array(
@@ -256,6 +284,9 @@ function create( array $in, int $existing ): void {
 	$fields = array(
 		'phone' => array( $in['phone'], 'field_oria_phone' ),
 	);
+	if ( ! empty( $in['website'] ) ) {
+		\Oria\Core\ListingEditor\write( $listing, 'website', (string) $in['website'] );
+	}
 	foreach ( $fields as $name => $pair ) {
 		if ( '' !== $pair[0] ) {
 			update_post_meta( $listing, $name, $pair[0] );
@@ -298,6 +329,12 @@ function create( array $in, int $existing ): void {
 	update_post_meta( $listing, 'claimed_by', (int) $user_id );
 	update_post_meta( $listing, '_oria_signup', time() );
 
+	// Drafted from their website: the one email they get is "ready to check".
+	if ( $is_new && AutoList\takes( $in ) ) {
+		AutoList\begin( $listing, $in );
+		AutoList\done( 'reading' );
+	}
+
 	received_email( (int) $user_id, $listing, $in, $is_new );
 	admin_email( (int) $user_id, $listing, $in );
 
@@ -333,6 +370,9 @@ function validate( array $in, bool $has_account = false ): array {
 	}
 	if ( ! $in['authorised'] ) {
 		$errors[] = 'authorised';
+	}
+	if ( ! empty( $in['bad_url'] ) ) {
+		$errors[] = 'website';
 	}
 	return $errors;
 }
@@ -567,6 +607,7 @@ function live_body( \WP_Post $post, \WP_User $owner ): string {
 	);
 
 	$body .= \Oria\Core\Share\email_block( $post->ID );
+	$body .= AutoList\password_note( $post->ID );
 	$body .= upgrade_block( $post->ID, $owner->user_email );
 	return $body . __( "\n\nThe Oria Haven team", 'oria' );
 }

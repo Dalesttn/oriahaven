@@ -17,6 +17,8 @@ $oria_key    = sanitize_key( (string) ( $_GET['k'] ?? '' ) );
 // phpcs:enable
 $oria_old = $oria_key ? (array) get_transient( 'oria_signup_' . $oria_key ) : array();
 $oria_v   = static fn( string $k ): string => esc_attr( (string) ( $oria_old[ $k ] ?? '' ) );
+// The short form that drafts the listing from their website (Oria\Core\AutoList).
+$oria_auto = function_exists( '\Oria\Core\AutoList\on' ) && \Oria\Core\AutoList\on();
 
 $oria_error_text = array(
 	'expired'        => __( 'The form sat open too long — please submit it again.', 'oria' ),
@@ -38,6 +40,7 @@ $oria_error_text = array(
 	'photo_size'     => __( 'Each photo must be under 5MB.', 'oria' ),
 	'photo_type'     => __( 'Photos must be image files — JPEG, PNG or WebP.', 'oria' ),
 	'photo_upload'   => __( 'One of the photos failed to upload — please try again.', 'oria' ),
+	'website'        => __( "That website address doesn't look right. Use something like yourpractice.com.au, or leave it blank.", 'oria' ),
 	'server'         => __( 'Something went wrong on our side — please try again in a minute.', 'oria' ),
 	'account_email_domain' => __( "That email address can't receive mail (or is a temporary inbox). Please use an address you check — it's where your listing updates and enquiries go.", 'oria' ),
 	'throttled'      => __( 'Too many sign-ups from here just now. Please try again in an hour.', 'oria' ),
@@ -58,7 +61,7 @@ $oria_regions   = is_wp_error( $oria_regions ) ? array() : $oria_regions;
 	<div style="margin-top:1rem;max-width:56rem">
 		<span class="micro"><?php esc_html_e( 'Free listing, two minutes', 'oria' ); ?></span>
 		<h1 class="h1 pagehead__title"><?php esc_html_e( 'List your practice', 'oria' ); ?></h1>
-		<p class="lede pagehead__lede"><?php esc_html_e( 'Four answers and you are in. We email you a password, and you build the rest of the profile in your own dashboard — category, suburb, address, services, prices, hours and photos — a bit at a time, whenever suits. Free, and it stays free.', 'oria' ); ?></p>
+		<p class="lede pagehead__lede"><?php echo esc_html( $oria_auto ? __( 'Tell us your business name, website and email. We put your listing together from your website and send it to you to check. You approve it, change it, or say no. Free, and it stays free.', 'oria' ) : __( 'Four answers and you are in. We email you a password, and you build the rest of the profile in your own dashboard — category, suburb, address, services, prices, hours and photos — a bit at a time, whenever suits. Free, and it stays free.', 'oria' ) ); ?></p>
 		<p style="margin-top:.9rem;max-width:56ch;color:var(--text-soft)"><?php esc_html_e( 'Listed practices receive enquiries two ways: straight from your profile, and through our matching service — when a visitor tells us what they\'re after, we introduce them to up to three practices that fit. Enquiries land in your inbox with the person\'s details, ready to reply. Free, and we never take a cut of bookings.', 'oria' ); ?></p>
 		<p style="margin-top:.9rem"><a href="#plans"><?php esc_html_e( 'See what a listing costs', 'oria' ); ?> &darr;</a></p>
 	</div>
@@ -107,7 +110,7 @@ $oria_plans = array(
 	<?php if ( $oria_check ) : ?>
 		<div class="card" style="max-width:44rem"><div class="card__body">
 			<h2 class="h3"><?php esc_html_e( 'Check your email to finish', 'oria' ); ?></h2>
-			<p style="margin-top:.6rem;color:var(--text-soft)"><?php esc_html_e( "We've sent you a link to confirm your email address. Click it and we'll set up your account and your listing straight away. The link works for 48 hours; if it hasn't arrived in a few minutes, check your spam folder.", 'oria' ); ?></p>
+			<p style="margin-top:.6rem;color:var(--text-soft)"><?php echo esc_html( $oria_auto ? __( "We've sent you a link to confirm your email address. Open it and press the button, and we'll get started on your listing. The link works for 48 hours; if it hasn't arrived in a few minutes, check your spam folder.", 'oria' ) : __( "We've sent you a link to confirm your email address. Click it and we'll set up your account and your listing straight away. The link works for 48 hours; if it hasn't arrived in a few minutes, check your spam folder.", 'oria' ) ); ?></p>
 		</div></div>
 	<?php elseif ( $oria_done ) : ?>
 		<div class="card" style="max-width:44rem"><div class="card__body">
@@ -134,25 +137,31 @@ $oria_plans = array(
 			<?php wp_nonce_field( 'oria_signup', 'oria_signup_nonce' ); ?>
 			<input type="text" name="oform_website" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 
-			<label class="field"><span class="field__label"><?php esc_html_e( 'Practice name', 'oria' ); ?></span>
+			<label class="field"><span class="field__label"><?php echo esc_html( $oria_auto ? __( 'Business name', 'oria' ) : __( 'Practice name', 'oria' ) ); ?></span>
 				<input class="input" type="text" name="practice_name" required autocomplete="organization" value="<?php echo $oria_v( 'practice_name' ); ?>"></label>
 
+			<?php if ( $oria_auto ) : ?>
+			<label class="field"><span class="field__label"><?php esc_html_e( 'Website', 'oria' ); ?></span>
+				<input class="input" type="text" name="website" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourpractice.com.au" value="<?php echo $oria_v( 'website' ); ?>">
+				<span class="field__help"><?php esc_html_e( 'No website? Leave this blank and you can fill in the listing yourself.', 'oria' ); ?></span></label>
+			<?php else : ?>
 			<div class="row2" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
 				<label class="field"><span class="field__label"><?php esc_html_e( 'Your name', 'oria' ); ?></span>
 					<input class="input" type="text" name="account_name" required autocomplete="name" value="<?php echo $oria_v( 'account_name' ); ?>"></label>
 				<label class="field"><span class="field__label"><?php esc_html_e( 'Phone', 'oria' ); ?></span>
 					<input class="input" type="tel" name="phone" autocomplete="tel" value="<?php echo $oria_v( 'phone' ); ?>"></label>
 			</div>
+			<?php endif; ?>
 
 			<label class="field"><span class="field__label"><?php esc_html_e( 'Business email', 'oria' ); ?></span>
 				<input class="input" type="email" name="account_email" required autocomplete="email" value="<?php echo $oria_v( 'account_email' ); ?>">
-				<span class="field__help"><?php esc_html_e( "Your practice's own address, not Gmail, Outlook or similar. We send your password here, and it is how you sign in.", 'oria' ); ?></span></label>
+				<span class="field__help"><?php echo esc_html( $oria_auto ? __( "Use the address that matches your website, such as you@yourpractice.com.au. That is how we know the website is yours. We can't accept Gmail, Outlook or similar.", 'oria' ) : __( "Your practice's own address, not Gmail, Outlook or similar. We send your password here, and it is how you sign in.", 'oria' ) ); ?></span></label>
 
 			<label class="check" style="align-items:flex-start"><input type="checkbox" name="authorised" value="1" required>
-				<span style="font-size:.875rem"><?php esc_html_e( "I'm authorised to manage this practice's information.", 'oria' ); ?></span></label>
+				<span style="font-size:.875rem"><?php echo esc_html( $oria_auto ? __( "I'm authorised to manage this business's information, and Oria Haven may use the text and photos on our website to make this listing.", 'oria' ) : __( "I'm authorised to manage this practice's information.", 'oria' ) ); ?></span></label>
 
 			<button class="btn btn--dark btn--block" type="submit"><?php esc_html_e( 'Create my listing', 'oria' ); ?></button>
-			<p class="muted" style="font-size:.8125rem"><?php esc_html_e( 'We email your password the moment you submit. The listing is checked by a person before it goes live, usually well inside 24 hours.', 'oria' ); ?></p>
+			<p class="muted" style="font-size:.8125rem"><?php echo esc_html( $oria_auto ? __( 'We email you a link to confirm your address first. Nothing goes public until you have approved it.', 'oria' ) : __( 'We email your password the moment you submit. The listing is checked by a person before it goes live, usually well inside 24 hours.', 'oria' ) ); ?></p>
 		</form>
 	<?php endif; ?>
 </section>
@@ -172,7 +181,7 @@ get_template_part(
 		'faqs'    => array(
 			array(
 				'q' => __( 'How do I list my practice on Oria Haven?', 'oria' ),
-				'a' => __( 'Four answers on this page: your practice name, your name, your email and a phone number. We email you a password straight away, and everything else — category, suburb, address, services, prices, hours, photos — you fill in from your dashboard whenever you like. The listing is reviewed and published within 24 hours, and no card is needed.', 'oria' ),
+				'a' => $oria_auto ? __( 'Fill in your business name, website and email on this page and confirm your email address. We put a listing together from your website and send you a private link to check it. Once you approve it, we have a last look and publish it, usually within 24 hours. No card is needed.', 'oria' ) : __( 'Four answers on this page: your practice name, your name, your email and a phone number. We email you a password straight away, and everything else — category, suburb, address, services, prices, hours, photos — you fill in from your dashboard whenever you like. The listing is reviewed and published within 24 hours, and no card is needed.', 'oria' ),
 			),
 			array(
 				'q' => __( 'What does a listing cost?', 'oria' ),
@@ -192,7 +201,7 @@ get_template_part(
 			),
 			array(
 				'q' => __( 'My practice is already listed. How do I take it over?', 'oria' ),
-				'a' => __( 'Use the claim form rather than this one. Many listings here were built from information practices publish about themselves and are marked Unclaimed until the owner confirms them — claiming one hands you the keys to what is already there, including its address and any reviews.', 'oria' ),
+				'a' => $oria_auto ? __( 'Claim it from the listing itself or with the claim form. If your email address matches the website on the listing, you can confirm the claim yourself from a link we email you. Otherwise a person checks it. If you use this form by mistake we will spot it and treat it as a claim.', 'oria' ) : __( 'Use the claim form rather than this one. Many listings here were built from information practices publish about themselves and are marked Unclaimed until the owner confirms them — claiming one hands you the keys to what is already there, including its address and any reviews.', 'oria' ),
 			),
 			array(
 				'q' => __( 'What happens if I cancel a paid plan?', 'oria' ),
