@@ -135,6 +135,8 @@ while ( have_posts() ) :
 	$oria_practice = function_exists( '\Oria\Core\Categories\primary_for' )
 		? \Oria\Core\Categories\primary_for( $oria_id )
 		: ( wp_get_post_terms( $oria_id, 'practice' )[0] ?? null );
+	// What the breadcrumb and eyebrow link to: an archery club's own category, not its parent.
+	$oria_home_cat = ( function_exists( '\Oria\Core\Seo\activity_term' ) ? \Oria\Core\Seo\activity_term( (int) $oria_id ) : null ) ?? $oria_practice;
 
 	$oria_address  = trim( (string) get_field( 'address', $oria_id ) );
 	$oria_phone    = (string) get_field( 'phone', $oria_id );
@@ -448,9 +450,9 @@ while ( have_posts() ) :
 				<span aria-hidden="true">/</span>
 				<a href="<?php echo esc_url( \Oria\Core\Explore\base_url( $oria_lcity ) ); ?>"><?php echo esc_html( $oria_lname ); ?></a>
 			<?php endif; ?>
-			<?php if ( $oria_practice ) : ?>
+			<?php if ( $oria_home_cat ) : ?>
 				<span aria-hidden="true">/</span>
-				<a href="<?php echo esc_url( (string) get_term_link( $oria_practice ) ); ?>"><?php echo esc_html( \Oria\Theme\tname( $oria_practice ) ); ?></a>
+				<a href="<?php echo esc_url( (string) get_term_link( $oria_home_cat ) ); ?>"><?php echo esc_html( \Oria\Theme\tname( $oria_home_cat ) ); ?></a>
 			<?php endif; ?>
 			<?php if ( $oria_suburb ) : ?>
 				<span aria-hidden="true">/</span>
@@ -534,8 +536,8 @@ while ( have_posts() ) :
 			<div class="xp-hero__text">
 				<?php
 				$oria_eyebrow = array();
-				if ( $oria_practice instanceof WP_Term ) {
-					$oria_eyebrow[] = '<a href="' . esc_url( (string) get_term_link( $oria_practice ) ) . '">' . esc_html( \Oria\Theme\tname( $oria_practice ) ) . '</a>';
+				if ( $oria_home_cat instanceof WP_Term ) {
+					$oria_eyebrow[] = '<a href="' . esc_url( (string) get_term_link( $oria_home_cat ) ) . '">' . esc_html( \Oria\Theme\tname( $oria_home_cat ) ) . '</a>';
 				}
 				if ( '' !== $oria_area_name ) {
 					$oria_eyebrow[] = esc_html( $oria_area_name );

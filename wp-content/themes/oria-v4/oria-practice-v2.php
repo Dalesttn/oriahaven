@@ -2153,6 +2153,12 @@ if ( $oria_cmp && $oria_gcmp ) {
 foreach ( (array) $oria_fg_also as $oria_sa ) {
 	$oria_rd_links[] = array( 'url' => $oria_sa['url'], 'label' => $oria_sa['label'], 'line' => (string) $oria_sa['line'], 'ev' => 'category_see_also_click' );
 }
+// A parent category's own activities (Fitness: archery, padel, swimming lessons).
+if ( $oria_term && ! $oria_facet && ! $oria_area && function_exists( '\Oria\Core\Seo\activity_children' ) && ( ! is_array( $oria_city ) || 'perth' === ( $oria_city['slug'] ?? '' ) ) ) {
+	foreach ( \Oria\Core\Seo\activity_children( $oria_term ) as $oria_kid ) {
+		$oria_rd_links[] = array( 'url' => \Oria\Core\PracticesIndex\category_url( $oria_kid, is_array( $oria_city ) ? $oria_city : null ), 'label' => \Oria\Theme\tname( $oria_kid ), 'line' => '', 'ev' => 'category_child_click' );
+	}
+}
 ?>
 <section class="wrap section floor xc-guide xc-rd<?php echo $oria_rd_links ? ' has-aside' : ''; ?>" id="read">
 	<p class="xc-rd__eyebrow"><?php esc_html_e( 'The guide', 'oria' ); ?></p>

@@ -934,6 +934,13 @@ function title_noun( int $id, string $name ): string {
  * Wembley" -- words nobody looking for archery types.
  */
 function activity_term( int $id ): ?\WP_Term {
+	$slug = \Oria\Core\Primary\of( $id );
+	$term = in_array( $slug, activity_slugs(), true ) ? get_term_by( 'slug', $slug, Taxonomies\PRACTICE ) : null;
+	return $term instanceof \WP_Term ? $term : null;
+}
+
+/** The importer's venue categories, by slug. @return list<string> */
+function activity_slugs(): array {
 	static $places = null;
 	if ( null === $places ) {
 		$places = array();
@@ -944,9 +951,21 @@ function activity_term( int $id ): ?\WP_Term {
 			}
 		}
 	}
-	$slug = \Oria\Core\Primary\of( $id );
-	$term = in_array( $slug, $places, true ) ? get_term_by( 'slug', $slug, Taxonomies\PRACTICE ) : null;
-	return $term instanceof \WP_Term ? $term : null;
+	return $places;
+}
+
+/**
+ * The launched venue categories filed under a parent (Fitness > archery),
+ * so the parent's page links to them. @return list<\WP_Term>
+ */
+function activity_children( \WP_Term $parent ): array {
+	$kids = get_terms( array( 'taxonomy' => Taxonomies\PRACTICE, 'parent' => $parent->term_id, 'hide_empty' => true ) );
+	return is_array( $kids ) ? array_values(
+		array_filter(
+			$kids,
+			static fn( $t ) => in_array( $t->slug, activity_slugs(), true ) && ! ( function_exists( '\Oria\Core\Sources\is_pending' ) && \Oria\Core\Sources\is_pending( $t ) )
+		)
+	) : array();
 }
 
 /**
