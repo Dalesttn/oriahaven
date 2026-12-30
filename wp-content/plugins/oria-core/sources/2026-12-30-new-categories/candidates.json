@@ -109,31 +109,25 @@
    "kind": "place",
    "website": "https://playpadel.com.au/",
    "source_urls": [
-    "https://playpadel.com.au/",
-    "https://playpadel.com.au/about-us/",
-    "https://playpadel.com.au/contact-us/"
+    "https://playpadel.com.au/"
    ],
    "suburb": "Floreat",
    "region": "west",
    "meeting_point": "",
    "address": "Reabold Tennis Club, 24 Oceanic Drive, Floreat WA 6014",
    "meeting_varies": false,
-   "blurb": "The club that brought padel to WA in February 2020, with three outdoor courts at Reabold Tennis Club in Floreat. Anyone can book without joining, and there are social sessions plus individual and group coaching.",
+   "blurb": "The club that brought padel to WA in February 2020, with courts at Reabold Tennis Club in Floreat. Anyone can book without joining, and there are social sessions plus individual and group coaching.",
    "join": {
     "method": "booking",
     "url": "https://playpadel.com.au/"
    },
    "cost": "paid",
    "price_note": "Court hire $48 an hour off-peak, $60 an hour peak; socials from $25 a person",
-   "schedule": "Courts open every day, 7am to 10pm",
+   "schedule": "Courts open every day until 10pm",
    "beginner": "unknown",
    "come_alone": "unknown",
    "tags": [],
    "details": [
-    {
-     "label": "Courts",
-     "value": "3 outdoor"
-    },
     {
      "label": "Equipment",
      "value": "Racquet hire $5"
@@ -144,6 +138,7 @@
     }
    ],
    "flags": [
+    "Street address and phone are from the club contact page, which the import tool could not re-read",
     "Fees list weekday courts from 6am, contact page says 7am"
    ],
    "contact": {
@@ -158,13 +153,13 @@
     },
     {
      "field": "activity",
-     "url": "https://playpadel.com.au/about-us/",
-     "excerpt": "the first padel club in WA, with 3 outdoor courts"
+     "url": "https://playpadel.com.au/",
+     "excerpt": "open for everyone to play and experience padel"
     },
     {
      "field": "location",
-     "url": "https://playpadel.com.au/contact-us/",
-     "excerpt": "24 Oceanic Drive, Floreat WA 6014"
+     "url": "https://playpadel.com.au/",
+     "excerpt": "located within Reabold Tennis Club in Floreat"
     },
     {
      "field": "cost",
@@ -178,18 +173,13 @@
     },
     {
      "field": "schedule",
-     "url": "https://playpadel.com.au/contact-us/",
-     "excerpt": "Monday to Sunday 7 am – 10 pm"
+     "url": "https://playpadel.com.au/",
+     "excerpt": "Weekdays 6 – 9am & 4.30 – 10pm"
     },
     {
      "field": "join",
-     "url": "https://playpadel.com.au/contact-us/",
-     "excerpt": "Booking online is mandatory"
-    },
-    {
-     "field": "detail:Courts",
-     "url": "https://playpadel.com.au/about-us/",
-     "excerpt": "3 outdoor courts"
+     "url": "https://playpadel.com.au/",
+     "excerpt": "Book a Court"
     },
     {
      "field": "detail:Equipment",
@@ -527,13 +517,13 @@
     },
     {
      "field": "cost",
-     "url": "https://adrenalinevault.com.au/",
-     "excerpt": "Casual Day pass $26"
+     "url": "https://adrenalinevault.com.au/pricing/",
+     "excerpt": "$26"
     },
     {
      "field": "price",
      "url": "https://adrenalinevault.com.au/pricing/",
-     "excerpt": "Casual Day Pass (Climb) $26 $24"
+     "excerpt": "Our two week starter pack includes unlimited climbing"
     },
     {
      "field": "schedule",
@@ -1772,8 +1762,7 @@
    "kind": "practice",
    "website": "https://fremantlecounselling.com.au/",
    "source_urls": [
-    "https://fremantlecounselling.com.au/",
-    "https://fremantlecounselling.com.au/contact-us"
+    "https://fremantlecounselling.com.au/"
    ],
    "suburb": "Hamilton Hill",
    "region": "freo",
@@ -1783,7 +1772,7 @@
    "blurb": "A group practice on the edge of Fremantle with psychologists, mental health social workers, psychotherapists and counsellors working side by side. Sessions are offered face to face or by telehealth. One of the founders is not taking new one-on-one clients.",
    "join": {
     "method": "booking",
-    "url": "https://fremantlecounselling.com.au/contact-us"
+    "url": "https://fremantlecounselling.com.au/"
    },
    "cost": "unknown",
    "price_note": "",
@@ -1821,7 +1810,7 @@
     },
     {
      "field": "location",
-     "url": "https://fremantlecounselling.com.au/contact-us",
+     "url": "https://fremantlecounselling.com.au/",
      "excerpt": "5 Rockingham Road Hamilton Hill"
     },
     {
@@ -2132,10 +2121,10 @@
    ]
   },
   {
-   "key": "west-australian-ballet-adult-classes",
+   "key": "west-australian-ballet-maylands",
    "category": "dance",
    "status": "candidate",
-   "name": "West Australian Ballet: Adult Ballet Classes",
+   "name": "West Australian Ballet",
    "kind": "place",
    "website": "https://waballet.com.au/adult-ballet-classes",
    "source_urls": [
@@ -2779,7 +2768,7 @@
     {
      "field": "schedule",
      "url": "https://www.aikidoperth.com.au/",
-     "excerpt": "Sunday 12.30-1.30pm Basics open handed & weapons class"
+     "excerpt": "12.30-1.30pm"
     },
     {
      "field": "join",

@@ -1,510 +1,510 @@
 {
-  "_note": "The five activity categories added on 26 September 2026, and the one file every `wp oria sources` command reads. Four are new practice sub-categories; walking groups REUSES the service term that already existed (walking-groups, #382) and deliberately has no practice term of its own, because a second term for the same idea is the duplicate the brief warned against. Sub-category URLs are flat (/explore/perth/{slug}/), so the parent here is an editorial grouping that can move later without changing any address. Pottery sits under Experiences and NOT under creative, because that category is Creative Therapies -- art and music therapists -- and filing a pottery class there would present an ordinary class as therapy. New terms are created PENDING: noindex, out of every sitemap, out of the navigation, until `wp oria sources launch <slug>` after editorial review. Tags are specialties because goodfor.json (the Move/Connect/Relax chips) is keyed by specialty slugs.",
-  "categories": [
-    {
-      "key": "running",
-      "slug": "running-groups",
-      "name": "Running Groups",
-      "taxonomy": "practice",
-      "parent": "fitness",
-      "kind": "group",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Find a running group that matches your pace, schedule and side of Perth. Compare joining details, costs and beginner options where organisers provide them.",
-      "tags": [
-        {
-          "slug": "social-running",
-          "name": "Social running"
-        },
-        {
-          "slug": "run-walk",
-          "name": "Run/walk"
-        },
-        {
-          "slug": "coached-running",
-          "name": "Coached running"
-        }
-      ],
-      "details": [
-        "Distance",
-        "Pace bands",
-        "Run/walk option",
-        "Meeting point",
-        "When"
-      ],
-      "description": "Running groups in Perth: social runs, run/walk groups and coached sessions, with meeting points, costs and beginner options from each organiser.",
-      "glance": {
-        "eyebrow": "Your run at a glance",
-        "heading": "Know the pace before you head out.",
-        "when": "When to run",
-        "summary": [
-          "Distance",
-          "Pace bands",
-          "recurrence"
-        ]
-      }
-    },
-    {
-      "key": "ocean",
-      "slug": "ocean-swimming",
-      "name": "Ocean Swimming & Social Dips",
-      "taxonomy": "practice",
-      "parent": "nature",
-      "kind": "group",
-      "feelings": [
-        "move",
-        "connect",
-        "recharge"
-      ],
-      "intro": "Explore organised ocean swims and social dips around Perth. Check the session format, swimming requirements and organiser updates before joining.",
-      "tags": [
-        {
-          "slug": "social-dip",
-          "name": "Social dip"
-        },
-        {
-          "slug": "distance-swim",
-          "name": "Distance swim"
-        },
-        {
-          "slug": "coached-swim",
-          "name": "Coached ocean swim"
-        }
-      ],
-      "required_subtype": [
-        "social-dip",
-        "distance-swim",
-        "coached-swim",
-        "unknown"
-      ],
-      "details": [
-        "Format",
-        "Swimming ability",
-        "Distance",
-        "Meeting point",
-        "Supervision",
-        "Equipment",
-        "Weather and cancellations"
-      ],
-      "description": "Ocean swimming and social dip groups around Perth, with session format, swimming ability, meeting point and supervision as each organiser states it.",
-      "glance": {
-        "eyebrow": "Your swim at a glance",
-        "heading": "A little planning. More ocean time.",
-        "when": "When to meet",
-        "summary": [
-          "Distance",
-          "recurrence",
-          "Format"
-        ],
-        "ask_supervision": true,
-        "rename": {
-          "Equipment": "What to bring"
-        }
-      }
-    },
-    {
-      "key": "pickleball",
-      "slug": "pickleball",
-      "name": "Pickleball",
-      "taxonomy": "practice",
-      "parent": "fitness",
-      "kind": "place",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Find places to try pickleball, join a social session or learn the basics. Compare locations, session levels and booking options.",
-      "tags": [
-        {
-          "slug": "come-and-try",
-          "name": "Come and try"
-        },
-        {
-          "slug": "social-play",
-          "name": "Social play"
-        },
-        {
-          "slug": "pickleball-lessons",
-          "name": "Pickleball lessons"
-        }
-      ],
-      "details": [
-        "Session levels",
-        "Setting",
-        "Equipment",
-        "Pricing basis"
-      ],
-      "description": "Where to play pickleball in Perth: social sessions, come-and-try and lessons, with venues, session levels, equipment and prices.",
-      "glance": {
-        "eyebrow": "Your session at a glance",
-        "heading": "Know the session before you arrive.",
-        "when": "Session times",
-        "summary": [
-          "Session levels",
-          "Duration",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "creative",
-      "slug": "creative-workshops",
-      "name": "Pottery & Creative Workshops",
-      "taxonomy": "practice",
-      "parent": "experiences",
-      "kind": "place",
-      "feelings": [
-        "relax",
-        "reset",
-        "connect"
-      ],
-      "intro": "Make time for something creative. Explore pottery and hands-on workshops, with practical details on materials, session formats and booking.",
-      "tags": [
-        {
-          "slug": "pottery",
-          "name": "Pottery & ceramics"
-        },
-        {
-          "slug": "wheel-throwing",
-          "name": "Wheel throwing"
-        },
-        {
-          "slug": "hand-building",
-          "name": "Hand-building"
-        },
-        {
-          "slug": "painting-workshops",
-          "name": "Painting workshops"
-        }
-      ],
-      "details": [
-        "Medium",
-        "Suitability",
-        "Duration",
-        "Materials",
-        "Firing and collection"
-      ],
-      "description": "Pottery and creative workshops in Perth for adults: wheel throwing, hand-building and painting, with prices, class lengths and booking links.",
-      "glance": {
-        "eyebrow": "Your workshop at a glance",
-        "heading": "What to expect in the studio.",
-        "when": "Workshop times",
-        "summary": [
-          "Medium",
-          "Duration",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "walking",
-      "slug": "walking-groups",
-      "name": "Walking Groups",
-      "taxonomy": "service",
-      "reuse_term_id": 382,
-      "home": "community",
-      "kind": "group",
-      "feelings": [
-        "move",
-        "connect",
-        "relax"
-      ],
-      "intro": "Find company for your next walk. Explore local groups and compare meeting points, walking distances and joining details.",
-      "tags": [],
-      "details": [
-        "Distance",
-        "Terrain",
-        "Pace",
-        "Meeting point",
-        "Accessibility",
-        "Dogs and prams",
-        "When"
-      ],
-      "glance": {
-        "eyebrow": "Your walk at a glance",
-        "heading": "Where to meet, and how far.",
-        "when": "When to meet",
-        "summary": [
-          "Distance",
-          "Pace",
-          "recurrence"
-        ]
-      }
-    },
-    {
-      "key": "creative-therapy",
-      "slug": "creative",
-      "name": "Creative Therapies",
-      "taxonomy": "practice",
-      "reuse_term_id": 223,
-      "kind": "practice",
-      "feelings": [
-        "reset",
-        "relax",
-        "connect"
-      ],
-      "intro": "Find creative arts therapists around Perth: art, music, dance-movement and drama therapy, with who each practitioner works with and how sessions are booked.",
-      "tags": [
-        {
-          "slug": "art-therapy",
-          "name": "Art therapy"
-        },
-        {
-          "slug": "music-therapy",
-          "name": "Music therapy"
-        },
-        {
-          "slug": "dance-movement",
-          "name": "Dance & movement"
-        },
-        {
-          "slug": "drama-therapy",
-          "name": "Drama therapy"
-        }
-      ],
-      "details": [
-        "Modality",
-        "Who it's for",
-        "Session format",
-        "Registration"
-      ]
-    },
-    {
-      "key": "health-stores",
-      "slug": "health-food-stores",
-      "name": "Health Food Stores",
-      "taxonomy": "practice",
-      "parent": "nutrition",
-      "kind": "place",
-      "feelings": [
-        "recharge",
-        "reset"
-      ],
-      "intro": "Find independent health food stores around Perth: organic produce, bulk and refill aisles, supplements and allergy-friendly ranges, with what each store stocks and how to shop.",
-      "description": "Independent health food stores in Perth: organic produce, bulk and refill, supplements, gluten-free and plant-based ranges, in-store naturopaths and cafés, with hours and delivery options.",
-      "tags": [
-        {
-          "slug": "organic-produce",
-          "name": "Organic produce"
-        },
-        {
-          "slug": "bulk-refill",
-          "name": "Bulk & refill"
-        },
-        {
-          "slug": "supplements",
-          "name": "Supplements & vitamins"
-        },
-        {
-          "slug": "in-store-naturopath",
-          "name": "Naturopath in store"
-        },
-        {
-          "slug": "store-cafe",
-          "name": "Café on site"
-        }
-      ],
-      "details": [
-        "Range",
-        "Bulk & refill",
-        "Dietary ranges",
-        "Practitioner in store",
-        "Café",
-        "Delivery & click-and-collect"
-      ],
-      "glance": {
-        "eyebrow": "The store at a glance",
-        "heading": "Know what's on the shelves before you go.",
-        "when": "Opening hours",
-        "summary": [
-          "Range",
-          "Bulk & refill",
-          "Delivery & click-and-collect"
-        ],
-        "prep_heading": "Good to know",
-        "source_note": "Stores change their range and hours — check with the store before a special trip.",
-        "link_note": "(opens the store’s website in a new tab)",
-        "hide_cost": true
-      }
-    },
-    {
-      "key": "padel",
-      "slug": "padel",
-      "name": "Padel",
-      "taxonomy": "practice",
-      "parent": "fitness",
-      "kind": "place",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Padel is played in doubles on a small walled court, with a solid racket and a ball much like a tennis ball. Compare Perth courts by hours, price, racquet hire and whether they run sessions for first-timers.",
-      "tags": [],
-      "details": [
-        "Courts",
-        "Equipment",
-        "Coaching and socials"
-      ],
-      "description": "Where to play padel in Perth: courts to hire, what they cost, racquet hire, coaching and social sessions for beginners.",
-      "glance": {
-        "eyebrow": "Your court at a glance",
-        "heading": "Know the court before you book.",
-        "when": "Court hours",
-        "summary": [
-          "Courts",
-          "Equipment",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "climbing",
-      "slug": "rock-climbing",
-      "name": "Rock Climbing & Bouldering",
-      "taxonomy": "practice",
-      "parent": "fitness",
-      "kind": "place",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Bouldering is climbing low walls over soft mats with no rope. Top rope and lead climbing go higher, with a harness and someone holding the other end. Compare Perth gyms by climbing style, day entry and gear hire.",
-      "tags": [],
-      "details": [
-        "Climbing styles",
-        "Gear hire"
-      ],
-      "description": "Indoor rock climbing and bouldering gyms in Perth: climbing styles, day pass prices, shoe and harness hire, and options for beginners.",
-      "glance": {
-        "eyebrow": "Your climb at a glance",
-        "heading": "What to expect at the wall.",
-        "when": "Opening hours",
-        "summary": [
-          "Climbing styles",
-          "Gear hire",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "horse-riding",
-      "slug": "horse-riding",
-      "name": "Horse Riding",
-      "taxonomy": "practice",
-      "parent": "experiences",
-      "kind": "place",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Most Perth riding schools start newcomers with a private or small-group lesson in an arena before heading out on a trail. Compare lesson types, starting ages and prices, and check weight limits before you book.",
-      "tags": [],
-      "details": [
-        "Lesson types",
-        "Ages",
-        "Trail rides"
-      ],
-      "description": "Horse riding lessons and trail rides around Perth: riding schools for beginners, adults and children, with ages, lesson types and prices.",
-      "glance": {
-        "eyebrow": "Your ride at a glance",
-        "heading": "Know before you saddle up.",
-        "when": "Lesson times",
-        "summary": [
-          "Lesson types",
-          "Ages",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "counselling",
-      "slug": "counselling",
-      "name": "Counselling",
-      "taxonomy": "practice",
-      "parent": "mind",
-      "kind": "practice",
-      "feelings": [
-        "reset"
-      ],
-      "intro": "Counsellors, psychotherapists and psychologists train differently, so it is worth asking about someone's background as well as their fee. Compare Perth practices by who they see, session price and whether they offer online appointments. This page is a directory, not a crisis service: in an emergency call 000, or call Lifeline on 13 11 14 at any time.",
-      "tags": [],
-      "details": [
-        "Who it is for",
-        "Online sessions"
-      ],
-      "description": "Counselling in Perth for individuals, couples and families: practices by suburb, session fees where published, and online appointments.",
-      "glance": {
-        "eyebrow": "The practice at a glance",
-        "heading": "Before you make contact.",
-        "when": "Appointment times",
-        "summary": [
-          "Who it is for",
-          "Online sessions",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "dance",
-      "slug": "dance-classes",
-      "name": "Dance Classes",
-      "taxonomy": "practice",
-      "parent": "fitness",
-      "kind": "place",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Adult dance classes in Perth run from salsa and tango to ballet and hip hop. Some let you turn up casually, others run as short courses, and many don't need you to bring a partner. Compare styles, levels and prices.",
-      "tags": [],
-      "details": [
-        "Styles",
-        "Ages",
-        "Booking"
-      ],
-      "description": "Adult dance classes in Perth: salsa, bachata, ballroom, tango, ballet and hip hop, with beginner options, prices and whether you need a partner.",
-      "glance": {
-        "eyebrow": "Your class at a glance",
-        "heading": "Know the class before you go.",
-        "when": "Class times",
-        "summary": [
-          "Styles",
-          "Ages",
-          "cost"
-        ]
-      }
-    },
-    {
-      "key": "martial-arts",
-      "slug": "martial-arts",
-      "name": "Martial Arts & Boxing",
-      "taxonomy": "practice",
-      "parent": "fitness",
-      "kind": "place",
-      "feelings": [
-        "move",
-        "connect"
-      ],
-      "intro": "Boxing, Muay Thai, jiu-jitsu, aikido and Krav Maga ask very different things of a beginner. Compare Perth gyms and dojos by style, starting age and what a first visit costs. Many offer a trial class.",
-      "tags": [],
-      "details": [
-        "Styles",
-        "Ages",
-        "First visit"
-      ],
-      "description": "Martial arts and boxing classes in Perth: Muay Thai, Brazilian jiu-jitsu, aikido, Krav Maga and more, with trial classes, ages and prices.",
-      "glance": {
-        "eyebrow": "Your class at a glance",
-        "heading": "Know the gym before you train.",
-        "when": "Class times",
-        "summary": [
-          "Styles",
-          "Ages",
-          "cost"
-        ]
-      }
-    }
-  ]
+	"_note": "The five activity categories added on 26 September 2026, and the one file every `wp oria sources` command reads. Four are new practice sub-categories; walking groups REUSES the service term that already existed (walking-groups, #382) and deliberately has no practice term of its own, because a second term for the same idea is the duplicate the brief warned against. Sub-category URLs are flat (/explore/perth/{slug}/), so the parent here is an editorial grouping that can move later without changing any address. Pottery sits under Experiences and NOT under creative, because that category is Creative Therapies -- art and music therapists -- and filing a pottery class there would present an ordinary class as therapy. New terms are created PENDING: noindex, out of every sitemap, out of the navigation, until `wp oria sources launch <slug>` after editorial review. Tags are specialties because goodfor.json (the Move/Connect/Relax chips) is keyed by specialty slugs.",
+	"categories": [
+		{
+			"key": "running",
+			"slug": "running-groups",
+			"name": "Running Groups",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "group",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Find a running group that matches your pace, schedule and side of Perth. Compare joining details, costs and beginner options where organisers provide them.",
+			"tags": [
+				{
+					"slug": "social-running",
+					"name": "Social running"
+				},
+				{
+					"slug": "run-walk",
+					"name": "Run/walk"
+				},
+				{
+					"slug": "coached-running",
+					"name": "Coached running"
+				}
+			],
+			"details": [
+				"Distance",
+				"Pace bands",
+				"Run/walk option",
+				"Meeting point",
+				"When"
+			],
+			"description": "Running groups in Perth: social runs, run/walk groups and coached sessions, with meeting points, costs and beginner options from each organiser.",
+			"glance": {
+				"eyebrow": "Your run at a glance",
+				"heading": "Know the pace before you head out.",
+				"when": "When to run",
+				"summary": [
+					"Distance",
+					"Pace bands",
+					"recurrence"
+				]
+			}
+		},
+		{
+			"key": "ocean",
+			"slug": "ocean-swimming",
+			"name": "Ocean Swimming & Social Dips",
+			"taxonomy": "practice",
+			"parent": "nature",
+			"kind": "group",
+			"feelings": [
+				"move",
+				"connect",
+				"recharge"
+			],
+			"intro": "Explore organised ocean swims and social dips around Perth. Check the session format, swimming requirements and organiser updates before joining.",
+			"tags": [
+				{
+					"slug": "social-dip",
+					"name": "Social dip"
+				},
+				{
+					"slug": "distance-swim",
+					"name": "Distance swim"
+				},
+				{
+					"slug": "coached-swim",
+					"name": "Coached ocean swim"
+				}
+			],
+			"required_subtype": [
+				"social-dip",
+				"distance-swim",
+				"coached-swim",
+				"unknown"
+			],
+			"details": [
+				"Format",
+				"Swimming ability",
+				"Distance",
+				"Meeting point",
+				"Supervision",
+				"Equipment",
+				"Weather and cancellations"
+			],
+			"description": "Ocean swimming and social dip groups around Perth, with session format, swimming ability, meeting point and supervision as each organiser states it.",
+			"glance": {
+				"eyebrow": "Your swim at a glance",
+				"heading": "A little planning. More ocean time.",
+				"when": "When to meet",
+				"summary": [
+					"Distance",
+					"recurrence",
+					"Format"
+				],
+				"ask_supervision": true,
+				"rename": {
+					"Equipment": "What to bring"
+				}
+			}
+		},
+		{
+			"key": "pickleball",
+			"slug": "pickleball",
+			"name": "Pickleball",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Find places to try pickleball, join a social session or learn the basics. Compare locations, session levels and booking options.",
+			"tags": [
+				{
+					"slug": "come-and-try",
+					"name": "Come and try"
+				},
+				{
+					"slug": "social-play",
+					"name": "Social play"
+				},
+				{
+					"slug": "pickleball-lessons",
+					"name": "Pickleball lessons"
+				}
+			],
+			"details": [
+				"Session levels",
+				"Setting",
+				"Equipment",
+				"Pricing basis"
+			],
+			"description": "Where to play pickleball in Perth: social sessions, come-and-try and lessons, with venues, session levels, equipment and prices.",
+			"glance": {
+				"eyebrow": "Your session at a glance",
+				"heading": "Know the session before you arrive.",
+				"when": "Session times",
+				"summary": [
+					"Session levels",
+					"Duration",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "creative",
+			"slug": "creative-workshops",
+			"name": "Pottery & Creative Workshops",
+			"taxonomy": "practice",
+			"parent": "experiences",
+			"kind": "place",
+			"feelings": [
+				"relax",
+				"reset",
+				"connect"
+			],
+			"intro": "Make time for something creative. Explore pottery and hands-on workshops, with practical details on materials, session formats and booking.",
+			"tags": [
+				{
+					"slug": "pottery",
+					"name": "Pottery & ceramics"
+				},
+				{
+					"slug": "wheel-throwing",
+					"name": "Wheel throwing"
+				},
+				{
+					"slug": "hand-building",
+					"name": "Hand-building"
+				},
+				{
+					"slug": "painting-workshops",
+					"name": "Painting workshops"
+				}
+			],
+			"details": [
+				"Medium",
+				"Suitability",
+				"Duration",
+				"Materials",
+				"Firing and collection"
+			],
+			"description": "Pottery and creative workshops in Perth for adults: wheel throwing, hand-building and painting, with prices, class lengths and booking links.",
+			"glance": {
+				"eyebrow": "Your workshop at a glance",
+				"heading": "What to expect in the studio.",
+				"when": "Workshop times",
+				"summary": [
+					"Medium",
+					"Duration",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "walking",
+			"slug": "walking-groups",
+			"name": "Walking Groups",
+			"taxonomy": "service",
+			"reuse_term_id": 382,
+			"home": "community",
+			"kind": "group",
+			"feelings": [
+				"move",
+				"connect",
+				"relax"
+			],
+			"intro": "Find company for your next walk. Explore local groups and compare meeting points, walking distances and joining details.",
+			"tags": [],
+			"details": [
+				"Distance",
+				"Terrain",
+				"Pace",
+				"Meeting point",
+				"Accessibility",
+				"Dogs and prams",
+				"When"
+			],
+			"glance": {
+				"eyebrow": "Your walk at a glance",
+				"heading": "Where to meet, and how far.",
+				"when": "When to meet",
+				"summary": [
+					"Distance",
+					"Pace",
+					"recurrence"
+				]
+			}
+		},
+		{
+			"key": "creative-therapy",
+			"slug": "creative",
+			"name": "Creative Therapies",
+			"taxonomy": "practice",
+			"reuse_term_id": 223,
+			"kind": "practice",
+			"feelings": [
+				"reset",
+				"relax",
+				"connect"
+			],
+			"intro": "Find creative arts therapists around Perth: art, music, dance-movement and drama therapy, with who each practitioner works with and how sessions are booked.",
+			"tags": [
+				{
+					"slug": "art-therapy",
+					"name": "Art therapy"
+				},
+				{
+					"slug": "music-therapy",
+					"name": "Music therapy"
+				},
+				{
+					"slug": "dance-movement",
+					"name": "Dance & movement"
+				},
+				{
+					"slug": "drama-therapy",
+					"name": "Drama therapy"
+				}
+			],
+			"details": [
+				"Modality",
+				"Who it's for",
+				"Session format",
+				"Registration"
+			]
+		},
+		{
+			"key": "health-stores",
+			"slug": "health-food-stores",
+			"name": "Health Food Stores",
+			"taxonomy": "practice",
+			"parent": "nutrition",
+			"kind": "place",
+			"feelings": [
+				"recharge",
+				"reset"
+			],
+			"intro": "Find independent health food stores around Perth: organic produce, bulk and refill aisles, supplements and allergy-friendly ranges, with what each store stocks and how to shop.",
+			"description": "Independent health food stores in Perth: organic produce, bulk and refill, supplements, gluten-free and plant-based ranges, in-store naturopaths and cafés, with hours and delivery options.",
+			"tags": [
+				{
+					"slug": "organic-produce",
+					"name": "Organic produce"
+				},
+				{
+					"slug": "bulk-refill",
+					"name": "Bulk & refill"
+				},
+				{
+					"slug": "supplements",
+					"name": "Supplements & vitamins"
+				},
+				{
+					"slug": "in-store-naturopath",
+					"name": "Naturopath in store"
+				},
+				{
+					"slug": "store-cafe",
+					"name": "Café on site"
+				}
+			],
+			"details": [
+				"Range",
+				"Bulk & refill",
+				"Dietary ranges",
+				"Practitioner in store",
+				"Café",
+				"Delivery & click-and-collect"
+			],
+			"glance": {
+				"eyebrow": "The store at a glance",
+				"heading": "Know what's on the shelves before you go.",
+				"when": "Opening hours",
+				"summary": [
+					"Range",
+					"Bulk & refill",
+					"Delivery & click-and-collect"
+				],
+				"prep_heading": "Good to know",
+				"source_note": "Stores change their range and hours — check with the store before a special trip.",
+				"link_note": "(opens the store’s website in a new tab)",
+				"hide_cost": true
+			}
+		},
+		{
+			"key": "padel",
+			"slug": "padel",
+			"name": "Padel",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Padel is played in doubles on a small walled court, with a solid racket and a ball much like a tennis ball. Compare Perth courts by hours, price, racquet hire and whether they run sessions for first-timers.",
+			"tags": [],
+			"details": [
+				"Courts",
+				"Equipment",
+				"Coaching and socials"
+			],
+			"description": "Where to play padel in Perth: courts to hire, what they cost, racquet hire, coaching and social sessions for beginners.",
+			"glance": {
+				"eyebrow": "Your court at a glance",
+				"heading": "Know the court before you book.",
+				"when": "Court hours",
+				"summary": [
+					"Courts",
+					"Equipment",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "climbing",
+			"slug": "rock-climbing",
+			"name": "Rock Climbing & Bouldering",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Bouldering is climbing low walls over soft mats with no rope. Top rope and lead climbing go higher, with a harness and someone holding the other end. Compare Perth gyms by climbing style, day entry and gear hire.",
+			"tags": [],
+			"details": [
+				"Climbing styles",
+				"Gear hire"
+			],
+			"description": "Indoor rock climbing and bouldering gyms in Perth: climbing styles, day pass prices, shoe and harness hire, and options for beginners.",
+			"glance": {
+				"eyebrow": "Your climb at a glance",
+				"heading": "What to expect at the wall.",
+				"when": "Opening hours",
+				"summary": [
+					"Climbing styles",
+					"Gear hire",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "horse-riding",
+			"slug": "horse-riding",
+			"name": "Horse Riding",
+			"taxonomy": "practice",
+			"parent": "experiences",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Most Perth riding schools start newcomers with a private or small-group lesson in an arena before heading out on a trail. Compare lesson types, starting ages and prices, and check weight limits before you book.",
+			"tags": [],
+			"details": [
+				"Lesson types",
+				"Ages",
+				"Trail rides"
+			],
+			"description": "Horse riding lessons and trail rides around Perth: riding schools for beginners, adults and children, with ages, lesson types and prices.",
+			"glance": {
+				"eyebrow": "Your ride at a glance",
+				"heading": "Know before you saddle up.",
+				"when": "Lesson times",
+				"summary": [
+					"Lesson types",
+					"Ages",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "counselling",
+			"slug": "counselling",
+			"name": "Counselling",
+			"taxonomy": "practice",
+			"parent": "mind",
+			"kind": "practice",
+			"feelings": [
+				"reset"
+			],
+			"intro": "Counsellors, psychotherapists and psychologists train differently, so it is worth asking about someone's background as well as their fee. Compare Perth practices by who they see, session price and whether they offer online appointments. This page is a directory, not a crisis service: in an emergency call 000, or call Lifeline on 13 11 14 at any time.",
+			"tags": [],
+			"details": [
+				"Who it is for",
+				"Online sessions"
+			],
+			"description": "Counselling in Perth for individuals, couples and families: practices by suburb, session fees where published, and online appointments.",
+			"glance": {
+				"eyebrow": "The practice at a glance",
+				"heading": "Before you make contact.",
+				"when": "Appointment times",
+				"summary": [
+					"Who it is for",
+					"Online sessions",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "dance",
+			"slug": "dance-classes",
+			"name": "Dance Classes",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Adult dance classes in Perth run from salsa and tango to ballet and hip hop. Some let you turn up casually, others run as short courses, and many don't need you to bring a partner. Compare styles, levels and prices.",
+			"tags": [],
+			"details": [
+				"Styles",
+				"Ages",
+				"Booking"
+			],
+			"description": "Adult dance classes in Perth: salsa, bachata, ballroom, tango, ballet and hip hop, with beginner options, prices and whether you need a partner.",
+			"glance": {
+				"eyebrow": "Your class at a glance",
+				"heading": "Know the class before you go.",
+				"when": "Class times",
+				"summary": [
+					"Styles",
+					"Ages",
+					"cost"
+				]
+			}
+		},
+		{
+			"key": "martial-arts",
+			"slug": "martial-arts",
+			"name": "Martial Arts & Boxing",
+			"taxonomy": "practice",
+			"parent": "fitness",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Boxing, Muay Thai, jiu-jitsu, aikido and Krav Maga ask very different things of a beginner. Compare Perth gyms and dojos by style, starting age and what a first visit costs. Many offer a trial class.",
+			"tags": [],
+			"details": [
+				"Styles",
+				"Ages",
+				"First visit"
+			],
+			"description": "Martial arts and boxing classes in Perth: Muay Thai, Brazilian jiu-jitsu, aikido, Krav Maga and more, with trial classes, ages and prices.",
+			"glance": {
+				"eyebrow": "Your class at a glance",
+				"heading": "Know the gym before you train.",
+				"when": "Class times",
+				"summary": [
+					"Styles",
+					"Ages",
+					"cost"
+				]
+			}
+		}
+	]
 }

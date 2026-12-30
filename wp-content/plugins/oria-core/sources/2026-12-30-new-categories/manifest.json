@@ -19,9 +19,7 @@
    "type": "studio-site",
    "decision": "fetch",
    "urls": [
-    "https://playpadel.com.au/",
-    "https://playpadel.com.au/about-us/",
-    "https://playpadel.com.au/contact-us/"
+    "https://playpadel.com.au/"
    ],
    "reason": "Practice's own site; every quoted page listed."
   },
@@ -225,8 +223,7 @@
    "type": "studio-site",
    "decision": "fetch",
    "urls": [
-    "https://fremantlecounselling.com.au/",
-    "https://fremantlecounselling.com.au/contact-us"
+    "https://fremantlecounselling.com.au/"
    ],
    "reason": "Practice's own site; every quoted page listed."
   },
