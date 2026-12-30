@@ -640,6 +640,7 @@ function map(): array {
 			'icon'  => 'chart-line',
 			'tiles' => array(
 				array( __( 'Subscribers', 'oria' ), __( 'Offers and weekend lists', 'oria' ), 'page:oria-subscribers' ),
+				array( __( 'Oria Digital banners', 'oria' ), __( 'Your own promotions: views and clicks', 'oria' ), 'page:oria-studio-cards' ),
 				array( __( 'Click report', 'oria' ), __( 'What visitors tap on listings', 'oria' ), 'page:oria-click-report' ),
 				array( __( 'Search log', 'oria' ), __( 'What people look for', 'oria' ), 'page:oria-search-log' ),
 				array( __( 'Impact reports', 'oria' ), __( 'Monthly reports to owners', 'oria' ), 'page:oria-impact-reports' ),
