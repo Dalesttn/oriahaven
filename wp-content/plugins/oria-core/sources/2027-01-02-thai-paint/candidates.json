@@ -1,0 +1,653 @@
+{
+ "batch": "2027-01-02-thai-paint",
+ "_note": "Thai massage clinics and paint and sip studios, Perth. Facts from each business's own site, read 1 January 2027; excerpts verbatim.",
+ "candidates": [
+  {
+   "key": "house-of-thai-massage",
+   "category": "thai-massage",
+   "status": "candidate",
+   "name": "House of Thai Massage",
+   "kind": "practice",
+   "website": "https://houseofthaimassage.com.au/",
+   "source_urls": [
+    "https://houseofthaimassage.com.au/",
+    "https://houseofthaimassage.com.au/services/",
+    "https://houseofthaimassage.com.au/contact/"
+   ],
+   "suburb": "Joondalup",
+   "region": "north",
+   "meeting_point": "",
+   "address": "92 Reid Promenade, Joondalup WA 6027",
+   "meeting_varies": false,
+   "blurb": "A Thai massage clinic on Reid Promenade in Joondalup. Traditional Thai massage is done without oil and sits on the menu beside remedial, hot stone, Thai oil, deep tissue, pregnancy and foot massage, in sessions from 30 minutes to two hours. Open Monday to Saturday.",
+   "join": {
+    "method": "booking",
+    "url": "https://houseofthaimassage.com.au/contact/"
+   },
+   "cost": "paid",
+   "price_note": "Traditional Thai, remedial or hot stone massage: $75 for 30 minutes, $115 an hour, $160 for 90 minutes; relaxation massage $100 an hour",
+   "price_from": 115,
+   "schedule": "Monday to Saturday, 9am to 7pm; closed Sunday",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [
+    "thai-massage"
+   ],
+   "details": [],
+   "flags": [
+    "Site advertises 5% off a first online booking on one page and 25% off on another; neither recorded"
+   ],
+   "contact": {
+    "email": "admin@houseofthaimassage.com.au",
+    "phone": "0431 908 756"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://houseofthaimassage.com.au/",
+     "excerpt": "House of Thai Massage"
+    },
+    {
+     "field": "activity",
+     "url": "https://houseofthaimassage.com.au/services/",
+     "excerpt": "From Traditional Thai and Remedial Massage to Hot Stone, Aromatherapy, Foot Reflexology and Lymphatic Drain Massage"
+    },
+    {
+     "field": "location",
+     "url": "https://houseofthaimassage.com.au/contact/",
+     "excerpt": "92 Reid Promenade"
+    },
+    {
+     "field": "cost",
+     "url": "https://houseofthaimassage.com.au/services/",
+     "excerpt": "60 min — $115"
+    },
+    {
+     "field": "price",
+     "url": "https://houseofthaimassage.com.au/services/",
+     "excerpt": "90 min — $160"
+    },
+    {
+     "field": "schedule",
+     "url": "https://houseofthaimassage.com.au/contact/",
+     "excerpt": "9: 00 AM - 7: 00 PM"
+    },
+    {
+     "field": "join",
+     "url": "https://houseofthaimassage.com.au/contact/",
+     "excerpt": "Book An Appointment"
+    },
+    {
+     "field": "tag:thai-massage",
+     "url": "https://houseofthaimassage.com.au/services/",
+     "excerpt": "Traditional Thai Massage"
+    }
+   ]
+  },
+  {
+   "key": "sukhothai",
+   "category": "thai-massage",
+   "status": "candidate",
+   "name": "Sukhothai Traditional Thai Massage",
+   "kind": "practice",
+   "website": "https://sukhothaimassage.com.au/",
+   "source_urls": [
+    "https://sukhothaimassage.com.au/",
+    "https://sukhothaimassage.com.au/services/",
+    "https://sukhothaimassage.com.au/our-locations/",
+    "https://sukhothaimassage.com.au/faqs/"
+   ],
+   "suburb": "Perth CBD",
+   "region": "central",
+   "meeting_point": "",
+   "address": "239 Adelaide Terrace, Perth WA 6004",
+   "meeting_varies": false,
+   "blurb": "A Thai massage clinic on Adelaide Terrace in the city, with sister clinics in Highgate, South Perth, Northbridge and East Perth. Traditional Thai massage is done clothed on a mat or low table; the menu also covers oil, remedial, deep tissue and hot stone massage and a head spa treatment. Open seven days.",
+   "join": {
+    "method": "booking",
+    "url": "https://sukhothaimassage.com.au/booking/"
+   },
+   "cost": "paid",
+   "price_note": "Traditional Thai massage: $60 for 30 minutes, $100 an hour, $145 for 90 minutes; remedial $120 an hour; head spa treatment $119 an hour",
+   "price_from": 100,
+   "schedule": "Every day, 9am to 8pm",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [
+    "thai-massage"
+   ],
+   "details": [
+    {
+     "label": "Other locations",
+     "value": "Highgate, South Perth, Northbridge and East Perth"
+    }
+   ],
+   "flags": [
+    "The Thai massage page still shows older prices ($85 an hour); the services page, which matches the home page, says $100"
+   ],
+   "contact": {
+    "email": "",
+    "phone": "0477 648 776"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://sukhothaimassage.com.au/services/",
+     "excerpt": "Sukhothai Traditional Thai Massage"
+    },
+    {
+     "field": "activity",
+     "url": "https://sukhothaimassage.com.au/services/",
+     "excerpt": "From traditional Thai massage to indulgent hot stone therapy"
+    },
+    {
+     "field": "location",
+     "url": "https://sukhothaimassage.com.au/our-locations/",
+     "excerpt": "239 Adelaide Terrace, Perth WA 6004"
+    },
+    {
+     "field": "cost",
+     "url": "https://sukhothaimassage.com.au/services/",
+     "excerpt": "60 mins"
+    },
+    {
+     "field": "price",
+     "url": "https://sukhothaimassage.com.au/services/",
+     "excerpt": "$145"
+    },
+    {
+     "field": "schedule",
+     "url": "https://sukhothaimassage.com.au/our-locations/",
+     "excerpt": "9:00 AM – 8:00 PM (All locations)"
+    },
+    {
+     "field": "join",
+     "url": "https://sukhothaimassage.com.au/our-locations/",
+     "excerpt": "use our convenient online booking system"
+    },
+    {
+     "field": "tag:thai-massage",
+     "url": "https://sukhothaimassage.com.au/services/",
+     "excerpt": "Traditional Thai Massage"
+    },
+    {
+     "field": "detail:Other locations",
+     "url": "https://sukhothaimassage.com.au/our-locations/",
+     "excerpt": "125 Hill Street, East Perth WA 6004"
+    }
+   ]
+  },
+  {
+   "key": "cabernet-canvas",
+   "category": "paint-and-sip",
+   "status": "candidate",
+   "name": "Cabernet & Canvas",
+   "kind": "place",
+   "website": "https://cabernetandcanvas.com.au/",
+   "source_urls": [
+    "https://cabernetandcanvas.com.au/",
+    "https://cabernetandcanvas.com.au/the-studio/",
+    "https://cabernetandcanvas.com.au/faq/"
+   ],
+   "suburb": "Myaree",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "2/17 Hulme Court, Myaree WA 6154",
+   "meeting_varies": false,
+   "blurb": "Step-by-step paint and sip classes at a studio in Myaree and at pubs and venues around Perth, from Fremantle to Guildford. An artist leads the room through one painting in two to three hours. The studio is BYO; at a licensed venue the ticket includes a $15 voucher instead.",
+   "join": {
+    "method": "booking",
+    "url": "https://cabernetandcanvas.com.au/public-classes/"
+   },
+   "cost": "paid",
+   "price_note": "Public classes at the Myaree studio $69 plus booking fee",
+   "price_from": 69,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Class length",
+     "value": "2 to 3 hours"
+    },
+    {
+     "label": "Food and drink",
+     "value": "Studio is BYO; pub classes include a $15 venue voucher"
+    },
+    {
+     "label": "Ages",
+     "value": "7 and over recommended; under 18s with a parent or guardian"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "hello@cabernetandcanvas.com.au",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://cabernetandcanvas.com.au/faq/",
+     "excerpt": "Cabernet & Canvas"
+    },
+    {
+     "field": "activity",
+     "url": "https://cabernetandcanvas.com.au/",
+     "excerpt": "We teach you step-by-step how to recreate a painting on canvas."
+    },
+    {
+     "field": "location",
+     "url": "https://cabernetandcanvas.com.au/the-studio/",
+     "excerpt": "2/17 Hulme Court, Myaree"
+    },
+    {
+     "field": "cost",
+     "url": "https://cabernetandcanvas.com.au/",
+     "excerpt": "$69.00"
+    },
+    {
+     "field": "price",
+     "url": "https://cabernetandcanvas.com.au/",
+     "excerpt": "$69.00"
+    },
+    {
+     "field": "join",
+     "url": "https://cabernetandcanvas.com.au/",
+     "excerpt": "Find a public class"
+    },
+    {
+     "field": "detail:Class length",
+     "url": "https://cabernetandcanvas.com.au/faq/",
+     "excerpt": "Classes last two to three hours"
+    },
+    {
+     "field": "detail:Food and drink",
+     "url": "https://cabernetandcanvas.com.au/faq/",
+     "excerpt": "Your ticket price includes a $15 voucher to spend at the venue."
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://cabernetandcanvas.com.au/faq/",
+     "excerpt": "We recommend that children only attend if they are 7 years and above"
+    }
+   ]
+  },
+  {
+   "key": "fridas-fremantle",
+   "category": "paint-and-sip",
+   "status": "candidate",
+   "name": "Frida’s Sip n’ Paint",
+   "kind": "place",
+   "website": "https://www.fridas.com.au/our-locations/fremantle",
+   "source_urls": [
+    "https://www.fridas.com.au/our-locations/fremantle"
+   ],
+   "suburb": "Fremantle",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "85-87 High Street, Fremantle WA 6160",
+   "meeting_varies": false,
+   "blurb": "A paint and sip studio on High Street in Fremantle, done out with chandeliers and portraits of Frida Kahlo. A professional artist leads the group through the night’s painting. Bring your own drinks and nibbles; glassware and ice buckets are supplied. Sessions are 16 and over unless they say otherwise.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.fridas.com.au/our-locations/fremantle"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "price_from": null,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Food and drink",
+     "value": "BYO; glassware and ice buckets supplied"
+    },
+    {
+     "label": "Ages",
+     "value": "16 and over, unless a session says otherwise"
+    }
+   ],
+   "flags": [
+    "No ticket price on the page",
+    "Part of a national franchise"
+   ],
+   "contact": {
+    "email": "fremantle@fridas.com.au",
+    "phone": "0423 466 697"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.fridas.com.au/our-locations/fremantle",
+     "excerpt": "Frida’s Sip n’ Paint"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.fridas.com.au/our-locations/fremantle",
+     "excerpt": "led step-by-step to paint the featured artwork by a professional artist"
+    },
+    {
+     "field": "location",
+     "url": "https://www.fridas.com.au/our-locations/fremantle",
+     "excerpt": "85-87 High Street"
+    },
+    {
+     "field": "join",
+     "url": "https://www.fridas.com.au/our-locations/fremantle",
+     "excerpt": "Make A booking"
+    },
+    {
+     "field": "detail:Food and drink",
+     "url": "https://www.fridas.com.au/our-locations/fremantle",
+     "excerpt": "Completely BYO drinks and nibbles, with glassware, ice buckets and more supplied!"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.fridas.com.au/our-locations/fremantle",
+     "excerpt": "All of our sessions are 16+ unless otherwise stipulated."
+    }
+   ],
+   "slug": "fridas-sip-n-paint-fremantle"
+  },
+  {
+   "key": "pp-fremantle",
+   "category": "paint-and-sip",
+   "status": "candidate",
+   "name": "Pinot & Picasso Fremantle",
+   "kind": "place",
+   "website": "https://pinotandpicasso.com.au/fremantle/",
+   "source_urls": [
+    "https://pinotandpicasso.com.au/fremantle/",
+    "https://pinotandpicasso.com.au/faq/"
+   ],
+   "suburb": "Fremantle",
+   "region": "freo",
+   "meeting_point": "",
+   "address": "1/8 Market Street, Fremantle WA 6160",
+   "meeting_varies": false,
+   "blurb": "A paint and sip studio on Market Street in Fremantle, between the train station and the post office. Artists guide a group of up to 30 through the session’s painting, with canvas, paint, easels and aprons included. Evening and weekend sessions, pet portraits and textured art are on the calendar.",
+   "join": {
+    "method": "booking",
+    "url": "https://pinotandpicasso.com.au/fremantle/"
+   },
+   "cost": "paid",
+   "price_note": "Public sessions $75 a person; textured art sessions $79",
+   "price_from": 75,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Session length",
+     "value": "2 to 3 hours"
+    },
+    {
+     "label": "Food and drink",
+     "value": "BYO; glassware and a fridge provided"
+    },
+    {
+     "label": "Ages",
+     "value": "18 and over, unless a session is marked kids or all ages"
+    }
+   ],
+   "flags": [
+    "A national chain: each studio has its own page and timetable"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "Pinot & Picasso Fremantle"
+    },
+    {
+     "field": "activity",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "our expert instructors will guide you through the creative process"
+    },
+    {
+     "field": "location",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "1/8 Market St"
+    },
+    {
+     "field": "cost",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "$75.00PP"
+    },
+    {
+     "field": "price",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "$79.00PP"
+    },
+    {
+     "field": "join",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "Find a session"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://pinotandpicasso.com.au/faq/",
+     "excerpt": "All participants in Pinot & Picasso public events must be 18 and over"
+    },
+    {
+     "field": "detail:Session length",
+     "url": "https://pinotandpicasso.com.au/faq/",
+     "excerpt": "Sessions will run between 2-3 hours"
+    },
+    {
+     "field": "detail:Food and drink",
+     "url": "https://pinotandpicasso.com.au/fremantle/",
+     "excerpt": "BYO drinks and food"
+    }
+   ],
+   "slug": "pinot-and-picasso-fremantle",
+   "branch": true
+  },
+  {
+   "key": "pp-hillarys",
+   "category": "paint-and-sip",
+   "status": "candidate",
+   "name": "Pinot & Picasso Hillarys",
+   "kind": "place",
+   "website": "https://pinotandpicasso.com.au/hillarys/",
+   "source_urls": [
+    "https://pinotandpicasso.com.au/hillarys/",
+    "https://pinotandpicasso.com.au/faq/"
+   ],
+   "suburb": "Hillarys",
+   "region": "north",
+   "meeting_point": "",
+   "address": "Shop 218/58 Southside Drive, Hillarys WA 6025",
+   "meeting_varies": false,
+   "blurb": "A paint and sip studio on the boardwalk at Hillarys Boat Harbour, opposite San Churro. Guided sessions for up to 30 people, with the art materials included and your own food and drinks welcome. The harbour has free parking.",
+   "join": {
+    "method": "booking",
+    "url": "https://pinotandpicasso.com.au/hillarys/"
+   },
+   "cost": "paid",
+   "price_note": "Public sessions $75 a person; textured art sessions $79",
+   "price_from": 75,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Session length",
+     "value": "2 to 3 hours"
+    },
+    {
+     "label": "Food and drink",
+     "value": "BYO; glassware and a fridge provided"
+    },
+    {
+     "label": "Ages",
+     "value": "18 and over, unless a session is marked kids or all ages"
+    }
+   ],
+   "flags": [
+    "A national chain: each studio has its own page and timetable"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "Pinot & Picasso Hillarys"
+    },
+    {
+     "field": "activity",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "our paint and sip art classes are waiting for you"
+    },
+    {
+     "field": "location",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "Shop 218/58 Southside Dr"
+    },
+    {
+     "field": "cost",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "$75.00PP"
+    },
+    {
+     "field": "price",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "$79.00PP"
+    },
+    {
+     "field": "join",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "Find a session"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://pinotandpicasso.com.au/faq/",
+     "excerpt": "All participants in Pinot & Picasso public events must be 18 and over"
+    },
+    {
+     "field": "detail:Session length",
+     "url": "https://pinotandpicasso.com.au/faq/",
+     "excerpt": "Sessions will run between 2-3 hours"
+    },
+    {
+     "field": "detail:Food and drink",
+     "url": "https://pinotandpicasso.com.au/hillarys/",
+     "excerpt": "BYO drinks and food"
+    }
+   ],
+   "slug": "pinot-and-picasso-hillarys",
+   "branch": true
+  },
+  {
+   "key": "pp-cbd",
+   "category": "paint-and-sip",
+   "status": "candidate",
+   "name": "Pinot & Picasso Perth CBD",
+   "kind": "place",
+   "website": "https://pinotandpicasso.com.au/perthcbd/",
+   "source_urls": [
+    "https://pinotandpicasso.com.au/perthcbd/",
+    "https://pinotandpicasso.com.au/faq/"
+   ],
+   "suburb": "Perth CBD",
+   "region": "central",
+   "meeting_point": "",
+   "address": "41 & 42/211 Beaufort Street, Perth WA 6000",
+   "meeting_varies": false,
+   "blurb": "The largest of Pinot & Picasso’s Perth studios, on Beaufort Street, with room for 50 a session. All the art materials are provided, and you bring your own drinks and snacks. Themed nights, pet portraits and textured art run alongside the standard guided paintings.",
+   "join": {
+    "method": "booking",
+    "url": "https://pinotandpicasso.com.au/perthcbd/"
+   },
+   "cost": "paid",
+   "price_note": "Public sessions $75 a person; textured art sessions $79",
+   "price_from": 75,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Session length",
+     "value": "2 to 3 hours"
+    },
+    {
+     "label": "Food and drink",
+     "value": "BYO; glassware and a fridge provided"
+    },
+    {
+     "label": "Ages",
+     "value": "18 and over, unless a session is marked kids or all ages"
+    }
+   ],
+   "flags": [
+    "A national chain: each studio has its own page and timetable"
+   ],
+   "contact": {
+    "email": "",
+    "phone": ""
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "Pinot & Picasso Perth CBD"
+    },
+    {
+     "field": "activity",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "All art materials are provided"
+    },
+    {
+     "field": "location",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "42/211 Beaufort St"
+    },
+    {
+     "field": "cost",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "$75.00PP"
+    },
+    {
+     "field": "price",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "$79.00PP"
+    },
+    {
+     "field": "join",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "Find a session"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://pinotandpicasso.com.au/faq/",
+     "excerpt": "All participants in Pinot & Picasso public events must be 18 and over"
+    },
+    {
+     "field": "detail:Session length",
+     "url": "https://pinotandpicasso.com.au/faq/",
+     "excerpt": "Sessions will run between 2-3 hours"
+    },
+    {
+     "field": "detail:Food and drink",
+     "url": "https://pinotandpicasso.com.au/perthcbd/",
+     "excerpt": "BYO drinks and food"
+    }
+   ],
+   "slug": "pinot-and-picasso-cbd",
+   "branch": true
+  }
+ ]
+}

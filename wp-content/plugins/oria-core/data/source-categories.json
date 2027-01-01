@@ -628,6 +628,69 @@
 				]
 			},
 			"scene": "scene-swimming-lessons"
+		},
+		{
+			"key": "thai-massage",
+			"slug": "thai-massage",
+			"name": "Thai massage",
+			"taxonomy": "service",
+			"reuse_term_id": 297,
+			"home": "bodywork",
+			"kind": "practice",
+			"feelings": [
+				"relax"
+			],
+			"intro": "",
+			"tags": [
+				{
+					"slug": "thai-massage",
+					"name": "Thai massage"
+				}
+			],
+			"details": [
+				"Other locations"
+			],
+			"glance": {
+				"eyebrow": "The clinic at a glance",
+				"heading": "Before you book.",
+				"when": "Opening hours",
+				"summary": [
+					"cost",
+					"Other locations"
+				]
+			},
+			"scene": "scene-room"
+		},
+		{
+			"key": "paint-and-sip",
+			"slug": "paint-and-sip",
+			"name": "Paint & Sip",
+			"taxonomy": "practice",
+			"parent": "experiences",
+			"kind": "place",
+			"feelings": [
+				"connect",
+				"reset"
+			],
+			"intro": "A paint and sip class is a guided painting session with a drink in hand. Compare Perth studios by price, whether you bring your own drinks and the minimum age.",
+			"tags": [],
+			"details": [
+				"Session length",
+				"Food and drink",
+				"Ages"
+			],
+			"description": "Paint and sip classes in Perth: guided painting sessions from $69, with BYO rules, age limits and prices.",
+			"glance": {
+				"eyebrow": "Your session at a glance",
+				"heading": "Know the night before you book.",
+				"when": "Session times",
+				"summary": [
+					"Session length",
+					"Food and drink",
+					"cost"
+				]
+			},
+			"scene": "scene-paint-and-sip"
 		}
 	]
 }

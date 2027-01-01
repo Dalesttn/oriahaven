@@ -1132,14 +1132,14 @@
     "thai-massage": {
       "city": "perth",
       "checked": "2026-10-13",
-      "basis": "prices published by 5 Perth Thai massage clinics on their own websites or booking pages",
-      "snapshot": "Typical hour $119",
-      "venues": 5,
+      "basis": "prices published by 7 Perth Thai massage clinics on their own websites or booking pages (5 read in October 2026, 2 on 1 January 2027)",
+      "snapshot": "Typical hour $115",
+      "venues": 7,
       "items": [
         {
           "label": "Typical hour",
-          "value": "$119",
-          "note": "Median 60-minute Thai massage at 5 clinics. Range $90–$130.",
+          "value": "$115",
+          "note": "Median 60-minute Thai massage at 7 clinics. Range $90–$130.",
           "group": "lead"
         },
         {
@@ -1154,14 +1154,14 @@
         },
         {
           "label": "Open Sundays",
-          "value": "5 of 5",
-          "note": "Every clinic on this page opens on Sundays.",
+          "value": "6 of 7",
+          "note": "House of Thai Massage, Joondalup, closes on Sundays.",
           "group": "lead"
         },
         {
           "label": "Off-peak price",
-          "value": "$10 off",
-          "note": "Royal Silk, for an hour or more booked 8am–2pm; it adds 10% on public holidays.",
+          "value": "$5 off",
+          "note": "Royal Silk, for an hour or more between 9am and 2pm.",
           "group": "detail"
         }
       ],

@@ -707,14 +707,14 @@
       "all_categories": true,
       "intro": [
         "{count} places in Perth list Thai massage. It's done clothed and without oil: the therapist works with pressure and assisted stretching rather than long gliding strokes, which is why it feels nothing like a relaxation massage. Some menus also carry Thai aromatherapy massage, which does use oil, so check which one you're booking.",
-        "Jade Clinic in the city, Perth Thai Massage in Bedford, Tara Massage Therapy and Royal Silk Remedial Thai Massage in Rockingham are Thai-led clinics with long massage menus. Aurora Therapeutic Massage in Joondalup offers Thai yoga massage, with one of its therapists only.",
-        "A 60-minute Thai massage costs $90 to $130: $90 at Perth Thai Massage, $100 at Royal Silk, $119 at Aurora, $120 at Tara and $130 at Jade Clinic. Royal Silk takes $10 off massages of an hour or more booked between 8am and 2pm and adds 10% on public holidays, and Tara takes a $60 deposit with every booking. All five open on Sundays.",
+        "Jade Clinic in the city, Perth Thai Massage in Bedford, Tara Massage Therapy and Royal Silk Remedial Thai Massage in Rockingham are Thai-led clinics with long massage menus. Sukhothai has clinics on Adelaide Terrace and in Highgate, South Perth, Northbridge and East Perth, and House of Thai Massage is on Reid Promenade in Joondalup. Aurora Therapeutic Massage, also in Joondalup, offers Thai yoga massage, with one of its therapists only.",
+        "A 60-minute Thai massage costs $90 to $130: $90 at Perth Thai Massage, $100 at Royal Silk and Sukhothai, $115 at House of Thai Massage, $119 at Aurora, $120 at Tara and $130 at Jade Clinic. Royal Silk takes $5 off massages of an hour or more between 9am and 2pm, and Tara takes a $60 deposit with every booking. All of them open on Sundays except House of Thai Massage.",
         "If you want to claim on a health fund, ask before you book — rebates depend on the therapist's registration and your cover, and not every place offers them. Oria Haven is a directory, not a health service. If you have a health concern, or you're pregnant or unsure, speak with your GP or a registered practitioner before you book."
       ],
       "faq": [
         {
           "q": "How much is a Thai massage in Perth?",
-          "a": "$90 to $130 for an hour, with $119 the middle price across the five places that publish one. Perth Thai Massage in Bedford is the cheapest at $90; Jade Clinic in the city charges $130. Prices were checked on each clinic's own site in October 2026."
+          "a": "$90 to $130 for an hour, with $115 the middle price across seven clinics. Perth Thai Massage in Bedford is the cheapest at $90; Jade Clinic in the city charges $130. Prices were checked on each clinic's own site, five in October 2026 and two in January 2027."
         },
         {
           "q": "What happens in a Thai massage?",
@@ -726,7 +726,7 @@
         },
         {
           "q": "Can I get a Thai massage on a Sunday?",
-          "a": "Yes. All five places on this page open on Sundays."
+          "a": "Yes, at most of them. House of Thai Massage in Joondalup closes on Sundays; the other clinics named on this page open."
         }
       ],
       "see_also": [
@@ -1800,6 +1800,52 @@
         {
           "q": "Is an InBody scan the same as a DEXA scan?",
           "a": "No. DEXA uses a low-dose X-ray and also reports on bone. InBody passes a small electrical current through the body while you stand on a machine. Stick with one type if you want to compare results over time."
+        }
+      ]
+    },
+    "cat:paint-and-sip": {
+      "title": "Paint and Sip Perth: {count} Studios & Prices Compared | Oria Haven",
+      "h1": "Paint and sip in Perth",
+      "phrase": "Paint and sip classes",
+      "description": "Compare {count} paint and sip studios in Perth: Fremantle, the CBD, Hillarys and Myaree, from $69 a person, with BYO rules, age limits and what’s included.",
+      "intro": [
+        "{count} paint and sip studios are listed here, and they all work the same way. An artist stands at the front and takes the room through one painting, step by step, while you follow along on your own canvas. Paint, brushes, canvas and apron are part of the ticket, and you take the painting home.",
+        "Cabernet & Canvas in Myaree is the cheapest with a published price, at $69 plus a booking fee. Pinot & Picasso charges $75 for a standard public session and $79 for textured art at its Fremantle, Hillarys and Perth CBD studios. Frida’s in Fremantle doesn’t show a ticket price on its page.",
+        "All five studios are BYO for food and drink, with glassware supplied at Pinot & Picasso, Frida’s and the Cabernet & Canvas studio. Cabernet & Canvas also runs classes in pubs, where you can’t bring your own; the ticket includes a $15 voucher to spend at the bar.",
+        "Check the age limit before you book for a mixed group. Pinot & Picasso’s public sessions are 18 and over unless marked for kids or all ages, and Frida’s are 16 and over. Cabernet & Canvas recommends 7 and up, with a parent or guardian for anyone under 18. Allow two to three hours."
+      ],
+      "faq": [
+        {
+          "q": "How much is paint and sip in Perth?",
+          "a": "$69 to $79 a person at the studios that publish a price: $69 plus a booking fee at Cabernet & Canvas in Myaree, and $75 at Pinot & Picasso, or $79 for textured art. Prices were read on each studio’s own site on 1 January 2027."
+        },
+        {
+          "q": "Can I bring my own wine to paint and sip?",
+          "a": "Yes, at all five studios on this page. Cabernet & Canvas classes held in pubs and bars are the exception: those include a $15 venue voucher instead."
+        },
+        {
+          "q": "Do I need to know how to paint?",
+          "a": "No. Each class follows one painting, step by step, with an artist leading. You choose the painting by choosing the date, so look at the calendar first."
+        },
+        {
+          "q": "Is there paint and sip in Fremantle?",
+          "a": "Two studios, both in the centre: Pinot & Picasso on Market Street and Frida’s on High Street. Cabernet & Canvas also runs classes at Fremantle venues."
+        },
+        {
+          "q": "Can kids go to paint and sip?",
+          "a": "Cabernet & Canvas recommends 7 and over, with a parent or guardian. Pinot & Picasso runs separate kids and all-ages sessions; its other public sessions are 18 and over. Frida’s are 16 and over unless the session says otherwise."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/creative-workshops/",
+          "label": "Pottery classes",
+          "line": "Clay instead of canvas"
+        },
+        {
+          "path": "/explore/perth/cooking-classes/",
+          "label": "Cooking classes",
+          "line": "Another hands-on night out"
         }
       ]
     }

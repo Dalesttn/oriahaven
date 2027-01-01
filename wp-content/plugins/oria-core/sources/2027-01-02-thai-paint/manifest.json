@@ -1,0 +1,74 @@
+{
+ "batch": "2027-01-02-thai-paint",
+ "_note": "Every domain considered. decision: fetch = own site used as evidence; reject = ruled out, with reason.",
+ "sources": [
+  {
+   "category": "thai-massage",
+   "domain": "houseofthaimassage.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://houseofthaimassage.com.au/",
+    "https://houseofthaimassage.com.au/services/",
+    "https://houseofthaimassage.com.au/contact/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "thai-massage",
+   "domain": "sukhothaimassage.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://sukhothaimassage.com.au/",
+    "https://sukhothaimassage.com.au/services/",
+    "https://sukhothaimassage.com.au/our-locations/",
+    "https://sukhothaimassage.com.au/faqs/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "paint-and-sip",
+   "domain": "cabernetandcanvas.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://cabernetandcanvas.com.au/",
+    "https://cabernetandcanvas.com.au/the-studio/",
+    "https://cabernetandcanvas.com.au/faq/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "paint-and-sip",
+   "domain": "fridas.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.fridas.com.au/our-locations/fremantle"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "paint-and-sip",
+   "domain": "pinotandpicasso.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://pinotandpicasso.com.au/fremantle/",
+    "https://pinotandpicasso.com.au/faq/",
+    "https://pinotandpicasso.com.au/hillarys/",
+    "https://pinotandpicasso.com.au/perthcbd/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "paint-and-sip",
+   "domain": "paintandpinot.com.au",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Private groups of six or more only, and the site still carries unfinished template text."
+  }
+ ]
+}

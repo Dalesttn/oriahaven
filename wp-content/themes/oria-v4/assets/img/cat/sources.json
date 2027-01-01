@@ -325,5 +325,15 @@
    "licence": "Pexels licence",
    "added": "2026-12-30"
   }
- }
+ },
+  "paint-and-sip": {
+   "source": "https://www.pexels.com/photo/collaborative-painting-session-with-mixed-media-29922793/",
+   "licence": "Pexels licence",
+   "added": "2027-01-02"
+  },
+  "scene-paint-and-sip": {
+   "source": "https://www.pexels.com/photo/creative-acrylic-painting-session-at-home-37195334/",
+   "licence": "Pexels licence",
+   "added": "2027-01-02"
+  }
 }
