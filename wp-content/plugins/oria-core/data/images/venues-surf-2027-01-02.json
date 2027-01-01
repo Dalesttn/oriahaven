@@ -1,0 +1,60 @@
+{
+ "_about": "Surf schools' own photos, from their own websites (2 Jan 2027). Photos showing children's faces, other places and stock images were left out. Remove on an owner's request.",
+ "batch": "2027-01-02-surf-couples",
+ "listings": [
+  {
+   "key": "go-surf-perth-scarborough",
+   "name": "Go Surf Perth",
+   "photos": [
+    {
+     "file": "go-surf-perth-scarborough-1.jpg",
+     "alt": "Looking out from a breaking wave towards Scarborough Beach",
+     "src": "https://www.gosurfperth.com/wp-content/uploads/2026/02/GOSURFScarboroughBanner.jpg",
+     "page": "https://www.gosurfperth.com/scarborough-beach-surfing-lessons/"
+    },
+    {
+     "file": "go-surf-perth-scarborough-2.jpg",
+     "alt": "Two surfers carrying boards up a sand track from the beach",
+     "src": "https://www.gosurfperth.com/wp-content/uploads/2026/02/GOSURFLeightonBanner.jpg",
+     "page": "https://www.gosurfperth.com/leighton-beach-fremantle/"
+    }
+   ]
+  },
+  {
+   "key": "salt-and-mantra-secret-harbour",
+   "name": "Salt and Mantra",
+   "photos": [
+    {
+     "file": "salt-and-mantra-secret-harbour-1.jpg",
+     "alt": "A Salt and Mantra group practising paddling on boards on the sand",
+     "src": "https://images.squarespace-cdn.com/content/v1/5e3d223a0319a94ec61270f5/a7436c1a-c44d-4076-9c81-54ef6a44ad39/received_378452967948711.jpeg",
+     "page": "https://www.saltandmantra.com.au/"
+    },
+    {
+     "file": "salt-and-mantra-secret-harbour-2.jpg",
+     "alt": "An instructor steadying a surfer’s board in the water",
+     "src": "https://images.squarespace-cdn.com/content/v1/5e3d223a0319a94ec61270f5/c19a642e-b072-4800-980c-ccc1d6bbfa5c/P4010252.png",
+     "page": "https://www.saltandmantra.com.au/"
+    }
+   ]
+  },
+  {
+   "key": "surfing-wa-surf-school-trigg",
+   "name": "Surfing WA Surf School",
+   "photos": [
+    {
+     "file": "surfing-wa-surf-school-trigg-1.jpg",
+     "alt": "A surfer riding a small green wave",
+     "src": "https://images.squarespace-cdn.com/content/v1/6a979479ebf6212fc0a42502/daf1d8c5-f30b-4a1e-bf9f-47518d9adba0/2020+September+Surfing+WA+7d+Edits-4369.jpg",
+     "page": "https://surfingwasurfschool.com.au/"
+    },
+    {
+     "file": "surfing-wa-surf-school-trigg-2.jpg",
+     "alt": "The Surfing WA building at Trigg, with the ocean behind",
+     "src": "https://images.squarespace-cdn.com/content/v1/6a979479ebf6212fc0a42502/726a1364-86d9-4b3d-80eb-657e6b36816e/SURFINGWAHQ_003-1-scaled.jpg",
+     "page": "https://surfingwasurfschool.com.au/"
+    }
+   ]
+  }
+ ]
+}
