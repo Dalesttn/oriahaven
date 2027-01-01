@@ -1536,7 +1536,9 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.houseofhobby.net/",
-   "checked": "2027-01-01"
+   "checked": "2027-01-01",
+   "removed": true,
+   "note": "email sign-up discount, not recorded as an offer"
   },
   {
    "category": "natural",
@@ -1591,7 +1593,9 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.thewellnessstoremandurah.com.au/",
-   "checked": "2027-01-01"
+   "checked": "2027-01-01",
+   "removed": true,
+   "note": "email sign-up discount, not recorded as an offer"
   },
   {
    "category": "creative",
