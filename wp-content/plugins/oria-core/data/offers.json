@@ -18,7 +18,7 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://beyondrest.com.au/location-perth",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "spa",
@@ -38,7 +38,7 @@
    "days": 10,
    "valid_until": "",
    "source_url": "https://recoverylab.com.au/find-a-lab-jolimont/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "spa",
@@ -78,7 +78,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://meltsaunas.com/4-for-3sessions",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "spa",
@@ -98,7 +98,7 @@
    "days": 7,
    "valid_until": "",
    "source_url": "https://www.reclab.com.au/special-offers/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "spa",
@@ -116,7 +116,7 @@
    "audience": "anyone",
    "valid_until": "",
    "source_url": "https://www.lushskinbody.com.au/perth-promotions",
-   "checked": "2026-11-01",
+   "checked": "2027-01-01",
    "note": "Listed under 'Spring Promotions'; no end date stated. Same page also lists a Skin Reboot at $199 and a Firming Intro at $299."
   },
   {
@@ -130,7 +130,7 @@
    "includes": ["Traditional sauna", "Magnesium hot bath and ice bath", "Compression boots and RollStar rollers"],
    "valid_until": "",
    "source_url": "https://recoveryhaus.com.au/offers/",
-   "checked": "2026-11-01",
+   "checked": "2027-01-01",
    "activities": ["sauna"],
    "format": "pass",
    "amount": 99,
@@ -140,40 +140,39 @@
   {
    "category": "bodywork",
    "listing": "fremantle-remedial-massage-clinic",
-   "title": "Buy 6 remedial massages, get a 7th free",
-   "details": "Prepaid packs at Fremantle Remedial Massage Clinic: six 60-minute massages plus one free for $780 (save $130); 30, 45 and 90-minute packs too. Buy at the clinic; valid 12 months from purchase.",
-   "kind": "Prepaid pack",
-   "price": "$780",
-   "basis": "7 × 60-minute massages (one free)",
-   "includes": ["6 × 60 min + 1 free", "Saves $130", "30, 45 & 90-min packs too"],
-   "eligibility": "Valid 12 months from purchase",
-   "terms": ["Packages are valid for 12 months from the date of purchase", "Buy at the clinic", "Regular 60-minute massage is $130"],
+   "title": "Save $90 on a prepaid plan of six massages",
+   "details": "Buy six remedial massages up front at Fremantle Remedial Massage Clinic and save $90, or four and save $40. The six are for use within 6 to 10 weeks of purchase.",
+   "kind": "Prepaid plan",
+   "price": "Save $90",
+   "basis": "six prepaid treatments",
+   "includes": ["Plan of 6, save $90", "Plan of 4, save $40"],
+   "terms": ["Six treatments: use within 6 to 10 weeks of purchase", "Four treatments: use within 4 to 6 weeks of purchase", "Regular 60-minute massage is $130"],
    "activities": ["massage"],
    "format": "pack",
-   "amount": 780,
+   "amount": null,
    "audience": "",
    "valid_until": "",
    "source_url": "https://www.fremantlemassage.com.au/#prices",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "bodywork",
    "listing": "royal-silk-remedial-thai-massage-rockingham",
-   "title": "Early bird: $10 off massages of an hour or more",
-   "details": "Book any massage of 60 minutes or longer starting between 8am and 2pm at Royal Silk Rockingham and pay $10 less. Conditions apply; call the clinic to confirm. Public-holiday surcharge applies.",
+   "title": "Early bird: $5 off massages of an hour or more",
+   "details": "Have a massage of an hour or longer between 9am and 2pm at Royal Silk Rockingham and pay $5 less. Conditions apply; call the clinic for details.",
    "kind": "Early bird",
-   "price": "$10 off",
-   "basis": "massages of 60 minutes or more",
-   "includes": ["Starts between 8am and 2pm", "60 minutes or longer"],
+   "price": "$5 off",
+   "basis": "massages of 1 hour or more",
+   "includes": ["Between 9am and 2pm", "1 hour or longer"],
    "eligibility": "Conditions apply · call to confirm",
-   "terms": ["Starts between 8am and 2pm", "Massages of 60 minutes or longer", "Public-holiday surcharge applies", "Also: buy 10 gift certificates, get an 11th free"],
+   "terms": ["Massage between 9am and 2pm", "Massages of 1 hour or longer", "Conditions apply; call for details"],
    "activities": ["massage"],
    "format": "discount",
    "amount": null,
    "audience": "",
    "valid_until": "",
    "source_url": "https://royalsilkthaimassage.com.au",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "bodywork",
@@ -192,7 +191,7 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://moderndayspa.com.au",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "bodywork",
@@ -211,7 +210,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://holidayspa.com.au/special-offer",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "bodywork",
@@ -231,7 +230,7 @@
    "weekend": false,
    "valid_until": "",
    "source_url": "https://ganeshawellnessspa.com.au/current-special",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "bodywork",
@@ -250,7 +249,7 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://4lifemassage.com.au/new-patients/",
-   "checked": "2026-11-01",
+   "checked": "2027-01-01",
    "note": "Offer amount and inclusions are shown in the image on the page (SPECIAL-OFFER-1-724x1024.png)."
   },
   {
@@ -277,20 +276,20 @@
    "category": "bodywork",
    "listing": "the-pilates-klinik-joondalup",
    "title": "Half-price first private session",
-   "details": "The Pilates Klinik in Joondalup offers a first one-hour private introduction and assessment session at half price, $55 instead of $110.",
+   "details": "The Pilates Klinik in Joondalup offers a first 60-minute private session at half price, $65 instead of $130. It covers an assessment, a reformer introduction and a plan.",
    "kind": "Intro offer",
-   "price": "$55",
-   "basis": "60-minute private introduction and assessment session",
-   "includes": ["Studio tour", "Strength, mobility and balance check", "Reformer introduction and a plan for next steps"],
-   "eligibility": "First session · new clients",
-   "terms": ["Regular price $110", "One-on-one session with a senior instructor", "Book by text after claiming", "Limited spots"],
+   "price": "$65",
+   "basis": "60-minute private session, usually $130",
+   "includes": ["Private assessment", "Reformer introduction", "A plan for next steps"],
+   "eligibility": "First private session",
+   "terms": ["Regular price $130", "One-off session, no membership needed", "Leave your details to claim the voucher"],
    "activities": ["pilates"],
    "format": "single",
-   "amount": 55,
+   "amount": 65,
    "audience": "new",
    "valid_until": "",
-   "source_url": "https://www.thepilatesklinik.com.au/get-started/",
-   "checked": "2026-11-01"
+   "source_url": "https://www.thepilatesklinik.com.au/pricing/",
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
@@ -310,7 +309,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://theyogagarageperth.com.au/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
@@ -330,7 +329,7 @@
    "days": 21,
    "valid_until": "",
    "source_url": "https://www.horizonyoga.com.au/intro-offer",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
@@ -350,7 +349,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://yogahubperth.com.au/pricing/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
@@ -370,7 +369,7 @@
    "days": 25,
    "valid_until": "",
    "source_url": "https://www.hotforyoga.com.au/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
@@ -390,27 +389,26 @@
    "days": 30,
    "valid_until": "",
    "source_url": "https://www.yogacornerperth.com/newstudents",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
    "listing": "airspace-leederville",
-   "title": "14-day trial of unlimited group classes",
-   "details": "AirSpace in Leederville offers new students a 14-day trial with unlimited group classes, including AirYoga orientation sessions before your first aerial class.",
+   "title": "7-day trial of unlimited group classes",
+   "details": "AirSpace in Leederville offers a 7-day trial with unlimited group classes, so you can try different styles and meet the coaches before choosing a membership.",
    "kind": "Intro trial",
-   "basis": "2 weeks unlimited group classes",
-   "includes": ["Unlimited group classes for 14 days", "AirYoga orientation sessions"],
-   "eligibility": "New students",
-   "terms": ["Runs for 14 days", "Group classes only", "Book through the Get Started page"],
+   "basis": "one week of unlimited group classes",
+   "includes": ["Unlimited group classes for 7 days"],
+   "terms": ["Runs for 7 days", "Group classes"],
    "activities": ["yoga", "fitness"],
    "format": "pass",
    "amount": null,
-   "audience": "new",
-   "days": 14,
+   "audience": "",
+   "days": 7,
    "valid_until": "",
    "source_url": "https://www.airspaceperth.com.au/",
-   "checked": "2026-11-01",
-   "note": "No trial price shown on the site; homepage headline also says 'Get your first class for free'."
+   "checked": "2027-01-01",
+   "note": "No trial price shown on the site."
   },
   {
    "category": "yoga",
@@ -429,27 +427,29 @@
    "audience": "",
    "valid_until": "2026-12-31",
    "source_url": "https://awakenedwellnessretreats.com.au/new-products/awakened-wellness-weekender-retreat-march-22nd-24th-2024-4rcgx",
-   "checked": "2026-10-15"
+   "checked": "2026-10-15",
+   "removed": true,
+   "note": "ended 2026-12-31"
   },
   {
    "category": "yoga",
    "listing": "bodyscape-wellness-spa",
-   "title": "Two weeks of unlimited yoga for $69",
-   "details": "Bodyscape's intro offer gives first-time visitors 14 days of unlimited access to more than 20 weekly classes for $69. An $89 version adds one infrared sauna session.",
+   "title": "One month of unlimited yoga for $69",
+   "details": "Bodyscape's intro offer gives first-time visitors 30 days of unlimited access to more than 20 weekly classes for $69; it normally runs two weeks. An $89 two-week version adds one infrared sauna.",
    "kind": "Intro offer",
    "price": "$69",
-   "basis": "2 weeks unlimited classes",
-   "includes": ["Unlimited classes for 14 days", "Over 20 classes a week", "$89 option adds one infrared sauna"],
+   "basis": "30-day trial, normally 2 weeks",
+   "includes": ["Unlimited classes for 30 days", "Over 20 classes a week"],
    "eligibility": "First-time visitors · once only",
-   "terms": ["Starts from the date of your first class", "First-time visitors only, once only", "Sauna in the $89 option must be used within the two weeks", "Email the studio to redeem the sauna session"],
+   "terms": ["Starts from the date of your first class", "First-time visitors only, once only", "Two-week option with one infrared sauna session is $89"],
    "activities": ["yoga"],
    "format": "pass",
    "amount": 69,
    "audience": "new",
-   "days": 14,
+   "days": 30,
    "valid_until": "",
    "source_url": "https://bodyscape.com.au/pricing/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
@@ -469,7 +469,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://competitiveboxing.com.au/index.php?option=com_sppagebuilder&view=page&id=64",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
@@ -489,46 +489,45 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://elementpilates.com.au/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
    "listing": "proactive-pilates-scarborough",
-   "title": "New clients: 4 reformer classes for $49",
-   "details": "New clients get four reformer Pilates classes for $49 at Proactive Pilates, Scarborough (Horizon Building, 18 Brighton Rd). Buy through the booking link on the studio's homepage. New clients only.",
+   "title": "New clients: 8 reformer classes for $149",
+   "details": "New clients at Proactive Pilates in Scarborough get eight reformer classes to use over 28 days, plus a pair of grip socks, for $149. One-time offer.",
    "kind": "New-client intro",
-   "price": "$49",
-   "basis": "4 reformer classes",
-   "includes": ["Reformer Pilates", "4 classes"],
-   "eligibility": "New clients only",
-   "terms": ["New clients only", "Buy through the booking link on the homepage"],
+   "price": "$149",
+   "basis": "8 reformer classes over 28 days",
+   "includes": ["8 reformer Pilates classes", "Pair of grip socks"],
+   "eligibility": "New clients only · once only",
+   "terms": ["New clients only, one-time offer", "Classes run over 28 days"],
    "activities": ["pilates", "fitness"],
    "format": "pack",
-   "amount": 49,
+   "amount": 149,
    "audience": "new",
    "valid_until": "",
-   "source_url": "https://www.proactivepilates.com.au",
-   "checked": "2026-11-01"
+   "source_url": "https://www.proactivepilates.com.au/our-services/pilates/reformer-pilates/new-clients/",
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
    "listing": "strong-pilates-rockingham",
-   "title": "STRONG Experience: 10 days unlimited for $59",
-   "details": "The STRONG Experience intro pass gives unlimited reformer-based sessions for 10 days at STRONG Pilates Rockingham for $59. Buy via the booking section of the location page.",
-   "kind": "STRONG Experience",
+   "title": "STRONG Starter: 15 days unlimited for $59",
+   "details": "The STRONG Starter pass gives 15 days of unlimited 45-minute sessions at STRONG Pilates Rockingham for $59, mixing reformer Pilates, strength and cardio.",
+   "kind": "STRONG Starter",
    "price": "$59",
-   "basis": "10-day pass",
-   "includes": ["Unlimited sessions", "Reformer-based classes"],
-   "eligibility": "",
-   "terms": ["Unlimited sessions for 10 days", "Must be activated within 90 days of purchase", "Expires 10 days from first booking", "Buy via the booking section of the location page"],
+   "basis": "15-day pass",
+   "includes": ["Unlimited sessions for 15 days", "45-minute reformer-based classes"],
+   "terms": ["Unlimited sessions for 15 days", "Buy from the Rockingham location page"],
    "activities": ["pilates", "fitness"],
    "format": "pass",
-   "amount": 29.5,
+   "amount": 59,
    "audience": "",
-   "days": 10,
+   "days": 15,
    "valid_until": "",
    "source_url": "https://strongpilates.com.au/location/rockingham/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
@@ -548,7 +547,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://flyinghighaerialartsstudios.com.au/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
@@ -567,28 +566,26 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.atimartialarts.com.au/locations/malaga/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
    "listing": "best-body-bassendean",
-   "title": "Reformer Pilates at $12 a class for 6 weeks",
-   "details": "Best Body's Strong by Christmas offer: two reformer Pilates classes a week for $24 a week ($12 a class) for the first six weeks, then $48 a week. New members who start by 13 November.",
-   "kind": "New-member special",
-   "price": "$24/week",
-   "basis": "2 reformer classes a week for 6 weeks",
-   "includes": ["2 reformer Pilates classes a week", "$12 a class for the first 6 weeks"],
-   "eligibility": "New members only",
-   "terms": ["New members only", "Must start by 13 November", "Reverts to $48 a week after 6 weeks", "No lock-in; cancel with 7 days' notice", "Refund if it's not for you after the first week"],
+   "title": "First reformer Pilates class for $20",
+   "details": "New clients pay $20 for a first reformer Pilates class at Best Body, usually $45, and get a free pair of Courage Socks. No membership needed.",
+   "kind": "First class",
+   "price": "$20",
+   "basis": "one class, usually $45",
+   "includes": ["One reformer Pilates class", "Free pair of Courage Socks"],
+   "eligibility": "New clients only",
+   "terms": ["New clients only", "One class, no membership", "Use within 2 weeks", "Pay first, then choose your class time"],
    "activities": ["pilates", "fitness"],
-   "format": "pack",
-   "amount": null,
+   "format": "single",
+   "amount": 20,
    "audience": "new",
-   "renewal": "Reverts to $48 a week after six weeks; no lock-in, cancel with 7 days’ notice",
-   "valid_until": "2026-11-13",
+   "valid_until": "",
    "source_url": "https://bestbody.com.au",
-   "checked": "2026-10-15",
-   "note": "year inferred"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
@@ -607,89 +604,84 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://chinesekungfu.com.au/book-a-class/",
-   "checked": "2026-11-01",
+   "checked": "2027-01-01",
    "note": "FAQ page still quotes $25; the booking page states $35."
   },
   {
    "category": "beauty",
    "listing": "skin-wellness-clinic-northbridge",
-   "title": "Lash Focus package $135 (RRP $169) until end of October",
-   "details": "Lash lift, lash tint, hydrating eye mask, head massage, aftercare serum and a reusable lash brush for $135 (RRP $169) at Skin Wellness Clinic, Northbridge. The clinic's Aug to Oct 2026 quarterly special.",
-   "kind": "Quarterly special",
-   "price": "$135",
-   "basis": "RRP $169",
-   "includes": ["Lash lift & tint", "Hydrating eye mask", "Head massage & aftercare serum"],
-   "eligibility": "Until 31 October 2026",
-   "terms": ["The clinic's August to October 2026 quarterly special", "Includes a reusable lash brush", "Book via the clinic's booking link"],
+   "title": "December and January special: LED facial $99",
+   "details": "Skin Wellness Clinic's December and January special is the 40-minute Glow Lift Facial with LED for $99, combining radio frequency, exfoliation and LED light.",
+   "kind": "Clinic special",
+   "price": "$99",
+   "basis": "40-minute facial",
+   "includes": ["Radio frequency treatment", "Oxypod exfoliation", "15 minutes of LED light"],
+   "terms": ["Listed as the December and January special", "Book via the clinic's booking link"],
    "activities": ["beauty"],
-   "format": "package",
-   "amount": 135,
+   "format": "single",
+   "amount": 99,
    "audience": "",
-   "valid_until": "2026-10-31",
+   "valid_until": "",
    "source_url": "https://skinwellnessclinic.com.au/specials",
-   "checked": "2026-10-03",
-   "removed": true,
-   "note": "ended 2026-10-31"
+   "checked": "2027-01-01",
+   "note": "Page is headed 'Dec | Jan | 2026'; no end date stated."
   },
   {
    "category": "beauty",
    "listing": "cult-cosmetica-inglewood",
-   "title": "Book The Sculpt in October, your second is $220",
-   "details": "Book The Sculpt 75-minute facial ($260) at Cult Cosmetica, Inglewood, in October 2026 and a second Sculpt within six weeks is $220. From Tuesday 6 October; one second visit per client; not with other promotions.",
-   "kind": "October special",
-   "price": "$220",
-   "basis": "second Sculpt, usually $260",
-   "includes": ["The Sculpt, 75-minute facial", "Second visit within six weeks"],
-   "eligibility": "Book in October · from 6 October",
-   "terms": ["Available from Tuesday 6 October 2026", "First visit must be booked in October", "Second visit within six weeks; one per client", "The Sculpt only; not combinable with other promotions", "Not suitable after recent injectables"],
+   "title": "The Sculpt Ritual: two-hour facial for $460",
+   "details": "On Cult Cosmetica's specials page, the new two-hour Sculpt Ritual facial is $460, valued at $510. It adds neck and arm massage, masks and LED to The Sculpt.",
+   "kind": "New treatment special",
+   "price": "$460",
+   "basis": "2-hour facial, valued at $510",
+   "includes": ["The Sculpt facial massage", "Enzyme treatment with steam", "KNESKO masks and LED"],
+   "terms": ["Specials change regularly", "Tell the studio about recent injectables when booking"],
    "activities": ["beauty"],
-   "format": "discount",
-   "amount": null,
+   "format": "single",
+   "amount": 460,
    "audience": "",
-   "valid_until": "2026-10-31",
+   "valid_until": "",
    "source_url": "https://www.cultcosmetica.com.au/pages/specials",
-   "checked": "2026-10-03",
-   "removed": true,
-   "note": "ended 2026-10-31"
+   "checked": "2027-01-01"
   },
   {
    "category": "beauty",
    "listing": "endota-spa-joondalup",
-   "title": "20% off the Spring Glow Spa Package, code GLOW20",
-   "details": "The 75-minute Spring Glow Spa Package (Relax Massage, Organic Express Facial, Hyaluronic Eye Mask) is 20% off with code GLOW20 online or in-spa. Monday to Friday, excluding public holidays, until 30 November 2026.",
-   "kind": "Spring promotion",
+   "title": "20% off the Summer Radiance Spa Package",
+   "details": "The Summer Radiance package, a Relax Express Massage and Organic Express Facial with a Collagen Booster, is 20% off on weekdays until 26 February 2027.",
+   "kind": "Summer promotion",
    "price": "20% off",
-   "basis": "Spring Glow Spa Package, 75 min",
-   "includes": ["Relax Massage", "Organic Express Facial", "Hyaluronic Eye Mask"],
-   "eligibility": "Mon–Fri, excl. public holidays · to 30 Nov",
-   "terms": ["Monday to Friday only; excludes public holidays", "Valid until 30 November 2026", "Use code GLOW20 when booking online, or ask in-spa", "T&Cs and exclusions apply"],
+   "basis": "Summer Radiance Spa Package",
+   "includes": ["Relax Express Massage", "Organic Express Facial", "Collagen Booster"],
+   "eligibility": "Mon–Fri, excl. public holidays",
+   "terms": ["Monday to Friday only; excludes public holidays", "Valid until 26 February 2027", "Use code RADIANCE20 online, or book in spa", "Terms, conditions and exclusions apply"],
    "activities": ["spa", "massage", "beauty"],
    "format": "discount",
    "amount": null,
    "audience": "",
    "weekend": false,
-   "valid_until": "2026-11-30",
+   "valid_until": "2027-02-26",
    "source_url": "https://endotaspa.com.au/pages/spa/joondalup",
-   "checked": "2026-10-03"
+   "checked": "2027-01-01"
   },
   {
    "category": "beauty",
    "listing": "serendipity-medi-spa-canning-vale",
-   "title": "Spring skin needling facial $249, was $378",
-   "details": "A 50-minute Spring Signature Facial with full-face skin needling, deep cleanse, hydrating sheet mask with hand and arm massage and booster serum for $249 (usually $378). Bundle of three $597. Limited bundles.",
-   "kind": "Spring special",
-   "price": "$249",
-   "basis": "50-minute facial, usually $378",
-   "includes": ["Full-face skin needling", "Deep cleanse & sheet mask", "Booster serum"],
-   "eligibility": "Limited bundles available",
-   "terms": ["Bundle of three sessions $597", "Limited bundles available", "T&Cs apply", "Book via the clinic's booking link"],
+   "title": "Skin treatments: buy one, get the second half price",
+   "details": "Serendipity Medi Spa's January sale pairs two sessions of one skin treatment, with the second at half price. Two RF skin tightening sessions are $239 and two skin needling sessions are $494.",
+   "kind": "January sale",
+   "price": "50% off",
+   "basis": "the second of two matching treatments",
+   "includes": ["RF skin tightening, two for $239", "Skin needling, two for $494", "IPL skin rejuvenation, two for $449"],
+   "terms": ["Six skin treatments to choose from", "Sold as a package of two"],
    "activities": ["beauty"],
-   "format": "single",
-   "amount": 249,
+   "format": "discount",
+   "amount": null,
    "audience": "",
    "valid_until": "",
    "source_url": "https://serendipitymedispa.com.au/specials/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01",
+   "note": "Page says 'This January'; no end date stated."
   },
   {
    "category": "beauty",
@@ -707,8 +699,8 @@
    "amount": 50,
    "audience": "new",
    "valid_until": "",
-   "source_url": "https://reda-andco.com/pages/light-therapy",
-   "checked": "2026-11-01"
+   "source_url": "https://reda-andco.com/",
+   "checked": "2027-01-01"
   },
   {
    "category": "beauty",
@@ -726,7 +718,9 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://labellepeau.com.au",
-   "checked": "2026-11-01"
+   "checked": "2026-11-01",
+   "removed": true,
+   "note": "half-price first session no longer on its site, checked 2027-01-01"
   },
   {
    "category": "beauty",
@@ -744,7 +738,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://www.day-spa-perth.com.au",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "beauty",
@@ -762,7 +756,7 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.oxfordbeautyclinic.com.au/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "longevity",
@@ -783,7 +777,7 @@
    "weekend": true,
    "valid_until": "",
    "source_url": "https://www.activewellnessspa.com/intromonth",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "longevity",
@@ -802,26 +796,26 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.studio2hbot.com.au/pricing",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "mind",
    "listing": "charleyoga",
    "title": "Soft Start Yoga Program for new students",
-   "details": "Charleyoga in Applecross runs a Soft Start program for people new to the studio: a term of group classes with a one-on-one onboarding session and a welcome gift pack.",
+   "details": "Charleyoga in Applecross runs a Soft Start program for new students: a block of group classes, in person or livestreamed, with a welcome pack. The January block is $125 and February is $149.",
    "kind": "New-client special",
-   "basis": "term block of group classes for new students",
-   "includes": ["Personalised onboarding session in week one", "Welcome pack with grip socks and yoga strap", "On-demand video library access"],
+   "price": "$125",
+   "basis": "January start, 4 weeks",
+   "includes": ["Block of group classes", "Welcome pack with grip socks and yoga strap", "On-demand video library access"],
    "eligibility": "New Charleyoga students",
-   "terms": ["Limited intake spaces", "Screened for fit, so booked by enquiry rather than online", "Attend in person or by livestream"],
+   "terms": ["Programs start 4 January and 1 February", "February start (5 weeks) is $149", "Attend in person or by livestream"],
    "activities": ["yoga"],
    "format": "pack",
-   "amount": null,
+   "amount": 125,
    "audience": "new",
    "valid_until": "",
    "source_url": "https://charleyoga.com.au/soft-start-program/",
-   "checked": "2026-11-01",
-   "note": "No price stated on the page"
+   "checked": "2027-01-01"
   },
   {
    "category": "mind",
@@ -840,7 +834,8 @@
    "valid_until": "",
    "source_url": "https://choyleefutwa.com/Page/ClassesAndFees.html",
    "checked": "2026-11-01",
-   "note": "Page does not say whether the trial month is free or what it costs"
+   "note": "one-month trial no longer on its classes page, checked 2027-01-01",
+   "removed": true
   },
   {
    "category": "natural",
@@ -859,7 +854,7 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.cottnat.com.au/programs-and-offers/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "natural",
@@ -878,7 +873,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://www.purehealthandwellness.com.au",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "family",
@@ -898,7 +893,7 @@
    "weekend": true,
    "valid_until": "",
    "source_url": "https://pilatesfit.com.au/private-pilates",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "allied",
@@ -917,7 +912,7 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.mannawellness.com.au/reformer-pilates-intro-offer-perth",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "allied",
@@ -936,26 +931,25 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://perthphysiotherapyandpilates.com.au",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "experiences",
    "listing": "brookleigh-day-spa-health-retreats",
-   "title": "Spring day spa specials from $219",
-   "details": "Brookleigh Day Spa in Upper Swan is running a set of spring packages, starting with the 75-minute Spring Essence of a back massage and wildflower facial for $219.",
+   "title": "Festive day spa specials from $215",
+   "details": "Brookleigh Day Spa in Upper Swan has a set of festive packages, starting with the 75-minute Festive Escape: a back, neck and shoulder massage and a facial for $215.",
    "kind": "Seasonal special",
-   "price": "$219",
-   "basis": "75-minute Spring Essence package",
-   "includes": ["Back massage", "Heritage Healer Wildflower Facial", "Refreshment in the spa garden"],
-   "eligibility": "All guests",
-   "terms": ["Specials are limited and change seasonally", "Can be bought as a gift voucher", "Other spring packages listed at $275, $355 and $599"],
+   "price": "$215",
+   "basis": "75-minute Festive Escape package",
+   "includes": ["Back, neck and shoulder massage", "Facial", "Refreshment in the spa garden"],
+   "terms": ["Specials are limited and change seasonally", "Can be bought as a gift voucher", "Other packages listed at $300, $395 and $750"],
    "activities": ["spa", "massage", "beauty"],
    "format": "package",
-   "amount": 219,
-   "audience": "anyone",
+   "amount": 215,
+   "audience": "",
    "valid_until": "",
    "source_url": "https://www.brookleighbeautyandspa.com.au/swan-valley-day-spa-specials",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "seniors",
@@ -974,10 +968,9 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://www.extensionfitness.com.au/seniors-strength-and-fitness-perth",
-   "checked": "2026-11-01",
+   "checked": "2027-01-01",
    "note": "Page gives no session length or other conditions."
   },
-
   {
    "category": "yoga",
    "listing": "the-yoga-room-and-pilates-scarborough",
@@ -996,7 +989,8 @@
    "valid_until": "2026-11-16",
    "source_url": "https://www.theyogaroomandpilates.com.au/pricing",
    "checked": "2026-11-01",
-   "note": "year inferred"
+   "note": "ended 2026-11-16",
+   "removed": true
   },
   {
    "category": "yoga",
@@ -1016,7 +1010,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://tamarayoga.com/intro-offer/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "yoga",
@@ -1036,9 +1030,8 @@
    "days": 30,
    "valid_until": "",
    "source_url": "https://energycntryoga.com.au/membership-pricing/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
-
   {
    "category": "fitness",
    "listing": "hills-pilates-house",
@@ -1057,7 +1050,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://www.hillspilateshouse.com.au/pricing",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
@@ -1076,28 +1069,27 @@
    "audience": "new",
    "valid_until": "",
    "source_url": "https://studioforte.com.au/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "fitness",
    "listing": "perth-hills-pilates",
    "title": "Four-class intro pass with a sauna and ice bath session",
-   "details": "An intro pass of four reformer classes plus one Sanctuary session (sauna and ice bath) for $90, usable at both studios within four weeks. An eight-class version is $160.",
+   "details": "An intro pass of four reformer classes plus one Sanctuary session (sauna and ice bath) for $90, usable at both studios within four weeks.",
    "kind": "Intro offer",
    "price": "$90",
    "basis": "four classes plus one Sanctuary session",
    "includes": ["4 classes", "1 Sanctuary session (sauna and ice bath)", "Access to both studios"],
    "eligibility": "No restriction stated",
-   "terms": ["4-week expiry", "Usable at Mahogany Creek and Kalamunda", "Bought via Introductory Offers in the app store", "8-class version $160"],
+   "terms": ["4-week expiry", "Usable at Mahogany Creek and Kalamunda", "Buy the Intro Offer in the studio's app store"],
    "activities": ["pilates", "sauna"],
    "format": "pack",
    "amount": 90,
    "audience": "",
    "valid_until": "",
-   "source_url": "https://www.perthhillspilates.com.au/pricing.html",
-   "checked": "2026-11-01"
+   "source_url": "https://www.perthhillspilates.com.au/membershippricing.html",
+   "checked": "2027-01-01"
   },
-
   {
    "category": "bodywork",
    "listing": "the-neighbourhood-sauna-fremantle",
@@ -1116,7 +1108,7 @@
    "days": 14,
    "valid_until": "",
    "source_url": "https://www.theneighbourhoodsauna.com/south-terrace-infrared-sauna",
-   "checked": "2026-11-01",
+   "checked": "2027-01-01",
    "note": "price from the studio's Acuity booking page"
   },
   {
@@ -1136,48 +1128,47 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://reviveskinemporium.com.au/products/regular-microdermabrasion",
-   "checked": "2026-11-01"
+   "checked": "2026-11-01",
+   "removed": true,
+   "note": "offer page gone and specials page empty, checked 2027-01-01"
   },
   {
    "category": "bodywork",
    "listing": "hidden-valley-eco-lodges-day-spa",
-   "title": "Spring Getaway midweek lodge stay",
-   "details": "An overnight midweek stay in a private eco lodge with its own jacuzzi, plus a bottle of wine and a cheese platter. Runs Monday to Thursday through November 2026.",
-   "kind": "Seasonal package",
-   "price": "From $595",
-   "basis": "one-night midweek stay in an eco lodge",
-   "includes": ["Overnight stay in a private eco lodge with jacuzzi", "Bottle of red, white or sparkling wine", "Cheese platter"],
-   "eligibility": "New reservations only",
-   "terms": ["Monday to Thursday only", "Book through Reception by phone or email, not online", "Mention the Spring Getaway when booking", "Subject to availability", "Terms and conditions apply"],
-   "activities": [],
+   "title": "Divine Glow three-hour spa package",
+   "details": "A three-hour spa package on Hidden Valley's promotions page for $525 a person, with a foot scrub and soak, body scrub, scalp massage, 60-minute massage and 60-minute facial.",
+   "kind": "Spa promotion",
+   "price": "$525",
+   "basis": "3-hour package, per person",
+   "includes": ["Foot scrub and soak, body scrub", "60-minute relaxation massage", "60-minute facial with LED mask"],
+   "terms": ["Price is per person", "Welcome drink included"],
+   "activities": ["spa", "massage", "beauty"],
    "format": "package",
-   "amount": null,
+   "amount": 525,
    "audience": "",
-   "valid_until": "2026-11-30",
+   "valid_until": "",
    "source_url": "https://hiddenvalleyeco.com.au/promotions/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
-
   {
    "category": "mind",
    "listing": "sound-healing-perth",
-   "title": "Intro offer: 3 sound sessions for $89",
-   "details": "Newcomers can try three sound sessions for $89, to be used within 21 days. Booked through the studio's Momence page.",
+   "title": "First-time guests: 3 sound baths for $89",
+   "details": "First-time guests get three sound healing sessions at the Trigg studio for $89, normally $150, to use within 21 days. Booked through the studio's Momence page.",
    "kind": "Intro offer",
    "price": "$89",
    "basis": "three sessions",
    "includes": ["3 sound healing sessions"],
-   "eligibility": "Promoted to people new to the studio",
-   "terms": ["Valid for 21 days"],
+   "eligibility": "First-time guests only",
+   "terms": ["Use all 3 sessions within 21 days of purchase", "Standard weekly classes at Trigg only", "Excludes workshops, special events and training", "One person; non-transferable"],
    "activities": [],
    "format": "pack",
    "amount": 89,
-   "audience": "",
+   "audience": "new",
    "valid_until": "",
    "source_url": "https://momence.com/Sound-Healing-Perth/membership/%F0%9F%8C%BF-Intro-Offer-%E2%80%A2-3-Sessions-%E2%80%A2-%2489-(Valid-for-21-days)/732573",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
-
   {
    "category": "spa",
    "listing": "mosman-spas",
@@ -1195,7 +1186,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://mosmanspas.com.au/products/summer-signature-facial-x-1",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "spa",
@@ -1214,7 +1205,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://www.mersewellness.com.au/osborne-park-offers/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "spa",
@@ -1233,9 +1224,8 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://henosisandco.com.au/memberships/",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
-
   {
    "category": "beauty",
    "listing": "sante-skin-south-fremantle",
@@ -1254,7 +1244,8 @@
    "valid_until": "2026-11-30",
    "source_url": "https://bookings.gettimely.com/santeskinptyltd/book",
    "checked": "2026-11-01",
-   "note": "year inferred"
+   "note": "ended 2026-11-30",
+   "removed": true
   },
   {
    "category": "beauty",
@@ -1273,7 +1264,7 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://bookings.gettimely.com/beautboudoir/bb/book",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
   },
   {
    "category": "beauty",
@@ -1292,7 +1283,390 @@
    "audience": "",
    "valid_until": "",
    "source_url": "https://bookings.gettimely.com/glamournailbar/bb/book",
-   "checked": "2026-11-01"
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "yoga",
+   "listing": "modern-ritual-contrast",
+   "title": "Two weeks of unlimited yoga for $50",
+   "details": "First-timers at Modern Ritual in Maylands get two weeks of unlimited yoga and a buddy pass for $50. A $75 version adds two mini contrast sessions.",
+   "kind": "Intro offer",
+   "price": "$50",
+   "basis": "2 weeks unlimited yoga",
+   "includes": ["2 weeks unlimited yoga", "1 buddy pass"],
+   "eligibility": "First-time purchases only",
+   "terms": ["First-time purchases only", "A casual class purchase voids eligibility", "Active from your first booking", "$75 version adds 2 mini contrast sessions", "Conditions apply to the buddy pass"],
+   "activities": ["yoga"],
+   "format": "pass",
+   "amount": 50,
+   "audience": "new",
+   "days": 14,
+   "valid_until": "",
+   "source_url": "https://www.modernritualyoga.com/pricing",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "yoga",
+   "listing": "yab-yum-yoga",
+   "title": "21 days of unlimited yoga for $69",
+   "details": "First-time visitors to Yab Yum Yoga get 21 days of unlimited yoga for $69, counted from the first class booked. There is also an intro 10-class pass for $150.",
+   "kind": "Intro offer",
+   "price": "$69",
+   "basis": "21 days unlimited yoga",
+   "includes": ["Unlimited yoga for 21 days"],
+   "eligibility": "First-time studio visitors only",
+   "terms": ["First-time studio visitors only", "Valid 21 days from your first class booked", "Intro 10-class pass $150, 3-month expiry"],
+   "activities": ["yoga"],
+   "format": "pass",
+   "amount": 69,
+   "audience": "new",
+   "days": 21,
+   "valid_until": "",
+   "source_url": "https://www.yabyumyoga.com/pricing",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "yoga",
+   "listing": "the-studio-perth",
+   "title": "20 days of unlimited mat classes for $49",
+   "details": "The Studio Perth's intro offer is 20 days of unlimited mat classes for $49, or mat and reformer classes for $89. Buy it for East Victoria Park, or for Joondalup and Butler.",
+   "kind": "Intro offer",
+   "price": "$49",
+   "basis": "20 days unlimited mat classes",
+   "includes": ["Unlimited mat classes for 20 days", "$89 option adds reformer classes"],
+   "terms": ["Runs for 20 days", "Buy for East Victoria Park, or for Joondalup and Butler", "Join on autopay before it expires for $10 a week off"],
+   "activities": ["yoga", "pilates"],
+   "format": "pass",
+   "amount": 49,
+   "audience": "",
+   "days": 20,
+   "valid_until": "",
+   "source_url": "https://thestudioperth.com.au/pricing-victoria-park/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "fitness",
+   "listing": "spear-dojo-wangara",
+   "title": "Two weeks of unlimited martial arts for $29",
+   "details": "First-time visitors to Spear Dojo in Wangara get 14 days of unlimited classes for $29, across Zen Do Kai, Muay Thai, Brazilian jiu-jitsu and boxing.",
+   "kind": "Intro pass",
+   "price": "$29",
+   "basis": "14-day pass",
+   "includes": ["Unlimited age-appropriate classes", "Adults' and kids' classes"],
+   "eligibility": "New visitors only · ages 8+",
+   "terms": ["New visitors only, ages 8 and over", "One intro offer per person", "Valid 14 days from your first class, no extensions", "Classes must be booked ahead", "Non-refundable"],
+   "activities": ["fitness"],
+   "format": "pass",
+   "amount": 29,
+   "audience": "new",
+   "days": 14,
+   "valid_until": "",
+   "source_url": "https://www.speardojo.com/intro-pass/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "fitness",
+   "listing": "adrenaline-vault-belmont",
+   "title": "Starter Pack: 14 days of climbing for $35",
+   "details": "Adrenaline Vault's Starter Pack is 14 days of unlimited climbing at the Belmont and Cockburn Central gyms for $35, with gear hire included.",
+   "kind": "Starter pack",
+   "price": "$35",
+   "basis": "14 days unlimited climbing",
+   "includes": ["Unlimited climbing at both gyms", "Gear hire"],
+   "eligibility": "Once only",
+   "terms": ["Only if you have not bought a Starter Pack before", "Ask at reception when you arrive"],
+   "activities": ["fitness"],
+   "format": "pass",
+   "amount": 35,
+   "audience": "",
+   "days": 14,
+   "valid_until": "",
+   "source_url": "https://adrenalinevault.com.au/firsttimevisit/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "spa",
+   "listing": "recwell-wangara",
+   "title": "14 days of unlimited recovery and reformer for $99",
+   "details": "New clients at Recwell in Wangara get two weeks of unlimited access for $99: hot and cold pools, steam room, campfire sauna, recovery boots and reformer Pilates.",
+   "kind": "Intro pass",
+   "price": "$99",
+   "basis": "14-day pass",
+   "includes": ["Hot and cold pools, steam room, sauna", "Recovery boots", "Reformer Pilates"],
+   "eligibility": "New clients only",
+   "terms": ["New clients only", "Two weeks, unlimited visits"],
+   "activities": ["sauna", "pilates"],
+   "format": "pass",
+   "amount": 99,
+   "audience": "new",
+   "days": 14,
+   "valid_until": "",
+   "source_url": "https://www.recwell.com.au/contrast-trial",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "spa",
+   "listing": "reform-and-restore-studio",
+   "title": "Two weeks of unlimited reformer for $59",
+   "details": "New clients at Reform & Restore Studio get two weeks of unlimited reformer Pilates classes for $59. The studio has six reformers.",
+   "kind": "Intro pass",
+   "price": "$59",
+   "basis": "2 weeks unlimited reformer",
+   "includes": ["Unlimited reformer classes for 2 weeks"],
+   "eligibility": "New clients",
+   "terms": ["For new clients", "Reformer Pilates classes"],
+   "activities": ["pilates"],
+   "format": "pass",
+   "amount": 59,
+   "audience": "new",
+   "days": 14,
+   "valid_until": "",
+   "source_url": "https://reformandrestorestudio.com.au/pricing/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "spa",
+   "listing": "performance-pilates-physiotherapy-mount-hawthorn",
+   "title": "Introductory Pilates studio package for $390",
+   "details": "Performance Pilates has a five-session starter package for $390, usually $445: an initial session, one private and three semi-private, plus grip socks.",
+   "kind": "Introductory package",
+   "price": "$390",
+   "basis": "5 studio sessions, usually $445",
+   "includes": ["1 initial and 1 private session", "3 semi-private sessions", "Pair of grip socks"],
+   "terms": ["Valid for 6 weeks after the initial session", "South Perth and Mount Hawthorn studios", "Contact the studio to purchase"],
+   "activities": ["pilates"],
+   "format": "pack",
+   "amount": 390,
+   "audience": "",
+   "valid_until": "",
+   "source_url": "https://performancepilates.com.au/pilates-prices-in-perth/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "mind",
+   "listing": "yogaveda-wellness-fremantle",
+   "title": "10 days of unlimited yoga for $60",
+   "details": "New students at Yogaveda Wellness in Fremantle can buy an introductory pass for $60, with unlimited classes for 10 days.",
+   "kind": "Introductory pass",
+   "price": "$60",
+   "basis": "10 days unlimited classes",
+   "includes": ["Unlimited classes for 10 days"],
+   "eligibility": "New Yogaveda students only",
+   "terms": ["New Yogaveda students only", "Valid for 10 days"],
+   "activities": ["yoga"],
+   "format": "pass",
+   "amount": 60,
+   "audience": "new",
+   "days": 10,
+   "valid_until": "",
+   "source_url": "https://www.yogavedawellness.com/timetable-yoga-class-prices/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "mind",
+   "listing": "asana-breathwork",
+   "title": "Early bird: breathwork practitioner training $3,980",
+   "details": "Asana Breathwork's 100-hour practitioner training is $3,980 instead of $4,399 until 10 January 2027. It runs 1 March to 18 April 2027, online and in person.",
+   "kind": "Early bird",
+   "price": "$3,980",
+   "basis": "100-hour course, usually $4,399",
+   "includes": ["Live online training sessions", "Two in-person workshops", "3-night retreat, 15 to 18 April 2027"],
+   "terms": ["Pay in full or make the first instalment by 10 January 2027", "Price includes GST", "Course runs 1 March to 18 April 2027"],
+   "activities": [],
+   "format": "discount",
+   "amount": 3980,
+   "audience": "",
+   "valid_until": "2027-01-10",
+   "source_url": "https://asanabreathwork.com/training",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "experiences",
+   "listing": "spanda-school-retreats",
+   "title": "10 days of unlimited yoga for $49",
+   "details": "First-time visitors to Spanda School in Fremantle get 10 days of unlimited yoga, meditation and Pilates for $49, in the studio or livestreamed. A full month is $109.",
+   "kind": "Intro offer",
+   "price": "$49",
+   "basis": "10 days unlimited classes",
+   "includes": ["Unlimited yoga, meditation and Pilates", "Optional 1:1 wellness consultation", "In studio or livestreamed"],
+   "eligibility": "First-time visitors only",
+   "terms": ["First-time visitors only", "10 days start from your first class", "One-month version $109", "Workshops and events not included"],
+   "activities": ["yoga", "pilates"],
+   "format": "pass",
+   "amount": 49,
+   "audience": "new",
+   "days": 10,
+   "valid_until": "",
+   "source_url": "https://spandaschool.com/intro-offers/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "experiences",
+   "listing": "strive-for-fitness-kings-park",
+   "title": "Free first outdoor fitness session",
+   "details": "Strive for Fitness runs 60-minute outdoor group workouts for all fitness levels, and the first session is free.",
+   "kind": "Free first session",
+   "price": "Free",
+   "basis": "one 60-minute class",
+   "includes": ["One 60-minute group class"],
+   "eligibility": "First session",
+   "terms": ["First session only"],
+   "activities": ["fitness"],
+   "format": "single",
+   "amount": 0,
+   "audience": "",
+   "valid_until": "",
+   "source_url": "https://striveforfitness.com.au",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "experiences",
+   "listing": "house-of-hobby-west-perth",
+   "title": "10% off your first creative workshop",
+   "details": "Join House of Hobby's community through its website and get 10% off your first workshop with the West Perth studio.",
+   "kind": "First workshop",
+   "price": "10% off",
+   "basis": "your first workshop",
+   "includes": ["10% off one workshop"],
+   "eligibility": "First workshop",
+   "terms": ["Join the community through the link on the site", "First workshop only"],
+   "activities": [],
+   "format": "discount",
+   "amount": null,
+   "audience": "new",
+   "valid_until": "",
+   "source_url": "https://www.houseofhobby.net/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "natural",
+   "listing": "karrinyup-wellness-centre",
+   "title": "Free spine and posture assessment",
+   "details": "Karrinyup Wellness Centre offers a free visit with a chiropractor for a spinal and postural assessment and any questions you have. No obligation to go further.",
+   "kind": "Free assessment",
+   "price": "Free",
+   "basis": "one assessment visit",
+   "includes": ["Spinal examination", "Postural assessment", "Time for questions"],
+   "terms": ["No treatment is given at this visit", "No obligation to have treatment", "Book online or by phone"],
+   "activities": [],
+   "format": "single",
+   "amount": 0,
+   "audience": "",
+   "valid_until": "",
+   "source_url": "https://wellness-centre.com.au/free-spinal-health-assessment/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "bodywork",
+   "listing": "ellenbrook-remedial-massage",
+   "title": "Four remedial massages for $320, save $40",
+   "details": "Ellenbrook Remedial Massage sells a bundle of four remedial massages for $320, which it lists as a $40 saving. Four relaxation massages are $280.",
+   "kind": "Massage bundle",
+   "price": "$320",
+   "basis": "4 remedial massages",
+   "includes": ["4 remedial massages", "Deep tissue bundle also $320"],
+   "terms": ["Valid for 2 months", "Four relaxation massages $280"],
+   "activities": ["massage"],
+   "format": "pack",
+   "amount": 320,
+   "audience": "",
+   "valid_until": "",
+   "source_url": "https://www.ellenbrookremedialmassage.com/pricing-plans/plans-pricing",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "nutrition",
+   "listing": "the-wellness-store-mandurah",
+   "title": "$5 off your first online order",
+   "details": "The Wellness Store in Mandurah emails a personal code for $5 off your first online order of $35 or more in products, including pickup orders.",
+   "kind": "First order",
+   "price": "$5 off",
+   "basis": "first online order of $35 or more",
+   "includes": ["Works for postage or pickup"],
+   "eligibility": "First online order",
+   "terms": ["Minimum $35 in products, excluding postage", "Enter your email to get the code", "One use per customer and address", "Code valid for 30 days from issue", "Not combinable with other offers"],
+   "activities": [],
+   "format": "discount",
+   "amount": null,
+   "audience": "new",
+   "valid_until": "",
+   "source_url": "https://www.thewellnessstoremandurah.com.au/",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "creative",
+   "listing": "art-of-therapy",
+   "title": "New clients: 3 art therapy sessions for $300",
+   "details": "New clients at Art of Therapy can book an intro package of three individual sessions for $300. The site values them at $450.",
+   "kind": "New-client package",
+   "price": "$300",
+   "basis": "3 individual sessions, valued at $450",
+   "includes": ["3 individual art therapy sessions"],
+   "eligibility": "New clients",
+   "terms": ["For your first 3 sessions"],
+   "activities": [],
+   "format": "pack",
+   "amount": 300,
+   "audience": "new",
+   "valid_until": "",
+   "source_url": "https://www.artoftherapy.com.au/offerings",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "allied",
+   "listing": "star-physio",
+   "title": "Strength screening for $199 until 31 January",
+   "details": "Star Physio's Strength & Longevity Screening is $199 as an introductory offer, usually $299, until 31 January 2027. It includes digital strength testing and a personal scorecard.",
+   "kind": "Introductory offer",
+   "price": "$199",
+   "basis": "one screening, usually $299",
+   "includes": ["Digital strength testing", "Functional strength and endurance tests", "Personal scorecard and recommendations"],
+   "terms": ["Available until 31 January 2027", "With physiotherapists and exercise scientists"],
+   "activities": ["fitness"],
+   "format": "single",
+   "amount": 199,
+   "audience": "",
+   "valid_until": "2027-01-31",
+   "source_url": "https://starphysiowa.com.au/strength-for-life/",
+   "checked": "2027-01-01",
+   "note": "Usual price $299 is stated in the clinic's Christmas 2026 newsletter on the same site."
+  },
+  {
+   "category": "allied",
+   "listing": "doubleview-podiatry",
+   "title": "Free 20-minute first podiatry assessment",
+   "details": "Doubleview Podiatry in Scarborough offers a free 20-minute initial assessment with a podiatrist, booked through the link on its homepage.",
+   "kind": "Free assessment",
+   "price": "Free",
+   "basis": "20-minute initial assessment",
+   "includes": ["20 minutes with a podiatrist"],
+   "eligibility": "Initial assessment",
+   "terms": ["Book through the link on the homepage"],
+   "activities": [],
+   "format": "single",
+   "amount": 0,
+   "audience": "",
+   "valid_until": "",
+   "source_url": "https://doubleviewpodiatry.com.au",
+   "checked": "2027-01-01"
+  },
+  {
+   "category": "allied",
+   "listing": "wa-health-group",
+   "title": "Free 15-minute health assessment",
+   "details": "WA Health Group starts with a free 15-minute assessment of your concerns, goals and lifestyle, then matches you with a clinician.",
+   "kind": "Free assessment",
+   "price": "Free",
+   "basis": "15-minute assessment",
+   "includes": ["15-minute assessment"],
+   "terms": ["First step before treatment"],
+   "activities": [],
+   "format": "single",
+   "amount": 0,
+   "audience": "",
+   "valid_until": "",
+   "source_url": "https://wahealthgroup.com.au",
+   "checked": "2027-01-01"
   }
  ]
 }
