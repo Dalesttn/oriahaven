@@ -1,0 +1,15 @@
+{
+ "_about": "Cabernet & Canvas's own class photos, from its own website, at Dale's request (2 Jan 2027). Stock images and photos of children were left out. The batch's other six listings use downloaded copies of their Google photos. Remove on an owner's request.",
+ "batch": "2027-01-02-thai-paint",
+ "listings": [
+  {
+   "key": "cabernet-canvas-myaree",
+   "name": "Cabernet & Canvas",
+   "photos": [
+    {"file": "cabernet-canvas-myaree-1.jpg", "alt": "A group showing their finished canvases at a Cabernet & Canvas class", "src": "https://cabernetandcanvas.com.au/wp-content/uploads/2023/06/Paint-Sip-1.jpg", "page": "https://cabernetandcanvas.com.au/private-parties/"},
+    {"file": "cabernet-canvas-myaree-2.jpg", "alt": "Two painters in aprons holding portraits they painted of each other", "src": "https://cabernetandcanvas.com.au/wp-content/uploads/2026/12/PaintYourMatemaingirls-2.jpg", "page": "https://cabernetandcanvas.com.au/"},
+    {"file": "cabernet-canvas-myaree-3.jpg", "alt": "Several people painting one large canvas together at Cabernet & Canvas", "src": "https://cabernetandcanvas.com.au/wp-content/uploads/2023/06/P1066302.jpg", "page": "https://cabernetandcanvas.com.au/private-parties/"}
+   ]
+  }
+ ]
+}
