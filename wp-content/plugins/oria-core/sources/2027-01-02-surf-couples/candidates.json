@@ -1,0 +1,555 @@
+{
+ "batch": "2027-01-02-surf-couples",
+ "_note": "Surf schools and couples counselling, Perth. Facts from each business's own site, read 1 January 2027; excerpts verbatim.",
+ "candidates": [
+  {
+   "key": "go-surf-perth",
+   "category": "surf-lessons",
+   "status": "candidate",
+   "name": "Go Surf Perth",
+   "kind": "place",
+   "website": "https://www.gosurfperth.com/",
+   "source_urls": [
+    "https://www.gosurfperth.com/",
+    "https://www.gosurfperth.com/adult-group-surf-course/",
+    "https://www.gosurfperth.com/scarborough-beach-surfing-lessons/",
+    "https://www.gosurfperth.com/leighton-beach-fremantle/",
+    "https://www.gosurfperth.com/contact/"
+   ],
+   "suburb": "Scarborough",
+   "region": "north",
+   "meeting_point": "",
+   "address": "Brighton Beach, Scarborough WA 6019",
+   "meeting_varies": false,
+   "blurb": "A surf school teaching small groups at Brighton Beach, the quiet end of Scarborough, from October to April and at Leighton Beach in North Fremantle from May to September. Lessons run 90 minutes with a coach, soft board and wetsuit. You need to be able to swim 50 metres.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.gosurfperth.com/adult-group-surf-course/"
+   },
+   "cost": "paid",
+   "price_note": "Adult group lessons $55, three for $150 or five for $235, board and wetsuit included",
+   "price_from": 55,
+   "schedule": "Weekends at 7:30, 9:30 and 11:30am, plus weekday lessons",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Lesson length",
+     "value": "1.5 hours"
+    },
+    {
+     "label": "Group size",
+     "value": "3 to 6 people per coach"
+    },
+    {
+     "label": "Ages",
+     "value": "Adult groups 13 and over; kids’ groups from 8"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "info@gosurfperth.com",
+    "phone": "0416 882 743"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.gosurfperth.com/contact/",
+     "excerpt": "Go Surf Perth"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "Small group lessons for complete beginners and surfers ready to improve"
+    },
+    {
+     "field": "location",
+     "url": "https://www.gosurfperth.com/scarborough-beach-surfing-lessons/",
+     "excerpt": "Brighton Beach, Scarborough"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "From $55, wetsuit & board included"
+    },
+    {
+     "field": "price",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "$235"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "Weekends 7:30, 9:30 or 11:30am"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "Ages 13+, beginners to improvers"
+    },
+    {
+     "field": "join",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "Book a lesson"
+    },
+    {
+     "field": "detail:Lesson length",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "Every lesson is 1.5 hours with a coach, board and wetsuit"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://www.gosurfperth.com/adult-group-surf-course/",
+     "excerpt": "3–6 people per coach"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.gosurfperth.com/scarborough-beach-surfing-lessons/",
+     "excerpt": "8 and up, kids to adults"
+    }
+   ]
+  },
+  {
+   "key": "salt-and-mantra",
+   "category": "surf-lessons",
+   "status": "candidate",
+   "name": "Salt and Mantra",
+   "kind": "place",
+   "website": "https://www.saltandmantra.com.au/",
+   "source_urls": [
+    "https://www.saltandmantra.com.au/",
+    "https://www.saltandmantra.com.au/surf-lessons-group",
+    "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here",
+    "https://www.saltandmantra.com.au/contact-us-phone-email-map"
+   ],
+   "suburb": "Secret Harbour",
+   "region": "peel",
+   "meeting_point": "",
+   "address": "Secret Harbour Beach, Albenga Place car park, Secret Harbour WA 6173",
+   "meeting_varies": false,
+   "blurb": "Surf lessons at Secret Harbour Beach, south of Rockingham. The Sunday morning group takes adults and children, with a soft board, wetsuit, bright rash vest and sunscreen supplied. Private lessons, a four-week women’s program, longboarding for beginners and yoga are on the menu as well.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here"
+   },
+   "cost": "paid",
+   "price_note": "Sunday group lesson $60.50; private lesson $121 for one, $165 for two, $198 for three or $231 for four",
+   "price_from": 60.5,
+   "schedule": "Sundays, 8:30 to 10am",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Lesson length",
+     "value": "1.5 hours"
+    },
+    {
+     "label": "Group size",
+     "value": "One coach to eight people"
+    },
+    {
+     "label": "Ages",
+     "value": "Kids and adults; SurfGroms program for ages 5 to 12"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "saltandmantra@gmail.com",
+    "phone": "0419 958 813"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.saltandmantra.com.au/contact-us-phone-email-map",
+     "excerpt": "Salt and Mantra"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.saltandmantra.com.au/surf-lessons-group",
+     "excerpt": "learn the basics together"
+    },
+    {
+     "field": "location",
+     "url": "https://www.saltandmantra.com.au/surf-lessons-group",
+     "excerpt": "Albenga Place entrance to the Secret Harbour car park"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.saltandmantra.com.au/surf-lessons-group",
+     "excerpt": "$60.50 per person"
+    },
+    {
+     "field": "price",
+     "url": "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here",
+     "excerpt": "$165 for 2 people"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.saltandmantra.com.au/surf-lessons-group",
+     "excerpt": "Every Sunday @ 8:30am to 10:00am"
+    },
+    {
+     "field": "beginner",
+     "url": "https://www.saltandmantra.com.au/surf-lessons-group",
+     "excerpt": "This is a great way to get an introduction to Surfing"
+    },
+    {
+     "field": "join",
+     "url": "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here",
+     "excerpt": "Weekend Group Surf Lessons"
+    },
+    {
+     "field": "detail:Lesson length",
+     "url": "https://www.saltandmantra.com.au/surf-lessons-group",
+     "excerpt": "Duration: 1.5 hours"
+    },
+    {
+     "field": "detail:Group size",
+     "url": "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here",
+     "excerpt": "one coach per eight participants"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here",
+     "excerpt": "children from 5-12 years old"
+    }
+   ]
+  },
+  {
+   "key": "surfing-wa-surf-school",
+   "category": "surf-lessons",
+   "status": "candidate",
+   "name": "Surfing WA Surf School",
+   "kind": "place",
+   "website": "https://surfingwasurfschool.com.au/",
+   "source_urls": [
+    "https://surfingwasurfschool.com.au/"
+   ],
+   "suburb": "Trigg",
+   "region": "north",
+   "meeting_point": "",
+   "address": "368 West Coast Drive, Trigg WA 6029",
+   "meeting_varies": false,
+   "blurb": "The surf school run by Surfing WA, based at Trigg for more than 40 years. There are weekend and school-holiday learn-to-surf programs for teenagers and adults, a women-only program called Beyond Waves, and the Groms levels for children. Beginner lessons stay in water no deeper than your knees.",
+   "join": {
+    "method": "booking",
+    "url": "https://surfingwasurfschool.com.au/"
+   },
+   "cost": "unknown",
+   "price_note": "",
+   "schedule": "",
+   "beginner": "yes",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Ages",
+     "value": "Separate lessons for kids, teens and adults"
+    }
+   ],
+   "flags": [
+    "Lesson prices only appear inside the booking tool"
+   ],
+   "contact": {
+    "email": "info@surfingwasurfschool.com.au",
+    "phone": "(08) 9448 0004"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://surfingwasurfschool.com.au/",
+     "excerpt": "Surfing WA Surf School"
+    },
+    {
+     "field": "activity",
+     "url": "https://surfingwasurfschool.com.au/",
+     "excerpt": "LEARN TO SURF"
+    },
+    {
+     "field": "location",
+     "url": "https://surfingwasurfschool.com.au/",
+     "excerpt": "368 West Coast Drive, TRIGG WA 6029"
+    },
+    {
+     "field": "beginner",
+     "url": "https://surfingwasurfschool.com.au/",
+     "excerpt": "All Beginner Lessons are conducted in shallow water"
+    },
+    {
+     "field": "join",
+     "url": "https://surfingwasurfschool.com.au/",
+     "excerpt": "book all our lessons below!"
+    },
+    {
+     "field": "detail:Ages",
+     "url": "https://surfingwasurfschool.com.au/",
+     "excerpt": "ADULT LESSONS - CLICK HERE TO BOOK"
+    }
+   ]
+  },
+  {
+   "key": "mindstate-psychology",
+   "category": "couples-counselling",
+   "status": "candidate",
+   "name": "Mindstate Psychology",
+   "kind": "practice",
+   "website": "https://www.mindstatepsychology.com.au/",
+   "source_urls": [
+    "https://www.mindstatepsychology.com.au/",
+    "https://www.mindstatepsychology.com.au/psychological-therapy/relationship-counselling-perth",
+    "https://www.mindstatepsychology.com.au/psychological-therapy/fees",
+    "https://www.mindstatepsychology.com.au/contact-us"
+   ],
+   "suburb": "South Perth",
+   "region": "central",
+   "meeting_point": "",
+   "address": "Unit 3, 11 Richardson Street, South Perth WA 6151",
+   "meeting_varies": false,
+   "blurb": "A psychology practice on Richardson Street in South Perth that sees couples, families and individuals, in person or online across WA. Couples sessions are with a psychologist; the practice lists emotionally focused therapy among the approaches it uses. No Medicare rebate applies to couples counselling.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.mindstatepsychology.com.au/contact-us"
+   },
+   "cost": "paid",
+   "price_note": "Most psychologists charge $230 to $320 for a 50-minute session, plus $35 for couples; after-hours appointments may add $30",
+   "price_from": 265,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Who it is for",
+     "value": "Couples, families and individuals"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes, across WA"
+    }
+   ],
+   "flags": [
+    "Fee list on the site is dated July 2025"
+   ],
+   "contact": {
+    "email": "info@mindstatepsychology.com.au",
+    "phone": "(08) 9450 1618"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.mindstatepsychology.com.au/psychological-therapy/relationship-counselling-perth",
+     "excerpt": "Mindstate Psychology"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.mindstatepsychology.com.au/psychological-therapy/relationship-counselling-perth",
+     "excerpt": "Relationship & Marriage Counselling in Perth, WA"
+    },
+    {
+     "field": "location",
+     "url": "https://www.mindstatepsychology.com.au/contact-us",
+     "excerpt": "Unit 3, 11 Richardson Street, South Perth"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.mindstatepsychology.com.au/psychological-therapy/fees",
+     "excerpt": "couples counselling attracts a $35 surcharge"
+    },
+    {
+     "field": "price",
+     "url": "https://www.mindstatepsychology.com.au/psychological-therapy/fees",
+     "excerpt": "$230.00"
+    },
+    {
+     "field": "join",
+     "url": "https://www.mindstatepsychology.com.au/contact-us",
+     "excerpt": "Book appointments online"
+    },
+    {
+     "field": "detail:Who it is for",
+     "url": "https://www.mindstatepsychology.com.au/psychological-therapy/relationship-counselling-perth",
+     "excerpt": "support individuals, couples and families"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://www.mindstatepsychology.com.au/psychological-therapy/relationship-counselling-perth",
+     "excerpt": "online couples counselling in WA"
+    }
+   ]
+  },
+  {
+   "key": "the-hart-centre",
+   "category": "couples-counselling",
+   "status": "candidate",
+   "name": "The Hart Centre",
+   "kind": "practice",
+   "website": "https://www.thehartcentre.com.au/",
+   "source_urls": [
+    "https://www.thehartcentre.com.au/",
+    "https://www.thehartcentre.com.au/city/perth/"
+   ],
+   "suburb": "",
+   "region": "central",
+   "meeting_point": "",
+   "address": "",
+   "meeting_varies": true,
+   "blurb": "A national relationship counselling service that matches couples with one of its Perth therapists. Rooms are spread across the city, including Fremantle, Claremont, Mount Hawthorn, Scarborough, Carine and Ellenbrook, and some therapists work online. Each one sets their own fee and shows it on their profile.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.thehartcentre.com.au/city/perth/"
+   },
+   "cost": "paid",
+   "price_note": "$150 to $330 for a 50-minute session, set by each therapist; matching is free and a $50 deposit holds the booking",
+   "price_from": 150,
+   "schedule": "",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Who it is for",
+     "value": "Couples, families and individuals"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes, with some therapists"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "",
+    "phone": "1300 830 552"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "The Hart Centre"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "Relationship & Marriage Counselling Perth"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "Each therapist publishes their fee on their profile"
+    },
+    {
+     "field": "price",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "$150–330"
+    },
+    {
+     "field": "join",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "Book your session"
+    },
+    {
+     "field": "detail:Who it is for",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "Family Therapy Perth"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://www.thehartcentre.com.au/city/perth/",
+     "excerpt": "in person or online"
+    }
+   ]
+  },
+  {
+   "key": "relationships-australia-wa",
+   "category": "couples-counselling",
+   "status": "candidate",
+   "name": "Relationships Australia WA",
+   "kind": "practice",
+   "website": "https://www.relationshipswa.org.au/",
+   "source_urls": [
+    "https://www.relationshipswa.org.au/",
+    "https://www.relationshipswa.org.au/services/counselling",
+    "https://www.relationshipswa.org.au/locations"
+   ],
+   "suburb": "West Leederville",
+   "region": "central",
+   "meeting_point": "",
+   "address": "Ground Level, 22 Southport Street, West Leederville WA 6007",
+   "meeting_varies": false,
+   "blurb": "A relationship support organisation that has worked in Western Australia for more than 70 years. Counselling is for couples, families, individuals and children, and the fee follows household income. You don’t need a referral. Perth branches include West Leederville, Fremantle, Joondalup, Midland, Gosnells and Kwinana.",
+   "join": {
+    "method": "booking",
+    "url": "https://www.relationshipswa.org.au/services/counselling"
+   },
+   "cost": "paid",
+   "price_note": "Fee per session on a sliding scale based on household income; ask when you call 1300 364 277",
+   "schedule": "Day and evening appointments at all branches",
+   "beginner": "unknown",
+   "come_alone": "unknown",
+   "tags": [],
+   "details": [
+    {
+     "label": "Who it is for",
+     "value": "Couples, families, individuals and children"
+    },
+    {
+     "label": "Online sessions",
+     "value": "Yes, by phone or online"
+    }
+   ],
+   "flags": [],
+   "contact": {
+    "email": "",
+    "phone": "1300 364 277"
+   },
+   "evidence": [
+    {
+     "field": "name",
+     "url": "https://www.relationshipswa.org.au/locations",
+     "excerpt": "Relationships Australia WA"
+    },
+    {
+     "field": "activity",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "People can attend counselling as individuals, couples, or as a family"
+    },
+    {
+     "field": "location",
+     "url": "https://www.relationshipswa.org.au/locations",
+     "excerpt": "22 Southport Street"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "The fee for counselling per session is based on a sliding scale"
+    },
+    {
+     "field": "price",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "according to the household income"
+    },
+    {
+     "field": "schedule",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "Day and evening appointments are available at all branches"
+    },
+    {
+     "field": "join",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "simply telephone for an appointment"
+    },
+    {
+     "field": "detail:Who it is for",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "Counselling for children is also available"
+    },
+    {
+     "field": "detail:Online sessions",
+     "url": "https://www.relationshipswa.org.au/services/counselling",
+     "excerpt": "counselling support via phone or online"
+    }
+   ]
+  }
+ ]
+}

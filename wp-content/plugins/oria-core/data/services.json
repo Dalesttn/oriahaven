@@ -1412,7 +1412,6 @@
     "community"
    ],
    "aliases": [
-    "couples counselling",
     "group counselling",
     "integrative counselling",
     "nature-based counselling"
@@ -1421,6 +1420,25 @@
     "Talking, one-to-one",
     "You set the agenda",
     "A regular time that holds"
+   ]
+  },
+  {
+   "slug": "couples-counselling",
+   "name": "Couples counselling",
+   "categories": [
+    "mind"
+   ],
+   "aliases": [
+    "relationship counselling",
+    "marriage counselling",
+    "couples therapy",
+    "relationship therapy"
+   ],
+   "note": "Both of you, one counsellor, one room",
+   "traits": [
+    "Two people and a counsellor",
+    "You both set the agenda",
+    "In person or online"
    ]
   },
   {

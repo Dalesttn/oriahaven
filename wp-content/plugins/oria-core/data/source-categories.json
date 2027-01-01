@@ -691,6 +691,65 @@
 				]
 			},
 			"scene": "scene-paint-and-sip"
+		},
+		{
+			"key": "surf-lessons",
+			"slug": "surf-lessons",
+			"name": "Surf Lessons",
+			"taxonomy": "practice",
+			"parent": "nature",
+			"kind": "place",
+			"feelings": [
+				"move",
+				"connect"
+			],
+			"intro": "Perth surf schools supply the board and wetsuit and teach beginners in white water close to shore. Compare them by beach, lesson length, group size and price.",
+			"tags": [],
+			"details": [
+				"Lesson length",
+				"Group size",
+				"Ages"
+			],
+			"description": "Surf lessons in Perth for beginners and improvers: surf schools by beach, lesson length, group size and price.",
+			"glance": {
+				"eyebrow": "Your lesson at a glance",
+				"heading": "Know the beach before you paddle out.",
+				"when": "Lesson times",
+				"summary": [
+					"Lesson length",
+					"Group size",
+					"cost"
+				]
+			},
+			"scene": "scene-surf-lessons"
+		},
+		{
+			"key": "couples-counselling",
+			"slug": "couples-counselling",
+			"name": "Couples counselling",
+			"taxonomy": "service",
+			"home": "mind",
+			"kind": "practice",
+			"feelings": [
+				"connect"
+			],
+			"intro": "",
+			"tags": [],
+			"details": [
+				"Who it is for",
+				"Online sessions"
+			],
+			"glance": {
+				"eyebrow": "The practice at a glance",
+				"heading": "Before you make contact.",
+				"when": "Appointment times",
+				"summary": [
+					"Who it is for",
+					"Online sessions",
+					"cost"
+				]
+			},
+			"scene": "scene-counselling"
 		}
 	]
 }

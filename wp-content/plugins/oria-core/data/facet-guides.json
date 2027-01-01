@@ -1848,6 +1848,98 @@
           "line": "Another hands-on night out"
         }
       ]
+    },
+    "cat:surf-lessons": {
+      "title": "Surf Lessons Perth: {count} Surf Schools & Prices | Oria Haven",
+      "h1": "Surf lessons in Perth",
+      "phrase": "Surf lessons",
+      "description": "Compare {count} Perth surf schools at Scarborough, Trigg, Leighton and Secret Harbour: group lessons from $55, with lesson length, group size and age limits.",
+      "intro": [
+        "{count} surf schools are listed here, at Scarborough, Trigg and Secret Harbour. All of them teach beginners, and all of them supply the board and wetsuit. A first lesson usually starts on the sand, where you practise getting to your feet, then moves into white water close to shore.",
+        "Go Surf Perth is the cheapest with a published price: $55 for 90 minutes, or $235 for five lessons. Salt and Mantra’s Sunday group at Secret Harbour is $60.50 for 90 minutes. Surfing WA at Trigg only shows prices once you pick a lesson in its booking tool.",
+        "Group size varies. Go Surf Perth keeps to six people or fewer per coach, and Salt and Mantra has one coach to eight. For a coach to yourself, a private lesson at Salt and Mantra is $121, or $165 for two of you.",
+        "Check the beach for your date. Go Surf Perth teaches at Brighton Beach in Scarborough from October to April and moves to Leighton Beach in North Fremantle from May to September. Be honest about your swimming too: Go Surf Perth asks that you can swim 50 metres."
+      ],
+      "faq": [
+        {
+          "q": "How much are surf lessons in Perth?",
+          "a": "A group lesson is $55 for 90 minutes at Go Surf Perth and $60.50 for 90 minutes at Salt and Mantra. Booking five at Go Surf Perth brings it down to $47 each. Surfing WA shows its prices in its booking tool. Prices were read on each school’s own site on 1 January 2027."
+        },
+        {
+          "q": "Where can beginners learn to surf in Perth?",
+          "a": "Go Surf Perth teaches at Brighton Beach in Scarborough over summer and at Leighton Beach in North Fremantle in winter. Surfing WA teaches at Trigg, and Salt and Mantra at Secret Harbour, south of Rockingham."
+        },
+        {
+          "q": "Do I need my own board or wetsuit?",
+          "a": "No. All three schools include both in the lesson. Bring swimmers, a towel and sunscreen."
+        },
+        {
+          "q": "Can adults learn to surf?",
+          "a": "Yes. Go Surf Perth and Surfing WA run group lessons for adults, and Salt and Mantra’s Sunday group is for adults and kids together."
+        },
+        {
+          "q": "What age can kids start surf lessons?",
+          "a": "Salt and Mantra’s SurfGroms program is for ages 5 to 12, and Go Surf Perth takes kids from 8. Surfing WA has separate kids’ programs."
+        },
+        {
+          "q": "Are there women-only surf lessons in Perth?",
+          "a": "Yes. Surfing WA runs a women-only program called Beyond Waves at Trigg, and Salt and Mantra has a four-week women’s program called Queens of Stoke."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/swimming-lessons/",
+          "label": "Swimming lessons",
+          "line": "Worth doing first if 50 metres is a stretch"
+        },
+        {
+          "path": "/explore/perth/ocean-swimming/",
+          "label": "Ocean swimming",
+          "line": "Groups that swim off the same beaches"
+        }
+      ]
+    },
+    "couples-counselling": {
+      "title": "Couples Counselling Perth: {count} Services & Fees",
+      "h1": "Couples counselling in Perth",
+      "phrase": "Couples counselling",
+      "description": "Compare {count} couples and marriage counselling services in Perth, from Joondalup to Fremantle: published fees, who you see and whether they work online.",
+      "all_categories": true,
+      "intro": [
+        "{count} services here see couples, and they aren’t all the same kind of practice. Some are one counsellor working alone, such as Market Street Counselling in Fremantle and Joondalup Counselling. Mindstate Psychology in South Perth is a team of psychologists, The Hart Centre matches you with a therapist near you, and Relationships Australia WA has branches across the city.",
+        "Market Street Counselling charges $130 for a 50-minute couples session, and Joondalup Counselling $195 for 55 minutes. The Hart Centre’s Perth therapists set their own fees, from $150 to $330. At Mindstate Psychology most psychologists charge $230 to $320, plus $35 for couples. Relationships Australia WA sets its fee by household income.",
+        "Don’t count on Medicare. Mindstate Psychology and The Hart Centre both say relationship counselling doesn’t qualify for a rebate. Some private health extras cover counselling, so check with your fund before you book.",
+        "If you’re afraid of your partner, couples counselling isn’t the place to start. Call 1800RESPECT on 1800 737 732 at any hour, or 000 in an emergency. Oria Haven is a directory, not a health or crisis service."
+      ],
+      "faq": [
+        {
+          "q": "How much does couples counselling cost in Perth?",
+          "a": "From $130 for 50 minutes at Market Street Counselling in Fremantle to around $330 with some therapists at The Hart Centre. Joondalup Counselling charges $195 for 55 minutes. Relationships Australia WA uses a sliding scale based on household income. Fees were read on each service’s own site on 1 January 2027."
+        },
+        {
+          "q": "Is couples counselling covered by Medicare?",
+          "a": "Generally no. Mindstate Psychology and The Hart Centre both say relationship counselling isn’t eligible for a Medicare rebate. Your private health extras may cover some of it, depending on your policy and who you see."
+        },
+        {
+          "q": "Is there low-cost couples counselling in Perth?",
+          "a": "Relationships Australia WA sets its fee by household income, and you don’t need a referral. Market Street Counselling in Fremantle has the lowest fixed couples fee we found, $130, and also offers some reduced-fee places."
+        },
+        {
+          "q": "What if my partner won’t come?",
+          "a": "You can start alone. Joondalup Counselling says so directly, and every service here also sees people one-to-one."
+        },
+        {
+          "q": "Can we do couples counselling online?",
+          "a": "Yes. Mindstate Psychology, The Hart Centre, Relationships Australia WA, Market Street Counselling and Joondalup Counselling all offer online sessions."
+        }
+      ],
+      "see_also": [
+        {
+          "path": "/explore/perth/mind/counselling/",
+          "label": "Counselling",
+          "line": "One-to-one sessions, if you’d rather start alone"
+        }
+      ]
     }
   }
 }

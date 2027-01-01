@@ -1969,6 +1969,48 @@
         "Where a venue doesn't say something, it is counted as not stated -- never as no.",
         "Prices, inclusions and dates change. Check the venue's own site before you book."
       ]
+    },
+    "cat:surf-lessons": {
+      "city": "perth",
+      "checked": "2027-01-01",
+      "basis": "details published by 3 Perth surf schools on their own websites",
+      "snapshot": "Group lesson from $55",
+      "venues": 3,
+      "items": [
+        {
+          "label": "Cheapest lesson",
+          "value": "$55",
+          "note": "Go Surf Perth, Scarborough, 1.5 hours. Salt and Mantra, Secret Harbour, is $60.50.",
+          "links": {
+            "Go Surf Perth": "go-surf-perth-scarborough",
+            "Salt and Mantra": "salt-and-mantra-secret-harbour"
+          },
+          "group": "lead"
+        },
+        {
+          "label": "Cheapest per lesson",
+          "value": "$47",
+          "note": "Go Surf Perth’s five-lesson course, $235.",
+          "group": "lead"
+        },
+        {
+          "label": "Board and wetsuit",
+          "value": "3 of 3",
+          "note": "Included in the lesson at every school.",
+          "group": "lead"
+        },
+        {
+          "label": "Private lesson",
+          "value": "$121",
+          "note": "One person at Salt and Mantra; $165 for two.",
+          "group": "detail"
+        }
+      ],
+      "method": [
+        "Single group lesson for one adult; courses and school-holiday programs left out.",
+        "Surfing WA Surf School shows prices only inside its booking tool, so it isn’t in the price range.",
+        "Prices and inclusions change. Check the school’s own site before you book."
+      ]
     }
   }
 }

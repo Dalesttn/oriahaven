@@ -1,0 +1,87 @@
+{
+ "batch": "2027-01-02-surf-couples",
+ "_note": "Every domain considered. decision: fetch = own site used as evidence; reject = ruled out, with reason.",
+ "sources": [
+  {
+   "category": "surf-lessons",
+   "domain": "gosurfperth.com",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.gosurfperth.com/",
+    "https://www.gosurfperth.com/adult-group-surf-course/",
+    "https://www.gosurfperth.com/scarborough-beach-surfing-lessons/",
+    "https://www.gosurfperth.com/leighton-beach-fremantle/",
+    "https://www.gosurfperth.com/contact/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "surf-lessons",
+   "domain": "surfschool.com",
+   "type": "studio-site",
+   "decision": "reject",
+   "urls": [],
+   "reason": "Scarborough Beach Surf School. The site answers our importer with 403, so nothing from it was used. Add by hand if the school claims or submits a listing."
+  },
+  {
+   "category": "surf-lessons",
+   "domain": "saltandmantra.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.saltandmantra.com.au/",
+    "https://www.saltandmantra.com.au/surf-lessons-group",
+    "https://www.saltandmantra.com.au/learn-to-surf-secret-harbour-book-your-lesson-here",
+    "https://www.saltandmantra.com.au/contact-us-phone-email-map"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "surf-lessons",
+   "domain": "surfingwasurfschool.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://surfingwasurfschool.com.au/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "couples-counselling",
+   "domain": "mindstatepsychology.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.mindstatepsychology.com.au/",
+    "https://www.mindstatepsychology.com.au/psychological-therapy/relationship-counselling-perth",
+    "https://www.mindstatepsychology.com.au/psychological-therapy/fees",
+    "https://www.mindstatepsychology.com.au/contact-us"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "couples-counselling",
+   "domain": "thehartcentre.com.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.thehartcentre.com.au/",
+    "https://www.thehartcentre.com.au/city/perth/"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  },
+  {
+   "category": "couples-counselling",
+   "domain": "relationshipswa.org.au",
+   "type": "studio-site",
+   "decision": "fetch",
+   "urls": [
+    "https://www.relationshipswa.org.au/",
+    "https://www.relationshipswa.org.au/services/counselling",
+    "https://www.relationshipswa.org.au/locations"
+   ],
+   "reason": "The business's own site; every quoted page listed."
+  }
+ ]
+}
