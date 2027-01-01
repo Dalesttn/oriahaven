@@ -60,7 +60,9 @@ function bootstrap(): void {
 	add_action( 'init', __NAMESPACE__ . '\route', 10 );
 	add_filter( 'query_vars', __NAMESPACE__ . '\query_vars' );
 	add_action( 'parse_query', __NAMESPACE__ . '\fix_query' );
+	add_action( 'template_redirect', __NAMESPACE__ . '\merge_same_as_facet', 3 );
 	add_action( 'template_redirect', __NAMESPACE__ . '\facet_404', 4 );
+	add_filter( 'wpseo_exclude_from_sitemap_by_term_ids', __NAMESPACE__ . '\exclude_same_as_facet' );
 	add_action( 'template_redirect', __NAMESPACE__ . '\retire_old_category', 7 );
 	add_filter( 'template_include', __NAMESPACE__ . '\template' );
 
@@ -518,6 +520,23 @@ function url(): string {
 	return home_url( '/' . PATH . '/' );
 }
 
+/**
+ * A category that is also a facet of its parent, listing the same places
+ * under two addresses: /smoothies-juice/ and /nutrition/smoothies-juice/
+ * both showed the juice bars, and both were indexed. The facet page is the
+ * one Google ranks, so the category answers there. Slug => parent slug.
+ */
+const SAME_AS_FACET = array( 'smoothies-juice' => 'nutrition' );
+
+/** /explore/perth/smoothies-juice/, and anything under it, to the facet page. */
+function merge_same_as_facet(): void {
+	$term = is_tax( Taxonomies\PRACTICE ) ? get_queried_object() : null;
+	if ( $term instanceof \WP_Term && isset( SAME_AS_FACET[ $term->slug ] ) && 'live' === mode() ) {
+		wp_safe_redirect( category_url( $term ), 301 );
+		exit;
+	}
+}
+
 function category_url( \WP_Term $term, ?array $city = null ): string {
 	/*
 	 * /explore/{city}/{category}/. The city defaults to the one being viewed,
@@ -527,7 +546,8 @@ function category_url( \WP_Term $term, ?array $city = null ): string {
 	 * PATH is still the old segment and still routes; phase 6 retires it.
 	 */
 	if ( function_exists( '\Oria\Core\Explore\base_url' ) ) {
-		return \Oria\Core\Explore\base_url( $city ) . $term->slug . '/';
+		$parent = 'live' === mode() ? ( SAME_AS_FACET[ $term->slug ] ?? '' ) : '';
+		return \Oria\Core\Explore\base_url( $city ) . ( '' !== $parent ? $parent . '/' : '' ) . $term->slug . '/';
 	}
 
 	return home_url( '/' . PATH . '/' . $term->slug . '/' );
@@ -1397,6 +1417,9 @@ function sitemap_entries(): array {
 			}
 		}
 
+		if ( isset( SAME_AS_FACET[ $practice->slug ] ) ) {
+			continue; // answers at its parent's facet page; see merge_same_as_facet()
+		}
 		$seen = array();
 		foreach ( array_keys( $candidates ) as $slug ) {
 			$f = resolve_facet( $practice, $slug );
@@ -1743,9 +1766,28 @@ function title( $title ) {
 				get_bloginfo( 'name' )
 			);
 		}
+		$massage = massage_area( $f );
+		if ( '' !== $massage ) {
+			return sprintf( 'Massage in %s: Compare Local Places | %s', $massage, get_bloginfo( 'name' ) );
+		}
 		return sprintf( '%s | %s', $f['label'], get_bloginfo( 'name' ) );
 	}
 	return $title;
+}
+
+/**
+ * The place name on a Massage & Bodywork suburb or region page, else ''.
+ *
+ * People type "massage mandurah", never "massage & bodywork mandurah", and
+ * the category's full name pushed the place to the end of the title.
+ */
+function massage_area( array $facet ): string {
+	$term = get_queried_object();
+	if ( 'area' !== ( $facet['key'] ?? '' ) || ! $term instanceof \WP_Term || 'bodywork' !== $term->slug ) {
+		return '';
+	}
+	$area = get_term_by( 'slug', (string) $facet['value'], Taxonomies\AREA );
+	return $area instanceof \WP_Term ? wp_specialchars_decode( $area->name, ENT_QUOTES ) : '';
 }
 
 /**
@@ -1818,6 +1860,11 @@ function description( $desc ) {
 			if ( '' !== $guide ) {
 				return $guide;
 			}
+		}
+
+		$massage = massage_area( $f );
+		if ( '' !== $massage && $n > 1 ) {
+			return sprintf( 'Compare %1$d massage and bodywork places in %2$s: what each one offers, prices where they publish them, addresses and how to book.', $n, $massage );
 		}
 
 		return sprintf( '%s — %s checked by hand, with timetables, prices and contact details. Counted live from the Oria Haven directory.', $f['label'], $n ? sprintf( _n( '%d practice', '%d practices', $n, 'oria' ), $n ) : 'practices' );
@@ -2077,6 +2124,17 @@ function thin_specialty_ids(): array {
  * @param mixed $ids
  * @return array<int, int>
  */
+function exclude_same_as_facet( $ids ): array {
+	$ids = is_array( $ids ) ? $ids : array();
+	foreach ( array_keys( SAME_AS_FACET ) as $slug ) {
+		$t = get_term_by( 'slug', $slug, Taxonomies\PRACTICE );
+		if ( $t instanceof \WP_Term ) {
+			$ids[] = (int) $t->term_id;
+		}
+	}
+	return $ids;
+}
+
 function exclude_thin_specialties( $ids ): array {
 	$ids = is_array( $ids ) ? $ids : array();
 	return array_values( array_unique( array_map( 'intval', array_merge( $ids, thin_specialty_ids() ) ) ) );

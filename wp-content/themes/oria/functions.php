@@ -20,6 +20,8 @@ const VERSION = '0.1.0';
 // Global-namespace shims (an ACF fallback) live in their own file — defining
 // them here would put them in Oria\Theme and shadow the real ACF functions.
 require_once __DIR__ . '/includes/compat.php';
+require_once __DIR__ . '/includes/directory-data.php';
+DirectoryData\bootstrap();
 
 /* -------------------------------------------------------------------------
  * Supports
@@ -308,7 +310,18 @@ add_action(
 		// its cards had no images to draw.
 		$oria_saved_page = function_exists( '\Oria\Core\Saved\is_page' ) && \Oria\Core\Saved\is_page();
 		if ( is_post_type_archive( 'listing' ) || is_tax( array( 'practice', 'area', 'specialty' ) ) || $oria_saved_page ) {
-			wp_add_inline_script( 'oria-app', 'window.ORIA_DATA = ' . wp_json_encode( listing_data() ) . ';', 'before' );
+			// Its own file, so the browser fetches it once for the whole visit.
+			// In the page only if that file could not be written.
+			$oria_data_url = DirectoryData\script_url( listing_data() );
+			if ( '' !== $oria_data_url ) {
+				wp_enqueue_script( 'oria-data', $oria_data_url, array(), null, array( 'in_footer' => true ) ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters -- the name is the version.
+				$oria_app = wp_scripts()->query( 'oria-app', 'registered' );
+				if ( $oria_app ) {
+					$oria_app->deps[] = 'oria-data';
+				}
+			} else {
+				wp_add_inline_script( 'oria-app', 'window.ORIA_DATA = ' . wp_json_encode( listing_data() ) . ';', 'before' );
+			}
 		} else {
 			// Everywhere else — a listing, an event, a journal article — the
 			// header search still needs something to search. The full set is
@@ -642,6 +655,13 @@ function listing_data(): array {
 		return $cache;
 	}
 
+	// Kept on disk between page views (includes/directory-data.php).
+	$oria_key = DirectoryData\key();
+	$cache    = DirectoryData\read( $oria_key );
+	if ( null !== $cache ) {
+		return $cache;
+	}
+
 	$posts = get_posts(
 		array(
 			'post_type'      => 'listing',
@@ -876,6 +896,7 @@ function listing_data(): array {
 		),
 		'listings'   => $listings,
 	);
+	DirectoryData\save( $oria_key, $cache );
 
 	return $cache;
 }

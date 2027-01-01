@@ -1772,6 +1772,36 @@
         }
       ],
       "lead": "Private lessons, small groups and trail rides. Compare prices, starting ages and weight limits."
+    },
+    "body-composition-scan": {
+      "title": "DEXA Scans in Perth: Body Composition Prices Compared",
+      "h1": "DEXA & body composition scans in Perth",
+      "phrase": "DEXA & Body Composition Scans",
+      "description": "DEXA scans in Perth from $120: compare Trench Health, West Coast Health, Perth Dexa Scan and The Longevity Lab, with prices, locations and referral rules.",
+      "intro": [
+        "Four of the {count} places here use a DEXA machine, a low-dose X-ray scan that reports fat, muscle and bone. The fifth, My Recovery Club in Harrisdale, uses an InBody scan, which is a different kind of test with no X-ray. Results from the two aren't interchangeable, so if you want to compare one scan with the next, go back to the same type.",
+        "A DEXA body composition scan costs $120 at Trench Health & Fitness in Shenton Park, $130 at West Coast Health in Lathlain and from $135 at Perth Dexa Scan. The Longevity Lab in the city offers DEXA as part of its testing and doesn't publish a price on its home page.",
+        "Perth Dexa Scan has clinics in the Perth CBD, Subiaco, Fremantle, Joondalup, Cannington and Mirrabooka. It needs a referral dated within 12 months of your visit; its own physiotherapists can write one for $19, though not on Saturdays. Adding a hip and spine bone density scan brings it to $159.",
+        "The scan is quick: West Coast Health puts it at five minutes, and Perth Dexa Scan says under 20. Because it uses X-rays, Trench says it isn't recommended if you are or may be pregnant. Oria Haven is a directory, not a health service, so talk to your GP about what a result means for you."
+      ],
+      "faq": [
+        {
+          "q": "How much is a DEXA scan in Perth?",
+          "a": "$120 at Trench Health & Fitness in Shenton Park, $130 at West Coast Health in Lathlain and from $135 at Perth Dexa Scan. Prices were read on each venue's own site on 1 January 2027."
+        },
+        {
+          "q": "Do I need a referral for a DEXA scan?",
+          "a": "Perth Dexa Scan asks for one dated within 12 months of your visit, and its physiotherapists can write one for $19 on weekdays. Ask the other venues when you book."
+        },
+        {
+          "q": "Where can I get a DEXA scan in Joondalup or Fremantle?",
+          "a": "Perth Dexa Scan lists clinics in both, as well as the Perth CBD, Subiaco, Cannington and Mirrabooka."
+        },
+        {
+          "q": "Is an InBody scan the same as a DEXA scan?",
+          "a": "No. DEXA uses a low-dose X-ray and also reports on bone. InBody passes a small electrical current through the body while you stand on a machine. Stick with one type if you want to compare results over time."
+        }
+      ]
     }
   }
 }
