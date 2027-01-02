@@ -1424,7 +1424,7 @@ function decline( int $id ): void {
 		require_once ABSPATH . 'wp-admin/includes/user.php';
 		$gone = wp_delete_user( $user );
 	}
-	tell_admin( sprintf( 'Listing declined by its owner: %s', $name ), sprintf( "%s looked at the draft and said no. The draft is in the bin and its photos are deleted. %s", $name, $gone ? 'Their login has been removed.' : 'Their login was kept.' ) );
+	tell_admin( sprintf( 'Listing declined by its owner: %s', $name ), sprintf( "%s looked at the draft and said no. The draft is in the bin and its photos are deleted. %s", $name, ( $gone ? 'Their login has been removed.' : 'Their login was kept.' ) . ( 'paid' === \Oria\Core\SignupFee\state( $id ) ? ' They had paid the sign-up fee, so refund it in Stripe.' : '' ) ) );
 }
 
 /* ----------------------------------------------------------------- email */
@@ -1462,8 +1462,9 @@ function confirm_mail( array $in, string $token ): void {
 			sprintf( /* translators: %s: practice */ __( 'Hi, thanks for listing %s on Oria Haven. Please confirm this email address is yours.', 'oria' ), (string) $in['practice_name'] ),
 			existing( (string) $in['practice_name'], (string) ( $in['website'] ?? '' ) )
 				? __( 'It looks like we already list this business. Once you confirm, we will treat this as a claim on that listing, so you do not end up with two.', 'oria' )
+				: ( \Oria\Core\SignupFee\on() ? sprintf( /* translators: %s: price */ __( 'Once you confirm, we take you to pay the one-off %s (including GST), and then we start on your listing. There is no subscription.', 'oria' ), \Oria\Core\SignupFee\price() )
 				: ( takes( $in ) ? __( 'We will then put your listing together from your website and send you a private link to check it. Nothing goes public until you approve it.', 'oria' )
-				: __( 'We will then set up your account so you can fill in your listing. It is free.', 'oria' ) ),
+				: __( 'We will then set up your account so you can fill in your listing. It is free.', 'oria' ) ) ),
 		),
 		link_for( 'c', $token ),
 		__( 'Confirm my email', 'oria' ),

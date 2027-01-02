@@ -20,6 +20,9 @@ $oria_v   = static fn( string $k ): string => esc_attr( (string) ( $oria_old[ $k
 // The short form that drafts the listing from their website (Oria\Core\AutoList).
 $oria_auto = function_exists( '\Oria\Core\AutoList\on' ) && \Oria\Core\AutoList\on();
 
+// A new listing costs a one-off fee (Oria\Core\SignupFee); claiming one we already have is free.
+$oria_fee  = function_exists( '\Oria\Core\SignupFee\on' ) && \Oria\Core\SignupFee\on() ? \Oria\Core\SignupFee\price() : '';
+
 $oria_error_text = array(
 	'expired'        => __( 'The form sat open too long — please submit it again.', 'oria' ),
 	'spam'           => __( "That submission looked automated. If you're human, try once more a little slower.", 'oria' ),
@@ -59,10 +62,13 @@ $oria_regions   = is_wp_error( $oria_regions ) ? array() : $oria_regions;
 		<span aria-hidden="true">/</span><span><?php esc_html_e( 'List your practice', 'oria' ); ?></span>
 	</nav>
 	<div style="margin-top:1rem;max-width:56rem">
-		<span class="micro"><?php esc_html_e( 'Free listing, two minutes', 'oria' ); ?></span>
+		<span class="micro"><?php echo esc_html( $oria_fee ? sprintf( /* translators: %s: price */ __( '%s once, including GST', 'oria' ), $oria_fee ) : __( 'Free listing, two minutes', 'oria' ) ); ?></span>
 		<h1 class="h1 pagehead__title"><?php esc_html_e( 'List your practice', 'oria' ); ?></h1>
-		<p class="lede pagehead__lede"><?php echo esc_html( $oria_auto ? __( 'Tell us your business name, website and email. We put your listing together from your website and send it to you to check. You approve it, change it, or say no. Free, and it stays free.', 'oria' ) : __( 'Four answers and you are in. We email you a password, and you build the rest of the profile in your own dashboard — category, suburb, address, services, prices, hours and photos — a bit at a time, whenever suits. Free, and it stays free.', 'oria' ) ); ?></p>
-		<p style="margin-top:.9rem;max-width:56ch;color:var(--text-soft)"><?php esc_html_e( 'Listed practices receive enquiries two ways: straight from your profile, and through our matching service — when a visitor tells us what they\'re after, we introduce them to up to three practices that fit. Enquiries land in your inbox with the person\'s details, ready to reply. Free, and we never take a cut of bookings.', 'oria' ); ?></p>
+		<p class="lede pagehead__lede"><?php echo esc_html( $oria_fee ? sprintf( $oria_auto ? /* translators: %s: price */ __( 'Tell us your business name, website and email. We put your listing together from your website and send it to you to check. You approve it or change it, and we publish it. It costs %s including GST, paid once. No subscription.', 'oria' ) : /* translators: %s: price */ __( 'Tell us who you are, pay %s including GST once, and build your profile in your own dashboard whenever suits. No subscription.', 'oria' ), $oria_fee ) : ( $oria_auto ? __( 'Tell us your business name, website and email. We put your listing together from your website and send it to you to check. You approve it, change it, or say no. Free, and it stays free.', 'oria' ) : __( 'Four answers and you are in. We email you a password, and you build the rest of the profile in your own dashboard — category, suburb, address, services, prices, hours and photos — a bit at a time, whenever suits. Free, and it stays free.', 'oria' ) ) ); ?></p>
+		<?php if ( $oria_fee ) : ?>
+			<p style="margin-top:.9rem;max-width:56ch"><?php esc_html_e( 'Already on Oria Haven? Do not pay again.', 'oria' ); ?> <a href="<?php echo esc_url( home_url( '/claim/' ) ); ?>"><?php esc_html_e( 'Claiming your listing is free', 'oria' ); ?></a>.</p>
+		<?php endif; ?>
+		<p style="margin-top:.9rem;max-width:56ch;color:var(--text-soft)"><?php esc_html_e( 'Listed practices receive enquiries two ways: straight from your profile, and through our matching service — when a visitor tells us what they\'re after, we introduce them to up to three practices that fit. Enquiries land in your inbox with the person\'s details, ready to reply. We never take a cut of bookings.', 'oria' ); ?></p>
 		<p style="margin-top:.9rem"><a href="#plans"><?php esc_html_e( 'See what a listing costs', 'oria' ); ?> &darr;</a></p>
 	</div>
 </section>
@@ -77,9 +83,9 @@ $oria_regions   = is_wp_error( $oria_regions ) ? array() : $oria_regions;
 $oria_paid_p = function_exists( '\Oria\Core\Tiers\tier' ) ? \Oria\Core\Tiers\PRICES[ \Oria\Core\Tiers\FEATURED ] : 30;
 $oria_plans = array(
 	array(
-		'name'  => __( 'Free', 'oria' ),
-		'price' => __( '$0', 'oria' ),
-		'note'  => __( 'forever, no card', 'oria' ),
+		'name'  => $oria_fee ? __( 'Standard listing', 'oria' ) : __( 'Free', 'oria' ),
+		'price' => $oria_fee ?: __( '$0', 'oria' ),
+		'note'  => $oria_fee ? __( 'once, including GST', 'oria' ) : __( 'forever, no card', 'oria' ),
 		'lines' => array(
 			__( 'Your listing in the directory, its category and your suburb', 'oria' ),
 			__( 'Edit every detail yourself, any time', 'oria' ),
@@ -96,7 +102,7 @@ $oria_plans = array(
 		'price' => '$' . $oria_paid_p,
 		'note'  => __( 'per month', 'oria' ),
 		'lines' => array(
-			__( 'Everything in Free, plus:', 'oria' ),
+			$oria_fee ? __( 'Everything in Standard, plus:', 'oria' ) : __( 'Everything in Free, plus:', 'oria' ),
 			__( 'Featured placement in your category and on the home page', 'oria' ),
 			__( 'A Featured badge on your listing', 'oria' ),
 			__( "Publish your workshops and events on What's On", 'oria' ),
@@ -111,6 +117,11 @@ $oria_plans = array(
 		<div class="card" style="max-width:44rem"><div class="card__body">
 			<h2 class="h3"><?php esc_html_e( 'Check your email to finish', 'oria' ); ?></h2>
 			<p style="margin-top:.6rem;color:var(--text-soft)"><?php echo esc_html( $oria_auto ? __( "We've sent you a link to confirm your email address. Open it and press the button, and we'll get started on your listing. The link works for 48 hours; if it hasn't arrived in a few minutes, check your spam folder.", 'oria' ) : __( "We've sent you a link to confirm your email address. Click it and we'll set up your account and your listing straight away. The link works for 48 hours; if it hasn't arrived in a few minutes, check your spam folder.", 'oria' ) ); ?></p>
+		</div></div>
+	<?php elseif ( 'pay' === ( $_GET['signup'] ?? '' ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
+		<div class="card" style="max-width:44rem"><div class="card__body">
+			<h2 class="h3"><?php esc_html_e( 'You have already started this one', 'oria' ); ?></h2>
+			<p style="margin-top:.6rem;color:var(--text-soft)"><?php esc_html_e( 'A listing under that email address is waiting for its sign-up payment. We have emailed you the payment link again. If it has not arrived in a few minutes, check your spam folder.', 'oria' ); ?></p>
 		</div></div>
 	<?php elseif ( $oria_done ) : ?>
 		<div class="card" style="max-width:44rem"><div class="card__body">
@@ -160,8 +171,8 @@ $oria_plans = array(
 			<label class="check" style="align-items:flex-start"><input type="checkbox" name="authorised" value="1" required>
 				<span style="font-size:.875rem"><?php echo esc_html( $oria_auto ? __( "I'm authorised to manage this business's information, and Oria Haven may use the text and photos on our website to make this listing.", 'oria' ) : __( "I'm authorised to manage this practice's information.", 'oria' ) ); ?></span></label>
 
-			<button class="btn btn--dark btn--block" type="submit"><?php esc_html_e( 'Create my listing', 'oria' ); ?></button>
-			<p class="muted" style="font-size:.8125rem"><?php echo esc_html( $oria_auto ? __( 'We email you a link to confirm your address first. Nothing goes public until you have approved it.', 'oria' ) : __( 'We email your password the moment you submit. The listing is checked by a person before it goes live, usually well inside 24 hours.', 'oria' ) ); ?></p>
+			<button class="btn btn--dark btn--block" type="submit"><?php echo esc_html( $oria_fee ? __( 'Start my listing', 'oria' ) : __( 'Create my listing', 'oria' ) ); ?></button>
+			<p class="muted" style="font-size:.8125rem"><?php echo esc_html( $oria_fee ? sprintf( /* translators: %s: price */ __( 'We email you a link to confirm your address, then take you to pay %s by card. If we already list your business there is nothing to pay. Nothing goes public until it has been checked.', 'oria' ), $oria_fee ) : ( $oria_auto ? __( 'We email you a link to confirm your address first. Nothing goes public until you have approved it.', 'oria' ) : __( 'We email your password the moment you submit. The listing is checked by a person before it goes live, usually well inside 24 hours.', 'oria' ) ) ); ?></p>
 		</form>
 	<?php endif; ?>
 </section>
@@ -181,11 +192,16 @@ get_template_part(
 		'faqs'    => array(
 			array(
 				'q' => __( 'How do I list my practice on Oria Haven?', 'oria' ),
-				'a' => $oria_auto ? __( 'Fill in your business name, website and email on this page and confirm your email address. We put a listing together from your website and send you a private link to check it. Once you approve it, we have a last look and publish it, usually within 24 hours. No card is needed.', 'oria' ) : __( 'Four answers on this page: your practice name, your name, your email and a phone number. We email you a password straight away, and everything else — category, suburb, address, services, prices, hours, photos — you fill in from your dashboard whenever you like. The listing is reviewed and published within 24 hours, and no card is needed.', 'oria' ),
+				'a' => $oria_fee ? sprintf( /* translators: %s: price */ __( 'Fill in the form on this page, confirm your email address and pay the one-off %s. If you gave us your website, we put a listing together from it and send you a private link to check. Once you approve it, we have a last look and publish it, usually within 24 hours. With no website, you fill the listing in from your dashboard instead.', 'oria' ), $oria_fee ) : ( $oria_auto ? __( 'Fill in your business name, website and email on this page and confirm your email address. We put a listing together from your website and send you a private link to check it. Once you approve it, we have a last look and publish it, usually within 24 hours. No card is needed.', 'oria' ) : __( 'Four answers on this page: your practice name, your name, your email and a phone number. We email you a password straight away, and everything else — category, suburb, address, services, prices, hours, photos — you fill in from your dashboard whenever you like. The listing is reviewed and published within 24 hours, and no card is needed.', 'oria' ) ),
 			),
 			array(
 				'q' => __( 'What does a listing cost?', 'oria' ),
-				'a' => sprintf(
+				'a' => $oria_fee ? sprintf(
+					/* translators: 1: one-off price, 2: monthly price of the paid plan */
+					__( 'A new listing costs %1$s including GST, paid once. There is no subscription and nothing more to pay to stay listed, and editing every detail is included: your services, prices, hours, photos, booking link, offers and performance stats. If we already list your business, claiming that listing is free. The only other plan is Featured at $%2$s a month, which is optional and adds featured placement, a badge, unlimited photos and the ability to publish your events on What\'s On.', 'oria' ),
+					$oria_fee,
+					$oria_paid_p
+				) : sprintf(
 					/* translators: %s: monthly price of the paid plan */
 					__( 'Nothing. Listing is free, claiming it is free, and editing every detail — your services, prices, hours, photos, booking link and offers — is free, with the performance stats included. The only paid plan is Featured at $%s a month, which adds featured placement, a badge, unlimited photos and the ability to publish your events on What\'s On.', 'oria' ),
 					$oria_paid_p
@@ -205,7 +221,7 @@ get_template_part(
 			),
 			array(
 				'q' => __( 'What happens if I cancel a paid plan?', 'oria' ),
-				'a' => __( 'The listing stays. It drops back to the free plan, still shows as claimed by you, and everything you added is kept — photos, timetable, practitioner profiles, the lot. The paid features simply stop publishing until you restart a plan, and you can still keep your location, contact details and prices current.', 'oria' ),
+				'a' => __( 'The listing stays. It drops back to a standard listing, still shows as claimed by you, and everything you added is kept — photos, timetable, practitioner profiles, the lot. The paid features simply stop publishing until you restart a plan, and you can still keep your location, contact details and prices current.', 'oria' ),
 			),
 		),
 	)
@@ -238,7 +254,7 @@ get_template_part(
 
 <section class="wrap section section--top-flush" id="plans">
 	<h2 class="h3" style="margin-bottom:.4rem"><?php esc_html_e( 'What a listing costs', 'oria' ); ?></h2>
-	<p class="hint" style="max-width:52ch;margin-bottom:1.2rem"><?php esc_html_e( 'Listing is free and stays free. We never take a commission on a booking, and nothing here is a lock-in contract — cancel a paid plan and the listing drops back to Free with everything you added still on it.', 'oria' ); ?></p>
+	<p class="hint" style="max-width:52ch;margin-bottom:1.2rem"><?php echo esc_html( $oria_fee ? sprintf( /* translators: %s: price */ __( 'A new listing is %s once. We never take a commission on a booking, and nothing here is a lock-in contract. Cancel Featured and you go back to a standard listing, with everything you added still on it and nothing more to pay.', 'oria' ), $oria_fee ) : __( 'Listing is free and stays free. We never take a commission on a booking, and nothing here is a lock-in contract — cancel a paid plan and the listing drops back to Free with everything you added still on it.', 'oria' ) ); ?></p>
 	<div class="plans">
 		<?php foreach ( $oria_plans as $oria_i => $oria_plan ) : ?>
 			<div class="plans__card<?php echo 0 === $oria_i ? ' plans__card--pick' : ''; ?>">
@@ -256,7 +272,7 @@ get_template_part(
 		<?php endforeach; ?>
 	</div>
 	<p class="hint" style="margin-top:1rem;max-width:52ch">
-		<?php esc_html_e( 'Already listed? You can claim an existing listing rather than creating a second one.', 'oria' ); ?>
+		<?php echo esc_html( $oria_fee ? __( 'Already listed? Claiming your listing is free.', 'oria' ) : __( 'Already listed? You can claim an existing listing rather than creating a second one.', 'oria' ) ); ?>
 		<a href="<?php echo esc_url( home_url( '/claim/' ) ); ?>"><?php esc_html_e( 'Claim your listing', 'oria' ); ?></a>
 	</p>
 </section>

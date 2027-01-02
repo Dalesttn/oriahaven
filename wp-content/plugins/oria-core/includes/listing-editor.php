@@ -30,6 +30,7 @@ namespace Oria\Core\ListingEditor;
 
 use Oria\Core\AutoList;
 use Oria\Core\Ownership;
+use Oria\Core\SignupFee;
 use Oria\Core\Tiers;
 use Oria\Core\Analytics;
 use Oria\Core\Audit;
@@ -1058,6 +1059,13 @@ function status( int $listing ): array {
 			'key'   => 'review',
 			'label' => __( 'Approved, going live soon', 'oria' ),
 			'note'  => __( 'Thanks for approving it. We are having a last look, usually within 24 hours, and will email you when it is live.', 'oria' ),
+		);
+	}
+	if ( $post && 'pending' === $post->post_status && 'due' === SignupFee\state( $listing ) ) {
+		return array(
+			'key'   => 'paused',
+			'label' => __( 'Waiting for payment', 'oria' ),
+			'note'  => __( 'We start on your listing as soon as the one-off sign-up fee is paid.', 'oria' ),
 		);
 	}
 	if ( ! $post || 'publish' !== $post->post_status ) {

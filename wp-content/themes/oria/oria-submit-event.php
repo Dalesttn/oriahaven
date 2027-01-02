@@ -105,7 +105,7 @@ $oria_req = '<span class="sev-req" aria-hidden="true">*</span><span class="sr-on
 			<p class="sev-done__note">
 				<?php esc_html_e( 'Not listed with us yet?', 'oria' ); ?>
 				<a href="<?php echo esc_url( home_url( '/list-your-practice/' ) ); ?>"><?php esc_html_e( 'List your practice', 'oria' ); ?></a>
-				<?php esc_html_e( '— also free, and it gives the event a profile to sit against.', 'oria' ); ?>
+				<?php echo esc_html( \Oria\Core\SignupFee\on() ? sprintf( /* translators: %s: price */ __( 'for a one-off %s, and the event has a profile to sit against.', 'oria' ), \Oria\Core\SignupFee\price() ) : __( '— also free, and it gives the event a profile to sit against.', 'oria' ) ); ?>
 			</p>
 		</div>
 	<?php else : ?>

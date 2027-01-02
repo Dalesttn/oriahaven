@@ -26,6 +26,7 @@ namespace Oria\Core\Billing;
 
 use Oria\Core\PostTypes;
 use Oria\Core\Ownership;
+use Oria\Core\SignupFee;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -181,6 +182,12 @@ function webhook( \WP_REST_Request $request ): \WP_REST_Response {
 	switch ( (string) $event['type'] ) {
 		case 'checkout.session.completed':
 			activate( $object );
+			SignupFee\paid( $object );
+			break;
+
+		// Bank debits and the like: the checkout finished earlier, the money is here now.
+		case 'checkout.session.async_payment_succeeded':
+			SignupFee\paid( $object );
 			break;
 
 		case 'customer.subscription.deleted':
@@ -206,6 +213,11 @@ function webhook( \WP_REST_Request $request ): \WP_REST_Response {
 function activate( array $session ): void {
 	$ref = (string) ( $session['client_reference_id'] ?? '' );
 	if ( ! preg_match( '/^L(\d+)-(claimed|featured)$/', $ref, $m ) ) {
+		return;
+	}
+	// A plan is a subscription. The reference is part of a link anybody can edit,
+	// so a one-off payment (the sign-up fee) must never buy Featured for good.
+	if ( 'subscription' !== ( $session['mode'] ?? '' ) ) {
 		return;
 	}
 	$listing_id = (int) $m[1];

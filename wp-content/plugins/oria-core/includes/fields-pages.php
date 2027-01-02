@@ -436,6 +436,13 @@ function register_options(): void {
 					'instructions' => 'The recurring Payment Link for the Featured tier.',
 				),
 				array(
+					'key'          => 'field_oria_stripe_link_signup',
+					'name'         => 'stripe_link_signup',
+					'label'        => 'Stripe Payment Link — new listing sign-up (one-off)',
+					'type'         => 'url',
+					'instructions' => 'The ONE-OFF A$29 (including GST) Payment Link for a brand new listing. While this is filled in, new practices pay before their listing is started. Leave it empty and signing up is free. Claiming an existing listing is always free.',
+				),
+				array(
 					'key'          => 'field_oria_stripe_portal_url',
 					'name'         => 'stripe_portal_login_url',
 					'label'        => 'Stripe customer portal login link (fallback)',

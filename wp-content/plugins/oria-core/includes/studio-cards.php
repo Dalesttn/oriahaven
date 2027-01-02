@@ -180,7 +180,7 @@ function here(): string {
 		return 'claim';
 	}
 	// Only once they have finished: never beside a draft waiting for a yes.
-	if ( function_exists( '\Oria\Core\AutoList\on' ) && in_array( (string) ( $_GET['done'] ?? '' ), array( 'reading', 'approved' ), true ) // phpcs:ignore WordPress.Security.NonceVerification
+	if ( function_exists( '\Oria\Core\AutoList\on' ) && in_array( (string) ( $_GET['done'] ?? '' ), array( 'reading', 'paid', 'approved' ), true ) // phpcs:ignore WordPress.Security.NonceVerification
 		&& false !== strpos( (string) ( $_SERVER['REQUEST_URI'] ?? '' ), '/listing-ready/' ) ) {
 		return 'thanks';
 	}

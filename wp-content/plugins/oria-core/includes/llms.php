@@ -27,6 +27,7 @@ declare(strict_types=1);
 
 namespace Oria\Core\Llms;
 
+use Oria\Core\SignupFee;
 use Oria\Core\PostTypes;
 use Oria\Core\Taxonomies;
 
@@ -379,7 +380,7 @@ function build(): string {
 		$out .= item( 'Wellness apps', $home . '/apps/', 'Meditation, sleep and fitness apps, with what each one is for and what it costs' );
 	}
 	$out .= item( 'About', $home . '/about/', 'Who runs the directory and how listings are checked' );
-	$out .= item( 'List your practice', $home . '/list-your-practice/', 'For practice owners: how to be listed or claim an existing listing, free' );
+	$out .= item( 'List your practice', $home . '/list-your-practice/', SignupFee\on() ? sprintf( 'For practice owners: claiming an existing listing is free; adding a new one costs %s including GST, once', SignupFee\price() ) : 'For practice owners: how to be listed or claim an existing listing, free' );
 	$out .= "\n";
 
 	/* --------------------------------------------------------- practices */

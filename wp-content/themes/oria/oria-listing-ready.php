@@ -24,6 +24,7 @@ $oria_done = sanitize_key( (string) wp_unslash( $_GET['done'] ?? '' ) );
 $oria_h    = Auto\held();
 $oria_says = array(
 	'reading'    => array( __( 'We are putting your listing together', 'oria' ), __( 'Thanks, your email is confirmed. We will put the listing together from your website and email you a private link to check it, usually within 24 hours. You can close this page.', 'oria' ) ),
+	'paid'       => array( __( 'Thank you, that is paid', 'oria' ), __( 'Stripe emails you the receipt. We start on your listing now, and our next email tells you what happens next. You can close this page.', 'oria' ) ),
 	'approved'   => array( __( 'Approved, thank you', 'oria' ), __( 'We will have a quick last look and publish it, usually within 24 hours. You will get an email the moment it is live.', 'oria' ) ),
 	'live'       => array( __( 'Your listing is live', 'oria' ), __( 'Thank you. We have emailed you the link, and how to sign in and change anything later.', 'oria' ) ),
 	'declined'   => array( __( 'No problem', 'oria' ), __( 'We have taken the draft down and deleted the photos we copied. Nothing was ever public. You are welcome back any time.', 'oria' ) ),

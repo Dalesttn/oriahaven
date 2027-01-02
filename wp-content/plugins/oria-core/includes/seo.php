@@ -19,6 +19,7 @@ declare(strict_types=1);
 
 namespace Oria\Core\Seo;
 
+use Oria\Core\SignupFee;
 use Oria\Core\Taxonomies;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -422,7 +423,7 @@ function page_defaults(): array {
 			),
 			'list-your-practice'   => array(
 				'title' => 'List Your Wellness Practice in Perth | ' . get_bloginfo( 'name' ),
-				'desc'  => "Run a wellness practice in Perth? List it free on Oria Haven's hand-checked directory — no pay-to-win rankings, no booking fees, real client enquiries.",
+				'desc'  => SignupFee\on() ? sprintf( "Run a wellness practice in Perth? Add it to Oria Haven's hand-checked directory for a one-off %s: no subscription, no booking fees, real client enquiries.", SignupFee\price() ) : "Run a wellness practice in Perth? List it free on Oria Haven's hand-checked directory — no pay-to-win rankings, no booking fees, real client enquiries.",
 			),
 			// The two legal pages have no hand-written excerpt, so the generic
 			// fallback below would serve WordPress's auto-truncated one.

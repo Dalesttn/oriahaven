@@ -76,6 +76,14 @@ $oria_thumb = $oria_logo && wp_attachment_is_image( $oria_logo )
 		</div>
 	</header>
 
+	<?php if ( 'due' === \Oria\Core\SignupFee\state( $oria_listing ) && '' !== \Oria\Core\SignupFee\pay_url( $oria_listing ) ) : ?>
+		<div class="mylwait">
+			<h2 class="mylwait__h"><?php esc_html_e( 'One payment to go', 'oria' ); ?></h2>
+			<p class="mylwait__p"><?php echo esc_html( sprintf( /* translators: %s: price */ __( 'Adding a new listing costs %s including GST, paid once. We start on it as soon as the payment arrives. If you have just paid, give it a minute and refresh.', 'oria' ), \Oria\Core\SignupFee\price() ) ); ?></p>
+			<p style="margin:var(--s-4) 0 0"><a class="btn btn--dark" href="<?php echo esc_url( \Oria\Core\SignupFee\pay_url( $oria_listing ) ); ?>"><?php echo esc_html( sprintf( /* translators: %s: price */ __( 'Pay %s', 'oria' ), \Oria\Core\SignupFee\price() ) ); ?></a></p>
+		</div>
+	<?php endif; ?>
+
 	<?php if ( 'pending' === get_post_status( $oria_listing ) && in_array( \Oria\Core\AutoList\state( $oria_listing ), array( 'ready', 'changes' ), true ) ) : ?>
 		<div class="mylwait">
 			<h2 class="mylwait__h"><?php esc_html_e( 'Happy with your listing?', 'oria' ); ?></h2>

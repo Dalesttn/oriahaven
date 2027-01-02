@@ -77,7 +77,7 @@ get_header();
 		<div class="pjoin">
 			<?php if ( 'done' === $oria_state ) : ?>
 				<h2 class="pass-h" id="prov-join-h"><?php esc_html_e( 'Thanks — we will be in touch.', 'oria' ); ?></h2>
-				<p class="pjoin__lede"><?php esc_html_e( 'We will come back to you about what opening a few spaces would look like. There is no cost to be listed on Oria Haven either way.', 'oria' ); ?></p>
+				<p class="pjoin__lede"><?php esc_html_e( 'We will come back to you about what opening a few spaces would look like. If Oria Haven already lists your studio, claiming that listing is free.', 'oria' ); ?></p>
 			<?php else : ?>
 				<h2 class="pass-h" id="prov-join-h"><?php esc_html_e( 'Become a founding partner', 'oria' ); ?></h2>
 				<p class="pjoin__lede"><?php esc_html_e( 'Tell us a little about your studio and we will start the conversation. Founding partners help set how this works.', 'oria' ); ?></p>

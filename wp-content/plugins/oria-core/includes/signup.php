@@ -26,6 +26,7 @@ namespace Oria\Core\Signup;
 
 use Oria\Core\AutoList;
 use Oria\Core\Ownership;
+use Oria\Core\SignupFee;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -129,6 +130,12 @@ function handle(): void {
 
 	$errors = validate( $in, $existing > 0 );
 
+
+	// Signed up before but never paid: send the payment link again, to that address only.
+	if ( array( 'account_exists' ) === $errors && throttle_ok( $in['account_email'] ) && SignupFee\remind( $in['account_email'] ) ) {
+		wp_safe_redirect( add_query_arg( 'signup', 'pay', page_url() ) );
+		exit;
+	}
 
 	if ( $errors ) {
 		bounce( $errors, $in );
@@ -329,17 +336,33 @@ function create( array $in, int $existing ): void {
 	update_post_meta( $listing, 'claimed_by', (int) $user_id );
 	update_post_meta( $listing, '_oria_signup', time() );
 
+	// A new listing is paid for first; Stripe's webhook then calls proceed().
+	if ( SignupFee\on() ) {
+		SignupFee\collect( $listing, $in, $is_new );
+	}
+
+	if ( 'reading' === proceed( $listing, (int) $user_id, $in, $is_new ) ) {
+		AutoList\done( 'reading' );
+	}
+	wp_safe_redirect( add_query_arg( 'signup', 'done', page_url() ) );
+	exit;
+}
+
+/**
+ * Start work on a new listing: draft it from their website, or ask them to
+ * fill it in. Called as they sign up, or once the sign-up fee is settled.
+ *
+ * @return string reading|done
+ */
+function proceed( int $listing, int $user_id, array $in, bool $is_new ): string {
 	// Drafted from their website: the one email they get is "ready to check".
 	if ( $is_new && AutoList\takes( $in ) ) {
 		AutoList\begin( $listing, $in );
-		AutoList\done( 'reading' );
+		return 'reading';
 	}
-
-	received_email( (int) $user_id, $listing, $in, $is_new );
-	admin_email( (int) $user_id, $listing, $in );
-
-	wp_safe_redirect( add_query_arg( 'signup', 'done', page_url() ) );
-	exit;
+	received_email( $user_id, $listing, $in, $is_new );
+	admin_email( $user_id, $listing, $in );
+	return 'done';
 }
 
 /**
@@ -599,11 +622,14 @@ function live_email( string $new, string $old, ?\WP_Post $post = null ): void {
  */
 function live_body( \WP_Post $post, \WP_User $owner ): string {
 	$body = sprintf(
-		/* translators: 1: display name, 2: practice name, 3: listing URL */
-		__( "G'day %1\$s,\n\nGood news — %2\$s has been approved and is now live on Oria Haven:\n%3\$s\n\nIt's listed free, and it stays that way for as long as you like. Enquiries go straight to you and we never take a cut of a booking.", 'oria' ),
+		/* translators: 1: display name, 2: practice name, 3: listing URL, 4: what it costs to stay */
+		__( "G'day %1\$s,\n\nGood news — %2\$s has been approved and is now live on Oria Haven:\n%3\$s\n\n%4$s Enquiries go straight to you and we never take a cut of a booking.", 'oria' ),
 		$owner->display_name ?: $owner->user_login,
 		\get_post_field( 'post_title', $post->ID, 'raw' ),
-		get_permalink( $post )
+		get_permalink( $post ),
+		'paid' === SignupFee\state( $post->ID )
+			? __( 'Your sign-up payment was a one-off: there is nothing more to pay to stay listed.', 'oria' )
+			: __( "It's listed free, and it stays that way for as long as you like.", 'oria' )
 	);
 
 	$body .= \Oria\Core\Share\email_block( $post->ID );

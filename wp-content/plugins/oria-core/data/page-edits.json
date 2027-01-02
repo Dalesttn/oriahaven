@@ -70,7 +70,7 @@
        },
        {
         "question": "Will you ever charge for the free listing?",
-        "answer": "No. The listing stays free, and so does claiming it and running it: editing, photos, offers and analytics are all included. The one paid plan, Featured, is optional and adds events and priority placement."
+        "answer": "No. If we already list your practice, the listing stays free, and so does claiming it and running it: editing, photos, offers and analytics are all included. Only a practice we do not list yet pays to be added: $29 including GST, once. The one paid plan, Featured, is optional and adds events and priority placement."
        },
        {
         "question": "Does claiming my listing cost anything?",
@@ -178,6 +178,13 @@
        }
       }
      }
+    },
+    {
+      "layout": "cta",
+      "match": "There's a room near you with the lights already low.",
+      "set": {
+        "eyebrow": "Free to browse, free to claim"
+      }
     },
     {
      "layout": "reviews",

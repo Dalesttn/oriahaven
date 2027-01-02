@@ -39,6 +39,8 @@ $oria_free_gal  = Tiers\GALLERY_LIMITS[ Tiers\CLAIMED ] ?? 10;
 $oria_paid_gal  = Tiers\GALLERY_LIMITS[ Tiers\FEATURED ] ?? 0;
 $oria_paid_p    = Tiers\PRICES[ Tiers\FEATURED ] ?? 30;
 
+$oria_fee       = function_exists( '\Oria\Core\SignupFee\on' ) && \Oria\Core\SignupFee\on() ? \Oria\Core\SignupFee\price() : '';
+
 $oria_yes = '<span class="tiers__yes" aria-hidden="true">&#10003;</span><span class="sr-only">' . esc_html__( 'Included', 'oria' ) . '</span>';
 $oria_no  = '<span class="tiers__no" aria-hidden="true">&ndash;</span><span class="sr-only">' . esc_html__( 'Not included', 'oria' ) . '</span>';
 $oria_num = static fn( int $n ): string => 0 === $n
@@ -53,7 +55,7 @@ $oria_num = static fn( int $n ): string => 0 === $n
  * for.
  */
 $oria_rows = array(
-	array( 'group', __( 'Free, once you claim it', 'oria' ) ),
+	array( 'group', $oria_fee ? __( 'Included with every listing', 'oria' ) : __( 'Free, once you claim it', 'oria' ) ),
 	array( __( 'Listed in the directory, in search and on category pages', 'oria' ), $oria_yes, $oria_yes ),
 	// FEATURES['manage']
 	array( __( 'Edit every field yourself, any time', 'oria' ), $oria_yes, $oria_yes ),
@@ -93,19 +95,19 @@ $oria_rows = array(
 <section class="wrap section" id="compare-plans">
 	<h2 class="h3" style="margin-bottom:.4rem"><?php esc_html_e( 'Both plans, side by side', 'oria' ); ?></h2>
 	<p class="hint" style="max-width:56ch;margin-bottom:1.2rem">
-		<?php esc_html_e( 'Claiming your listing is free and always will be, and so is keeping every detail on it right. The paid plan adds reach, not permission.', 'oria' ); ?>
+		<?php echo esc_html( $oria_fee ? sprintf( /* translators: %s: price */ __( 'A new listing is %s once. Claiming one we already have is free. Either way, keeping every detail on it right costs nothing more; Featured adds reach.', 'oria' ), $oria_fee ) : __( 'Claiming your listing is free and always will be, and so is keeping every detail on it right. The paid plan adds reach, not permission.', 'oria' ) ); ?>
 	</p>
 
 	<div class="tiers__scroll">
 		<table class="tiers">
-			<caption class="sr-only"><?php esc_html_e( 'Features included in the Free and Featured plans', 'oria' ); ?></caption>
+			<caption class="sr-only"><?php echo esc_html( $oria_fee ? __( 'Features included in a standard listing and in Featured', 'oria' ) : __( 'Features included in the Free and Featured plans', 'oria' ) ); ?></caption>
 			<thead>
 				<tr>
 					<th scope="col"><?php esc_html_e( 'Feature', 'oria' ); ?></th>
 					<th scope="col" class="tiers__col--pick">
 						<span class="tiers__flag"><?php esc_html_e( 'Where every practice starts', 'oria' ); ?></span>
-						<span class="tiers__plan"><?php esc_html_e( 'Free', 'oria' ); ?></span>
-						<span class="tiers__price"><?php esc_html_e( '$0', 'oria' ); ?></span>
+						<span class="tiers__plan"><?php echo esc_html( $oria_fee ? __( 'Standard', 'oria' ) : __( 'Free', 'oria' ) ); ?></span>
+						<span class="tiers__price"><?php echo esc_html( $oria_fee ? sprintf( /* translators: %s: price */ __( '%s once', 'oria' ), $oria_fee ) : __( '$0', 'oria' ) ); ?></span>
 					</th>
 					<th scope="col">
 						<span class="tiers__plan"><?php esc_html_e( 'Featured', 'oria' ); ?></span>
@@ -132,6 +134,6 @@ $oria_rows = array(
 	</div>
 
 	<p class="hint" style="max-width:56ch;margin-top:1rem">
-		<?php esc_html_e( 'Cancel any time. A listing that drops back to Free keeps everything you added — photos, timetable, practitioner profiles — and simply stops publishing the Featured parts until you start again.', 'oria' ); ?>
+		<?php esc_html_e( 'Cancel any time. A listing that leaves Featured keeps everything you added — photos, timetable, practitioner profiles — and simply stops publishing the Featured parts until you start again.', 'oria' ); ?>
 	</p>
 </section>

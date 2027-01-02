@@ -110,7 +110,7 @@ function notice(): ?array {
 		/* translators: %s: listing or event name */
 		'published' => array( __( '%s is published.', 'oria' ), 'ok' ),
 		/* translators: %s: listing or event name */
-		'held'      => array( __( '%s was not published: it still needs a category and a suburb. Open it, add them, and publish there.', 'oria' ), 'warn' ),
+		'held'      => array( __( '%s was not published: it is still missing something, usually a category and a suburb. Open it to see what, and publish there.', 'oria' ), 'warn' ),
 		/* translators: %s: claim request name */
 		'claimed'   => array( __( 'Claim approved: %s. The owner has been emailed.', 'oria' ), 'ok' ),
 		/* translators: %s: claim request name */

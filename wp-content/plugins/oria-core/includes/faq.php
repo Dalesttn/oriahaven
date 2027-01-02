@@ -24,6 +24,7 @@ declare(strict_types=1);
 
 namespace Oria\Core\Faq;
 
+use Oria\Core\SignupFee;
 use Oria\Core\Taxonomies;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -389,7 +390,10 @@ function site_faq(): array {
 
 	$faqs[] = array(
 		'q' => 'Is it free for a practice to be listed?',
-		'a' => 'Yes. Listing costs nothing and claiming a listing costs nothing — an owner can take over their profile and keep it accurate for free: services, opening hours, prices, amenities, parking, contact details and up to four photos. Paid plans add a booking link, more photos, offers, a timetable and visitor stats, and no plan changes where a practice appears or how it is described.',
+		'a' => ( SignupFee\on()
+				? sprintf( 'If the practice is already here, yes: its listing is free and so is claiming it. Adding a practice we do not list yet costs %s including GST, paid once, with no subscription.', SignupFee\price() )
+				: 'Yes. Listing costs nothing and claiming a listing costs nothing.' )
+			. ' The owner can then keep the profile accurate for free: services, opening hours, prices, amenities, parking, booking link, offers and up to ten photos. The one paid plan, Featured, adds events, unlimited photos and labelled priority placement. No plan changes how a practice is described.',
 	);
 
 	$faqs[] = array(
