@@ -8771,3 +8771,16 @@ article.is-spotlit {
 	.livemusic__all { align-self: end; }
 }
 @media (prefers-reduced-motion: reduce) { .livemusic__gig { transition: none; } }
+
+/* --- Google ads in journal articles -------------------------------- */
+/* Fixed sizes, held open before the ad arrives, so the words never jump.
+   A spot Google leaves empty disappears, label and all. */
+.gad { margin: 2.8rem 0 0; padding: .9rem 0 1.4rem; border-block: 1px solid var(--line); text-align: center; }
+.gad[hidden], .gad:has(ins[data-ad-status="unfilled"]) { display: none; }
+.gad__label { display: block; margin-bottom: .6rem; font-size: .75rem; line-height: 1.4; color: var(--text-faint); }
+.gad .gad__box { display: inline-block; width: 300px; height: 250px; max-width: 100%; vertical-align: top; }
+.gad--preview .gad__box { background: var(--sand-2); border: 1px dashed var(--line-strong); line-height: 250px; font-size: .9375rem; color: var(--text-faint); }
+@media (min-width: 48rem) {
+  .gad .gad__box { width: 336px; height: 280px; }
+  .gad--preview .gad__box { line-height: 280px; }
+}
