@@ -623,7 +623,7 @@ function live_email( string $new, string $old, ?\WP_Post $post = null ): void {
 function live_body( \WP_Post $post, \WP_User $owner ): string {
 	$body = sprintf(
 		/* translators: 1: display name, 2: practice name, 3: listing URL, 4: what it costs to stay */
-		__( "G'day %1\$s,\n\nGood news — %2\$s has been approved and is now live on Oria Haven:\n%3\$s\n\n%4$s Enquiries go straight to you and we never take a cut of a booking.", 'oria' ),
+		__( "G'day %1\$s,\n\nGood news — %2\$s has been approved and is now live on Oria Haven:\n%3\$s\n\n%4\$s Enquiries go straight to you and we never take a cut of a booking.", 'oria' ),
 		$owner->display_name ?: $owner->user_login,
 		\get_post_field( 'post_title', $post->ID, 'raw' ),
 		get_permalink( $post ),
