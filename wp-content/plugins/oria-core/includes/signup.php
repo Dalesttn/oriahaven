@@ -494,6 +494,10 @@ function received_email( int $user_id, int $listing, array $in, bool $is_new ): 
 		$in['practice_name']
 	);
 
+	if ( 'paid' === SignupFee\state( $listing ) ) {
+		$body .= sprintf( /* translators: %s: price */ __( "\n\nYour %s payment has arrived. That is a one-off and there is nothing more to pay.", 'oria' ), SignupFee\price() );
+	}
+
 	$dashboard = function_exists( '\Oria\Core\MyOria\url' ) ? \Oria\Core\MyOria\url( 'listing' ) : home_url( '/my-oria/listing/' );
 
 	if ( $is_new ) {
