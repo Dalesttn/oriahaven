@@ -6714,6 +6714,7 @@ article.is-spotlit {
    ========================================================================== */
 
 .tiers__scroll {
+	position: relative; /* so it clips the hidden .sr-only words, which otherwise widen the page on phones */
 	overflow-x: auto;
 	-webkit-overflow-scrolling: touch;
 	border: 1px solid var(--line);
