@@ -4,6 +4,7 @@
 		{
 			"key": "running",
 			"slug": "running-groups",
+			"scene": "scene-running",
 			"name": "Running Groups",
 			"taxonomy": "practice",
 			"parent": "fitness",

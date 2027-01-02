@@ -1,0 +1,54 @@
+{
+ "_about": "Running groups' own photos, from their own websites (2 Jan 2027). Photos of children and stock images were left out. Perth Urban Runners is on a stand-in because The Running Centre's terms forbid copying its site; Manning Walk & Run because Befriend shows no photo of it. Remove on an owner's request.",
+ "batch": "2026-09-26-activities",
+ "listings": [
+  {
+   "key": "perth-running-club",
+   "name": "Perth Running Club",
+   "photos": [
+    {
+     "file": "perth-running-club-1.jpg",
+     "alt": "Three runners on a park path in Perth",
+     "src": "https://static.wixstatic.com/media/08a972_7ea06dfb6b8e457083852fafea937238~mv2.jpg",
+     "page": "https://www.perthrunningclub.com.au/adults-running"
+    },
+    {
+     "file": "perth-running-club-2.jpg",
+     "alt": "Runners on a riverside path",
+     "src": "https://static.wixstatic.com/media/08a972_6e1da63f61414151989d3b038202a840~mv2.jpg",
+     "page": "https://www.perthrunningclub.com.au/adults-running"
+    },
+    {
+     "file": "perth-running-club-3.jpg",
+     "alt": "Two runners beside the river on a misty morning",
+     "src": "https://static.wixstatic.com/media/08a972_1cc557eb309142d3a557069eb5a7a097~mv2.jpg",
+     "page": "https://www.perthrunningclub.com.au/adults-running"
+    }
+   ]
+  },
+  {
+   "key": "perth-trail-series",
+   "name": "Perth Trail Series",
+   "photos": [
+    {
+     "file": "perth-trail-series-1.jpg",
+     "alt": "The Perth Trail Series crew under the event arch",
+     "src": "https://perthtrailseries.com.au/wp-content/uploads/2024/10/Stay-Puft-1215.jpg",
+     "page": "https://perthtrailseries.com.au/"
+    },
+    {
+     "file": "perth-trail-series-2.jpg",
+     "alt": "Trail runners getting ready at an event",
+     "src": "https://perthtrailseries.com.au/wp-content/uploads/2024/09/Stay-Puft-49.jpg",
+     "page": "https://perthtrailseries.com.au/"
+    },
+    {
+     "file": "perth-trail-series-3.jpg",
+     "alt": "A Perth Trail Series crew member at the event tent",
+     "src": "https://perthtrailseries.com.au/wp-content/uploads/2024/10/Snakes-7.webp",
+     "page": "https://perthtrailseries.com.au/"
+    }
+   ]
+  }
+ ]
+}
