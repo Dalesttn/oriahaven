@@ -1,0 +1,30 @@
+{
+  "_about": "Photos from the venue's own website, added 2 Jan 2027 at Dale's request. Remove on an owner's request.",
+  "batch": "2026-12-30-search-categories",
+  "listings": [
+    {
+      "key": "sunset-coast-archers",
+      "name": "Sunset Coast Archers",
+      "photos": [
+        {
+          "file": "sunset-coast-archers-1.jpg",
+          "alt": "Archers lined up on the shooting line at Sunset Coast Archers",
+          "src": "https://static.wixstatic.com/media/d7df2b_1caad45f84484c31bcd233fbe0e536ee.jpg",
+          "page": "https://www.sunsetcoastarchers.com/photos"
+        },
+        {
+          "file": "sunset-coast-archers-2.jpg",
+          "alt": "Targets set out across the oval at Sunset Coast Archers",
+          "src": "https://static.wixstatic.com/media/d7df2b_360f5e55c1174b7ebd6eacaad116f72f.jpg",
+          "page": "https://www.sunsetcoastarchers.com/photos"
+        },
+        {
+          "file": "sunset-coast-archers-3.jpg",
+          "alt": "Bows on stands at a Sunset Coast Archers session",
+          "src": "https://static.wixstatic.com/media/d7df2b_8f465b02a2e242de8308488716f8a4ee.jpg",
+          "page": "https://www.sunsetcoastarchers.com/photos"
+        }
+      ]
+    }
+  ]
+}

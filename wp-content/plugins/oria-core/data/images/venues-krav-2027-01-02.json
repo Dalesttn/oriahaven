@@ -1,0 +1,24 @@
+{
+  "_about": "Photos from the venue's own website, added 2 Jan 2027 at Dale's request. Remove on an owner's request.",
+  "batch": "2026-12-30-new-categories",
+  "listings": [
+    {
+      "key": "krav-maga-perth",
+      "name": "Krav Maga Perth",
+      "photos": [
+        {
+          "file": "krav-maga-perth-1.jpg",
+          "alt": "Partners training at Krav Maga Perth",
+          "src": "https://www.kmperth.com.au/uploads/2/7/7/1/27713363/slide1c.jpg",
+          "page": "https://www.kmperth.com.au/"
+        },
+        {
+          "file": "krav-maga-perth-2.jpg",
+          "alt": "Pad work in a Krav Maga Perth class",
+          "src": "https://www.kmperth.com.au/uploads/2/7/7/1/27713363/thumb4a_orig.jpg",
+          "page": "https://www.kmperth.com.au/"
+        }
+      ]
+    }
+  ]
+}
