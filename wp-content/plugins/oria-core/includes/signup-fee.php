@@ -10,7 +10,7 @@
  * start on the listing. Until the money arrives the listing is Pending, is
  * in nobody's drafting queue and cannot be published (PublishGuard).
  *
- * One Stripe Payment Link, for a one-off A$29 including GST. We add
+ * One Stripe Payment Link, for a one-off A$15 including GST. We add
  * ?client_reference_id=L{id}-signup and Billing's signed webhook calls
  * paid(). Off until that link and the webhook secret are both saved, so the
  * site never asks for money it cannot take. Listings made before it was
@@ -33,7 +33,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /** Australian dollars, GST included. The Stripe link must charge the same. */
-const PRICE = 29;
+const PRICE = 15;
 
 /** Listing meta. */
 const STATE = '_oria_fee';      // due|paid|waived. Absent: no fee applies.
@@ -55,7 +55,7 @@ function link(): string {
 	return 'buy.stripe.com' === wp_parse_url( $url, PHP_URL_HOST ) ? $url : '';
 }
 
-/** "$29" */
+/** "$15" */
 function price(): string {
 	return '$' . PRICE;
 }

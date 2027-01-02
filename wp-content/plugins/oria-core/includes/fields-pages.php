@@ -440,7 +440,7 @@ function register_options(): void {
 					'name'         => 'stripe_link_signup',
 					'label'        => 'Stripe Payment Link — new listing sign-up (one-off)',
 					'type'         => 'url',
-					'instructions' => 'The ONE-OFF A$29 (including GST) Payment Link for a brand new listing. While this is filled in, new practices pay before their listing is started. Leave it empty and signing up is free. Claiming an existing listing is always free.',
+					'instructions' => 'The ONE-OFF Payment Link (the price in signup-fee.php, including GST) for a brand new listing. While this is filled in, new practices pay before their listing is started. Leave it empty and signing up is free. Claiming an existing listing is always free.',
 				),
 				array(
 					'key'          => 'field_oria_stripe_portal_url',
